@@ -1,0 +1,131 @@
+# Guía de marca — HYPE DISTRICT
+
+> Documento interno. Define cómo suena y cómo se ve HYPE DISTRICT en el sitio, Instagram, WhatsApp y campañas.
+> **Última actualización:** 2026-11-17
+
+---
+
+## 1. Esencia de la marca
+
+- **Qué somos:** una tienda en línea de sneakers premium y de diseñador en México.
+- **Promesa:** tenis de diseñador originales, en un solo lugar, con atención cercana y tallas en numeración MX.
+- **Personalidad:** segura, cercana, conocedora y con estilo. Sabe de sneakers pero no presume. Es premium sin ser fría.
+
+## 2. Tono de voz
+
+| Somos… | Pero no… |
+|---|---|
+| Cercanos (hablamos de **tú**) | Confianzudos ni con groserías |
+| Seguros y claros | Arrogantes ni exagerados |
+| Conocedores de sneakers y de moda | Técnicos al grado de no entendernos |
+| Premium y cuidados en la forma | Fríos, acartonados ni corporativos |
+| Honestos | Vendedores agresivos ni con presión falsa |
+
+**Reglas generales**
+- Frases cortas y directas.
+- Español de México, natural. Anglicismos de la cultura sneaker solo cuando son comunes: *drop*, *outfit*, *sneakers*.
+- Emojis con moderación: 1 o 2 por mensaje como máximo. Sugeridos: ✨ 🖤 👟 🎁 🤍
+- Nunca prometemos lo que no está confirmado: disponibilidad, fechas de entrega, precios o descuentos.
+
+## 3. Mensajes clave
+
+1. **Originales.** Solo vendemos producto original.
+   - *Frase sugerida:* "Originales, siempre."
+   - El cómo lo comprobamos está **[PENDIENTE]**: depende del proveedor.
+2. **En un solo lugar.** Lo que antes tenías que buscar en muchos lados, aquí.
+3. **Pensado para México.** Tallas MX, atención en español y envíos a todo el país.
+4. **Atención real.** Te asesoramos con tu talla y tu compra por Instagram o WhatsApp.
+5. **Un regalo que se recuerda.** Para la temporada: sneakers de diseñador como regalo premium.
+
+**Tagline:** **[PENDIENTE]**
+
+Opciones para elegir:
+- "Diseñador. Original. En tu talla."
+- "El hype, en tu talla."
+- "Sneakers de diseñador, sin vueltas."
+
+## 4. Palabras que sí y que no
+
+### ✅ Sí usar
+- original, auténtico
+- de diseñador, premium
+- tu talla, tallas MX
+- asesoría, te ayudamos
+- hecho a mano, acabado vintage (al hablar de Golden Goose)
+- regalo, detalle, sorpresa
+- pieza, par, estilo
+
+### ❌ No usar nunca
+- **réplica, 1:1, AAA, clon, "inspirado en", "tipo Golden Goose"**: confunden y dañan la confianza.
+- **"distribuidor oficial" o "distribuidor autorizado"**, salvo que se confirme por escrito que lo somos.
+- **"envío inmediato", "llega antes de Navidad", "en stock", "últimos pares"**, salvo que esté confirmado para ese par.
+- **"barato", "ganga", "remate"**: no van con una marca premium.
+- **Presión falsa:** "solo hoy", "quedan 2", si no es verdad.
+- Comparaciones negativas con otras tiendas o vendedores.
+
+## 5. Cómo hablarle al cliente en Instagram y WhatsApp
+
+### Principios
+- **Responder rápido.** Si no se puede resolver en el momento: "Déjame confirmarlo y te escribo hoy mismo".
+- **Saludar por nombre** cuando se conozca.
+- **Preguntar antes de ofrecer:** modelo, talla y para quién es.
+- **Nunca confirmar** disponibilidad, precio final ni fecha de entrega sin verificarlo.
+- **Cerrar siempre con un siguiente paso claro.**
+
+### Plantillas de respuesta
+
+**Saludo inicial**
+> ¡Hola, [nombre]! 👟 Gracias por escribir a HYPE DISTRICT. ¿Qué modelo te interesa y qué talla usas en numeración mexicana?
+
+**El cliente no conoce su talla**
+> Te ayudo con eso. ¿Qué talla usas normalmente en tenis (por ejemplo, Nike o Adidas)? Con eso te digo qué talla te recomendamos en Golden Goose.
+
+**Precio y disponibilidad**
+> Déjame confirmar disponibilidad y precio de ese modelo en tu talla, y te escribo en un momento. ✨
+
+**"¿Son originales?"**
+> Sí, en HYPE DISTRICT solo manejamos producto original. [PENDIENTE: agregar cómo lo comprobamos, por ejemplo con comprobante o etiquetas, según el proveedor.]
+
+**"¿Cuánto tarda en llegar?"**
+> Te confirmo el tiempo de entrega exacto para tu pedido antes de que pagues, para que sepas cuándo esperarlo. [PENDIENTE: tiempos reales según proveedor y paquetería.]
+
+**Es para regalo**
+> ¡Qué buen regalo! 🎁 ¿Es para hombre o mujer, y sabes su talla? Si no estás seguro, te ayudamos a calcularla.
+
+**Seguimiento (cliente que no respondió)**
+> ¡Hola, [nombre]! Te escribo por los [modelo] que viste. ¿Te puedo ayudar con algo más para decidirte?
+
+**Después de la compra**
+> ¡Gracias por tu compra, [nombre]! 🖤 Te iremos avisando el estado de tu pedido. Cualquier duda, aquí estamos.
+
+**Queja o problema**
+> Lamento mucho lo que pasó, [nombre]. Cuéntame los detalles y tu número de pedido para resolverlo lo antes posible.
+
+### Diferencias por canal
+
+| | Instagram | WhatsApp |
+|---|---|---|
+| Uso principal | Inspirar, mostrar producto, primeras dudas | Cerrar la venta, dar seguimiento, posventa |
+| Tono | Más visual y aspiracional | Más directo y de servicio |
+| Formato | Mensajes cortos y emojis moderados | Mensajes claros y ordenados; datos del pedido |
+| Horario de atención | **[PENDIENTE]** | **[PENDIENTE]** |
+
+## 6. Identidad visual
+
+| Elemento | Definición |
+|---|---|
+| Color principal | **[PENDIENTE]** |
+| Colores secundarios | **[PENDIENTE]** |
+| Color de acento | **[PENDIENTE]** |
+| Tipografía de títulos | **[PENDIENTE]** |
+| Tipografía de texto | **[PENDIENTE]** |
+| Logo y variantes | **[PENDIENTE]** |
+| Estilo fotográfico | **[PENDIENTE]**. Sugerencia: fondos limpios, luz natural, producto protagonista y lifestyle urbano |
+
+## 7. Checklist antes de publicar
+
+- [ ] ¿Suena cercano, seguro y premium?
+- [ ] ¿Evita promesas de disponibilidad, entrega o precio no confirmadas?
+- [ ] ¿Evita las palabras prohibidas?
+- [ ] ¿Tiene un siguiente paso claro (DM, WhatsApp, sitio)?
+- [ ] ¿Ortografía y acentos revisados?

@@ -1,6 +1,10 @@
-# --- WordPress: núcleo (no se versiona) ---
+# Este repo es solo para documentación, planeación y campañas.
+# Nada del sitio (WordPress / Hostinger) debe entrar aquí.
+
+# --- WordPress: cualquier archivo del sitio ---
 /wp-admin/
 /wp-includes/
+/wp-content/
 /wp-*.php
 /index.php
 /xmlrpc.php
@@ -8,16 +12,9 @@
 /readme.html
 wp-config.php
 .htaccess
+*.php
 
-# --- wp-content: solo se versiona el child theme ---
-/wp-content/*
-!/wp-content/themes/
-/wp-content/themes/*
-!/wp-content/themes/.gitkeep
-# Ajustar al nombre real de la carpeta del child theme:
-!/wp-content/themes/kadence-child/
-
-# --- Respaldos y base de datos ---
+# --- Respaldos, exportaciones y base de datos ---
 *.sql
 *.sql.gz
 *.zip
@@ -33,7 +30,6 @@ wp-config.php
 
 # --- Dependencias, logs y caché ---
 node_modules/
-vendor/
 *.log
 .cache/
 

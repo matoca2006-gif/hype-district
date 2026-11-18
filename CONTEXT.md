@@ -4,6 +4,12 @@
 > **Última actualización:** 2026-11-17 · **Responsable:** Malco Ian Torres Carrera
 > Convención: **[PENDIENTE]** = no definido aún · **[SUPUESTO]** = asumido, falta confirmar · **[URGENTE]** = bloquea la temporada navideña.
 
+> ## ⚠️ Regla del repositorio
+> **Este repositorio es solo para documentación, planeación y campañas.**
+> El sitio en Hostinger (WordPress, WooCommerce, Kadence y su child theme, Elementor, la base de datos y los archivos del servidor) **queda fuera del repositorio**:
+> - No se sube al repo ningún archivo del sitio: ni el child theme, ni código, plugins, respaldos o exportaciones.
+> - Ningún colaborador ni asistente de IA accede, descarga ni modifica el sitio como parte del trabajo de este repositorio.
+
 ---
 
 ## 1. Resumen
@@ -71,7 +77,7 @@
 | Hosting | Hostinger |
 | Base de datos | MySQL (la de WordPress) |
 | Dominio | hypedistrict.com.mx |
-| Control de versiones | Git (repositorio local). Remoto **[PENDIENTE]**: GitHub privado propuesto |
+| Control de versiones | Git + GitHub privado: https://github.com/matoca2006-gif/hype-district (solo documentación, planeación y campañas; ver la regla al inicio) |
 
 ## 7. Estado actual (17 nov 2026)
 
@@ -159,23 +165,21 @@ Todo **[PENDIENTE]**:
 
 ## 13. Control de versiones (Git)
 
+- **Remoto:** https://github.com/matoca2006-gif/hype-district (privado), rama `main`.
+- **Regla:** el repositorio es **solo para documentación, planeación y campañas**. El sitio en Hostinger queda fuera (ver la regla al inicio).
+
 ### Qué se versiona
 
-- Child theme de Kadence (`wp-content/themes/`)
-- Fragmentos de código personalizado (`snippets/`)
 - Documentación (`CONTEXT.md`, `docs/`)
-- Planeación de campañas (`campanas/`)
+- Planeación y campañas (`campanas/`)
 
-### Qué NO se versiona
+### Qué NO se versiona (nunca)
 
-- El núcleo de WordPress
-- Plugins de terceros
-- Las imágenes subidas (`uploads`)
-- La base de datos
-- `wp-config.php`
-- Respaldos, contraseñas y llaves
+- Nada del sitio: el child theme, el tema Kadence, Elementor, WooCommerce, el núcleo de WordPress, plugins, imágenes subidas y `wp-config.php`
+- La base de datos, respaldos y exportaciones del sitio
+- Contraseñas, llaves y accesos (Hostinger, WordPress, pasarelas)
 
-Lo hace cumplir `.gitignore`.
+`.gitignore` bloquea estos archivos como medida de seguridad.
 
 ### Estructura
 
@@ -185,19 +189,14 @@ Lo hace cumplir `.gitignore`.
 ├── README.md
 ├── .gitignore
 ├── docs/                 # decisiones, ligas, notas de la clase y del coaching
-├── campanas/             # planeación de campañas (navidad-2026, …)
-├── snippets/             # fragmentos PHP/CSS/JS personalizados
-└── wp-content/themes/    # aquí va el child theme descargado de Hostinger
+└── campanas/             # planeación de campañas (navidad-2026, …)
 ```
 
 ### Flujo de trabajo
 
-1. Antes de cambiar el child theme en el servidor, confirmar que la copia del repo está al día.
-2. Tras cambiar el sitio, descargar los archivos modificados (Administrador de archivos de Hostinger o SFTP) y hacer commit.
-3. Mensajes de commit en español, cortos y descriptivos. Ejemplo: `Agrega tabla de tallas MX al child theme`.
-4. Rama principal: `main`. Para cambios grandes, usar una rama aparte y fusionarla al terminar.
-5. **[PENDIENTE]** Crear el repositorio privado en GitHub y conectarlo (`git remote add origin …`).
-6. **Recomendación:** usar un sitio de staging (Hostinger lo ofrece en algunos planes) o LocalWP, para no probar cambios directo en producción.
+1. Mensajes de commit en español, cortos y descriptivos. Ejemplo: `Agrega calendario de la campaña navideña`.
+2. Rama principal: `main`. Para cambios grandes, usar una rama aparte y fusionarla al terminar.
+3. Los cambios al sitio se hacen directamente en WordPress o Hostinger, fuera de este repositorio. Si conviene, se documenta aquí *qué* se cambió, en `docs/`, sin copiar archivos del sitio.
 
 ## 14. Riesgos principales
 
@@ -207,7 +206,7 @@ Lo hace cumplir `.gitignore`.
 | Entrega tardía para Navidad | Clientes molestos, reembolsos | Preventa clara, tarjeta de regalo o stock mínimo |
 | Autenticidad no demostrable | Pérdida de confianza | Pedir al proveedor comprobantes y mostrarlos en el sitio |
 | Falta de políticas legales | Riesgo legal y menor confianza | Publicar aviso de privacidad, términos y devoluciones |
-| Cambios directo en producción | Romper el sitio en plena campaña | Staging o copia local, más el repositorio Git |
+| Cambios directo en producción | Romper el sitio en plena campaña | Respaldo en Hostinger antes de cambios grandes (gestionado fuera del repo) |
 | Roles del socio no definidos | Trabajo duplicado o huecos | Definir responsabilidades y accesos |
 
 ## 15. Pendientes priorizados
@@ -228,15 +227,13 @@ Lo hace cumplir `.gitignore`.
 | 12 | Metas numéricas por etapa | Media |
 | 13 | Fechas de entrega de la clase | Media |
 | 14 | Constitución formal y CFDI | Media |
-| 15 | Repositorio en GitHub; staging o copia local | Media |
-| 16 | Confirmar fuera de alcance (marketplaces, tienda física, app) | Baja |
+| 15 | Confirmar fuera de alcance (marketplaces, tienda física, app) | Baja |
 
 ## 16. Notas para asistentes de IA
 
 - Responder en **español**.
-- El sitio está en **producción** y en plena temporada navideña. Proponer cambios seguros y reversibles.
+- **No acceder, descargar ni modificar el sitio** (Hostinger, WordPress, WooCommerce, Kadence o su child theme, Elementor, la base de datos). No subir al repositorio ningún archivo del sitio. El trabajo aquí es solo documentación, planeación y campañas.
 - No sugerir cambiar el stack (WordPress, WooCommerce, Kadence, Elementor Free, Hostinger) salvo que se pida.
-- Las personalizaciones de código van en el **child theme** o en `snippets/`, nunca en el tema padre ni en el núcleo de WordPress.
 - No inventar datos marcados como **[PENDIENTE]**. Preguntar.
 - Al resolver un pendiente, actualizar este documento y la fecha de última actualización.
 
@@ -245,3 +242,4 @@ Lo hace cumplir `.gitignore`.
 | Fecha | Cambio |
 |---|---|
 | 2026-11-17 | Creación del documento a partir de una entrevista de 3 rondas |
+| 2026-11-17 | Regla: el repo es solo para documentación, planeación y campañas; el sitio en Hostinger queda fuera. Se quitan `snippets/` y `wp-content/` |

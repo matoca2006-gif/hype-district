@@ -209,7 +209,7 @@ Todo **[PENDIENTE]**:
 | Documento | Para qué sirve | Estado |
 |---|---|---|
 | [Guía de marca](docs/guia-de-marca.md) | Cómo habla HYPE DISTRICT en el sitio, Instagram y WhatsApp | Lista. Colores y tipografías **[PENDIENTE]** (los llena Malco) |
-| [Política de cambios y devoluciones](docs/politicas/cambios-y-devoluciones.md) | Borrador de la política | Borrador. Plazos y costos **[PENDIENTE]**; revisar con asesoría legal |
+| [Política de cambios y devoluciones](docs/politicas/cambios-y-devoluciones.md) | Borrador de la política | Borrador **pendiente de revisión legal**. Respeta el art. 56 LFPC (revocación en 5 días hábiles). Cambios de talla **[PENDIENTE]** |
 | [Política de envíos](docs/politicas/envios.md) | Borrador de la política | Borrador. Paquetería, costos y tiempos **[PENDIENTE]** |
 | [Garantía de autenticidad](docs/politicas/garantia-de-autenticidad.md) | Borrador del compromiso de originalidad | Borrador. Depende del proveedor (**[EN PAUSA]**) |
 | [Preguntas frecuentes](docs/politicas/preguntas-frecuentes.md) | Borrador de FAQ | Borrador. Pagos, envíos y contacto **[PENDIENTE]** |

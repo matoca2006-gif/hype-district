@@ -38,6 +38,7 @@ Hashtags base:
 
 ### Post 1 · Lunes · Carrusel: "¿Qué es Golden Goose?"
 - **Visual:** 4–5 slides. Portada con un Super-Star de cerca; luego datos de la marca y detalles del acabado.
+- **Dato verificado (2026-11-17):** Golden Goose nació en el año 2000 en Marghera, Venecia. La fundaron Alessandro Gallo y Francesca Rinaldo.
 - **Texto:**
   > Nacieron en Venecia en el año 2000 y hoy son uno de los sneakers de diseñador más reconocidos del mundo. 🖤
   > Golden Goose es artesanía italiana con un acabado vintage hecho a mano: por eso **no hay dos pares iguales**.

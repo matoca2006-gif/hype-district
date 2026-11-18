@@ -187,12 +187,37 @@ Todo **[PENDIENTE]**:
 
 ```
 .
-├── CONTEXT.md            # este documento
+├── CONTEXT.md                          # este documento
 ├── README.md
 ├── .gitignore
-├── docs/                 # decisiones, ligas, notas de la clase y del coaching
-└── campanas/             # planeación de campañas (navidad-2026, …)
+├── docs/
+│   ├── guia-de-marca.md                # tono de voz, mensajes, palabras sí/no, atención IG/WhatsApp
+│   ├── plan-de-tracking.md             # eventos Meta Pixel y GA4, UTMs, KPIs semanales
+│   ├── plantilla-ficha-producto.md     # estructura de ficha y ejemplo Super-Star
+│   └── politicas/                      # BORRADORES (no publicados en el sitio)
+│       ├── cambios-y-devoluciones.md
+│       ├── envios.md
+│       ├── garantia-de-autenticidad.md
+│       └── preguntas-frecuentes.md
+└── campanas/
+    └── navidad-2026/
+        └── calendario-contenido.md     # 4 semanas de posts e historias de Instagram
 ```
+
+### Documentos del proyecto
+
+| Documento | Para qué sirve | Estado |
+|---|---|---|
+| [Guía de marca](docs/guia-de-marca.md) | Cómo habla HYPE DISTRICT en el sitio, Instagram y WhatsApp | Lista. Colores y tipografías **[PENDIENTE]** (los llena Malco) |
+| [Política de cambios y devoluciones](docs/politicas/cambios-y-devoluciones.md) | Borrador de la política | Borrador. Plazos y costos **[PENDIENTE]**; revisar con asesoría legal |
+| [Política de envíos](docs/politicas/envios.md) | Borrador de la política | Borrador. Paquetería, costos y tiempos **[PENDIENTE]** |
+| [Garantía de autenticidad](docs/politicas/garantia-de-autenticidad.md) | Borrador del compromiso de originalidad | Borrador. Depende del proveedor (**[EN PAUSA]**) |
+| [Preguntas frecuentes](docs/politicas/preguntas-frecuentes.md) | Borrador de FAQ | Borrador. Pagos, envíos y contacto **[PENDIENTE]** |
+| [Plan de tracking](docs/plan-de-tracking.md) | Qué medir (Meta Pixel + GA4), UTMs y KPIs semanales | Listo como plan. Implementación **[PENDIENTE]**, fuera del repo |
+| [Calendario de contenido Navidad 2026](campanas/navidad-2026/calendario-contenido.md) | 4 semanas de posts e historias con textos | Listo. Producción de fotos y videos **[PENDIENTE]** |
+| [Plantilla de ficha de producto](docs/plantilla-ficha-producto.md) | Cómo describir cada par, con ejemplo de Super-Star | Lista. Tabla de tallas y materiales por **[VERIFICAR]** |
+
+> Las políticas son **borradores**: no se suben al sitio desde aquí.
 
 ### Flujo de trabajo
 
@@ -247,3 +272,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-17 | Creación del documento a partir de una entrevista de 3 rondas |
 | 2026-11-17 | Regla: el repo es solo para documentación, planeación y campañas; el sitio en Hostinger queda fuera. Se quitan `snippets/` y `wp-content/` |
 | 2026-11-17 | El tema del proveedor queda **en pausa**; se retoma después |
+| 2026-11-17 | Se agregan guía de marca, borradores de políticas, plan de tracking, calendario de contenido Navidad 2026 y plantilla de ficha de producto |

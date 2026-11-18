@@ -1,0 +1,45 @@
+# --- WordPress: núcleo (no se versiona) ---
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+wp-config.php
+.htaccess
+
+# --- wp-content: solo se versiona el child theme ---
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/.gitkeep
+# Ajustar al nombre real de la carpeta del child theme:
+!/wp-content/themes/kadence-child/
+
+# --- Respaldos y base de datos ---
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+*.wpress
+*.bak
+
+# --- Secretos ---
+.env
+*.env
+*.pem
+*.key
+
+# --- Dependencias, logs y caché ---
+node_modules/
+vendor/
+*.log
+.cache/
+
+# --- Sistema operativo y editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

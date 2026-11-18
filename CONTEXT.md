@@ -1,0 +1,247 @@
+# CONTEXT.md — HYPE DISTRICT
+
+> Documento de contexto del proyecto. Sirve para el equipo (Malco y su socio), el coach, la profesora y los asistentes de IA que trabajen en el proyecto.
+> **Última actualización:** 2026-11-17 · **Responsable:** Malco Ian Torres Carrera
+> Convención: **[PENDIENTE]** = no definido aún · **[SUPUESTO]** = asumido, falta confirmar · **[URGENTE]** = bloquea la temporada navideña.
+
+---
+
+## 1. Resumen
+
+**HYPE DISTRICT** es una tienda en línea de sneakers premium y de diseñador en México.
+
+- **Sitio:** https://hypedistrict.com.mx
+- **Marca inicial:** Golden Goose
+- **Siguiente marca:** Veja
+- **Visión a largo plazo:** vender muchas marcas de diseñador, como Alexander McQueen, Balenciaga, Gucci y Prada.
+- **Mercado:** todo México.
+
+## 2. Problema y propuesta de valor
+
+- **Problema:** en México es difícil conseguir tenis de diseñador **originales**, de forma **confiable** y **en un solo lugar**.
+- **Propuesta:** un canal propio y profesional, la tienda web, para vender sneakers premium originales a todo el país, con tallas en numeración MX.
+- **Origen:** el negocio empezó vendiendo por **historias de Instagram**. La tienda web es la evolución profesional de ese canal.
+
+## 3. Equipo y partes interesadas
+
+| Persona | Rol | Acceso |
+|---|---|---|
+| Malco Ian Torres Carrera | Socio. Desarrollo del sitio, carga de productos, campañas, tracking y landing page | Hostinger, WordPress, repositorio |
+| Socio | Socio del negocio. **[PENDIENTE]** qué funciones tiene | **[PENDIENTE]** repositorio o solo panel de WordPress |
+| Coach / mentor | Revisa avances | Carpeta de Drive "Malco Torres (Coaching)" |
+| Profesora (clase con Gennova Innovation) | Revisa avances de tracking, landing page y campañas | Carpeta compartida con las ligas del sitio |
+| Asesora de ventas | Recomendó vender a todo México y empezar con Golden Goose, luego Veja | — |
+
+- La empresa tiene un **correo propio**. La cuenta de Instagram del negocio está registrada con ese correo.
+- Hostinger y el sitio están registrados con el **correo personal** de Malco.
+
+## 4. Clientes
+
+- Personas en México interesadas en **sneakers de lujo y marcas de diseñador**.
+- En temporada navideña también quien busca un **regalo premium**.
+
+## 5. Alcance
+
+### Dentro del alcance
+
+- Tienda e-commerce: catálogo, tallas MX, carrito y pagos.
+- Landing page de campaña.
+- Tracking y analítica.
+- Campañas de marketing, empezando por la **campaña navideña Golden Goose "regalo de Navidad"**.
+- Envíos a todo México.
+
+### Fuera del alcance (por ahora)
+
+- Marcas distintas de Golden Goose antes de Veja. *(Confirmado.)*
+- Envíos fuera de México. *(Confirmado.)*
+- Marketplaces (Mercado Libre, Amazon), tienda física y app móvil. *(Propuesto: nunca se mencionaron. Falta confirmar con el socio.)*
+
+### Por decidir
+
+- **[PENDIENTE]** ¿Se sigue vendiendo por Instagram en paralelo al sitio? La cuenta sigue activa.
+
+## 6. Stack técnico
+
+| Capa | Tecnología |
+|---|---|
+| CMS | WordPress |
+| E-commerce | WooCommerce |
+| Tema | Kadence + **child theme** |
+| Constructor visual | Elementor Free |
+| Hosting | Hostinger |
+| Base de datos | MySQL (la de WordPress) |
+| Dominio | hypedistrict.com.mx |
+| Control de versiones | Git (repositorio local). Remoto **[PENDIENTE]**: GitHub privado propuesto |
+
+## 7. Estado actual (17 nov 2026)
+
+- El sitio está **casi terminado** y publicado en Hostinger con su dominio.
+- Kadence, el child theme, Elementor y WooCommerce están instalados.
+- Las campañas ya están en trabajo.
+- **[PENDIENTE]** Cuántos productos hay cargados.
+- **[SUPUESTO]** Se trabaja **directo en el servidor**, sin copia local (LocalWP o XAMPP) ni sitio de staging.
+- **Forma de cargar productos:** cada par se carga con **modelo, tallas MX, precio y foto**.
+
+## 8. Etapas (roadmap)
+
+| Etapa | Periodo | Objetivo |
+|---|---|---|
+| 1 | Nov–dic 2026 | Lanzar y vender Golden Goose. Campaña navideña "regalo de Navidad" |
+| 2 | Ene–mar 2027 | Consolidar las ventas de Golden Goose |
+| 3 | Después de mar 2027 | Agregar Veja |
+| Visión | Largo plazo | Multimarca de diseñador (Alexander McQueen, Balenciaga, Gucci, Prada…) |
+
+- **Metas numéricas:** **[PENDIENTE]** No hay meta de pares ni de ingresos por etapa.
+- **Entregas de la clase (Gennova Innovation):** **[PENDIENTE]** fechas exactas. Los avances se documentan en la carpeta compartida con la profesora y en el Drive de coaching.
+
+## 9. Operación
+
+### 9.1 Proveedor e inventario — **[URGENTE]**
+
+- **Problema principal del negocio:** hoy **no hay proveedor confiable**.
+- **Antecedente:** compraban en un grupo de suscripción de proveedor ("Nista"). En una venta, un par de Golden Goose costó alrededor de $8,000 MXN y se vendió en alrededor de $10,000 MXN. La entrega tardó **mes y medio**.
+- **Modelo actual:** **sobre pedido** (sin stock físico).
+- **Meta original:** tener proveedor definido para el **13 nov 2026**. Esa fecha ya pasó. **[PENDIENTE]** si ya hay proveedor o un candidato.
+
+### 9.2 Entrega en Navidad — **[URGENTE]**
+
+**Riesgo:** con tiempos de mes y medio, un pedido hecho a mediados de noviembre llegaría a inicios de enero, después del 25 de diciembre.
+
+Opciones por decidir:
+
+1. Preventa con entrega después del 25, comunicada claramente al cliente.
+2. Tarjeta de regalo o certificado impreso para entregar el 24 o 25, con los tenis después.
+3. Buscar un proveedor más rápido.
+4. Comprar algunos pares en stock con las tallas más vendidas.
+
+**[PENDIENTE]** Decisión. Esta decisión define el mensaje de la campaña navideña.
+
+### 9.3 Autenticidad
+
+**[PENDIENTE]** Cómo se comprueba y comunica que el producto es original (facturas, certificado, etiquetas). Depende del proveedor elegido.
+
+### 9.4 Pagos
+
+**[PENDIENTE]** Pasarela (Mercado Pago, Stripe, Conekta, OpenPay, PayPal…), meses sin intereses y pago en OXXO.
+
+### 9.5 Envíos
+
+- La meta es enviar a **todo México**.
+- **[PENDIENTE]** Paquetería o agregador (Envia.com, Skydropx…) y costo de envío (gratis o con costo).
+
+## 10. Marketing y tracking
+
+- **Canal histórico:** historias de Instagram.
+- **Canal de pauta:** **[SUPUESTO]** Meta (Instagram y Facebook). Falta confirmar.
+- **Herramientas de tracking:** **[PENDIENTE]** Meta Pixel, GA4, Google Tag Manager, TikTok Pixel.
+- **Landing page:** existe. **[PENDIENTE]** si es una página aparte para la campaña o la página de inicio.
+- **Campaña activa:** Golden Goose como regalo de Navidad (nov–dic 2026).
+- El tracking, la landing page y las campañas son el foco de la clase con Gennova Innovation.
+
+## 11. Catálogo
+
+- **Definido:** las tallas se manejan en **numeración MX**.
+- **[PENDIENTE]**
+  - Modelos de Golden Goose (Super-Star, Ball Star, Hi Star…)
+  - Rango de tallas
+  - Rango de precios y margen objetivo. Los ~$2,000 por par fueron un caso único, no un objetivo.
+  - Si los precios llevan IVA incluido
+
+## 12. Legal y políticas
+
+Todo **[PENDIENTE]**:
+
+- Constitución formal de la empresa (persona moral o persona física con actividad empresarial).
+- Facturación (CFDI).
+- Aviso de privacidad (obligatorio por la LFPDPPP).
+- Términos y condiciones.
+- Política de cambios y devoluciones (cambio de talla, plazos).
+
+## 13. Control de versiones (Git)
+
+### Qué se versiona
+
+- Child theme de Kadence (`wp-content/themes/`)
+- Fragmentos de código personalizado (`snippets/`)
+- Documentación (`CONTEXT.md`, `docs/`)
+- Planeación de campañas (`campanas/`)
+
+### Qué NO se versiona
+
+- El núcleo de WordPress
+- Plugins de terceros
+- Las imágenes subidas (`uploads`)
+- La base de datos
+- `wp-config.php`
+- Respaldos, contraseñas y llaves
+
+Lo hace cumplir `.gitignore`.
+
+### Estructura
+
+```
+.
+├── CONTEXT.md            # este documento
+├── README.md
+├── .gitignore
+├── docs/                 # decisiones, ligas, notas de la clase y del coaching
+├── campanas/             # planeación de campañas (navidad-2026, …)
+├── snippets/             # fragmentos PHP/CSS/JS personalizados
+└── wp-content/themes/    # aquí va el child theme descargado de Hostinger
+```
+
+### Flujo de trabajo
+
+1. Antes de cambiar el child theme en el servidor, confirmar que la copia del repo está al día.
+2. Tras cambiar el sitio, descargar los archivos modificados (Administrador de archivos de Hostinger o SFTP) y hacer commit.
+3. Mensajes de commit en español, cortos y descriptivos. Ejemplo: `Agrega tabla de tallas MX al child theme`.
+4. Rama principal: `main`. Para cambios grandes, usar una rama aparte y fusionarla al terminar.
+5. **[PENDIENTE]** Crear el repositorio privado en GitHub y conectarlo (`git remote add origin …`).
+6. **Recomendación:** usar un sitio de staging (Hostinger lo ofrece en algunos planes) o LocalWP, para no probar cambios directo en producción.
+
+## 14. Riesgos principales
+
+| Riesgo | Impacto | Mitigación propuesta |
+|---|---|---|
+| Sin proveedor confiable | Sin producto no hay ventas | Definir proveedor ya. Tener un respaldo |
+| Entrega tardía para Navidad | Clientes molestos, reembolsos | Preventa clara, tarjeta de regalo o stock mínimo |
+| Autenticidad no demostrable | Pérdida de confianza | Pedir al proveedor comprobantes y mostrarlos en el sitio |
+| Falta de políticas legales | Riesgo legal y menor confianza | Publicar aviso de privacidad, términos y devoluciones |
+| Cambios directo en producción | Romper el sitio en plena campaña | Staging o copia local, más el repositorio Git |
+| Roles del socio no definidos | Trabajo duplicado o huecos | Definir responsabilidades y accesos |
+
+## 15. Pendientes priorizados
+
+| # | Pendiente | Prioridad |
+|---|---|---|
+| 1 | Definir proveedor confiable | **URGENTE** |
+| 2 | Decidir estrategia de entrega navideña | **URGENTE** |
+| 3 | Pasarela de pago (y MSI, OXXO) | Alta |
+| 4 | Paquetería y costo de envío | Alta |
+| 5 | Herramientas de tracking (Pixel, GA4, GTM) | Alta |
+| 6 | Aviso de privacidad, términos y política de devoluciones | Alta |
+| 7 | Modelos, tallas y precios del catálogo; IVA | Alta |
+| 8 | Cómo comprobar la autenticidad | Alta |
+| 9 | Rol y accesos del socio | Media |
+| 10 | ¿Instagram en paralelo? | Media |
+| 11 | Landing aparte o página de inicio | Media |
+| 12 | Metas numéricas por etapa | Media |
+| 13 | Fechas de entrega de la clase | Media |
+| 14 | Constitución formal y CFDI | Media |
+| 15 | Repositorio en GitHub; staging o copia local | Media |
+| 16 | Confirmar fuera de alcance (marketplaces, tienda física, app) | Baja |
+
+## 16. Notas para asistentes de IA
+
+- Responder en **español**.
+- El sitio está en **producción** y en plena temporada navideña. Proponer cambios seguros y reversibles.
+- No sugerir cambiar el stack (WordPress, WooCommerce, Kadence, Elementor Free, Hostinger) salvo que se pida.
+- Las personalizaciones de código van en el **child theme** o en `snippets/`, nunca en el tema padre ni en el núcleo de WordPress.
+- No inventar datos marcados como **[PENDIENTE]**. Preguntar.
+- Al resolver un pendiente, actualizar este documento y la fecha de última actualización.
+
+## 17. Historial
+
+| Fecha | Cambio |
+|---|---|
+| 2026-11-17 | Creación del documento a partir de una entrevista de 3 rondas |

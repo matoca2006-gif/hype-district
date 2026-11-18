@@ -2,7 +2,7 @@
 
 > Documento de contexto del proyecto. Sirve para el equipo (Malco y su socio), el coach, la profesora y los asistentes de IA que trabajen en el proyecto.
 > **Última actualización:** 2026-11-17 · **Responsable:** Malco Ian Torres Carrera
-> Convención: **[PENDIENTE]** = no definido aún · **[SUPUESTO]** = asumido, falta confirmar · **[URGENTE]** = bloquea la temporada navideña.
+> Convención: **[PENDIENTE]** = no definido aún · **[SUPUESTO]** = asumido, falta confirmar · **[URGENTE]** = bloquea la temporada navideña · **[EN PAUSA]** = detenido a propósito, se retoma después.
 
 > ## ⚠️ Regla del repositorio
 > **Este repositorio es solo para documentación, planeación y campañas.**
@@ -102,12 +102,14 @@
 
 ## 9. Operación
 
-### 9.1 Proveedor e inventario — **[URGENTE]**
+### 9.1 Proveedor e inventario — **[EN PAUSA]**
+
+> **En pausa, se retoma después.** Decisión de Malco (2026-11-17). No proponerlo como siguiente paso hasta que se reactive.
 
 - **Problema principal del negocio:** hoy **no hay proveedor confiable**.
 - **Antecedente:** compraban en un grupo de suscripción de proveedor ("Nista"). En una venta, un par de Golden Goose costó alrededor de $8,000 MXN y se vendió en alrededor de $10,000 MXN. La entrega tardó **mes y medio**.
 - **Modelo actual:** **sobre pedido** (sin stock físico).
-- **Meta original:** tener proveedor definido para el **13 nov 2026**. Esa fecha ya pasó. **[PENDIENTE]** si ya hay proveedor o un candidato.
+- **Meta original:** tener proveedor definido para el **13 nov 2026**. Esa fecha ya pasó. **[EN PAUSA]** si ya hay proveedor o un candidato.
 
 ### 9.2 Entrega en Navidad — **[URGENTE]**
 
@@ -202,7 +204,7 @@ Todo **[PENDIENTE]**:
 
 | Riesgo | Impacto | Mitigación propuesta |
 |---|---|---|
-| Sin proveedor confiable | Sin producto no hay ventas | Definir proveedor ya. Tener un respaldo |
+| Sin proveedor confiable | Sin producto no hay ventas | **[EN PAUSA]** Se retoma después |
 | Entrega tardía para Navidad | Clientes molestos, reembolsos | Preventa clara, tarjeta de regalo o stock mínimo |
 | Autenticidad no demostrable | Pérdida de confianza | Pedir al proveedor comprobantes y mostrarlos en el sitio |
 | Falta de políticas legales | Riesgo legal y menor confianza | Publicar aviso de privacidad, términos y devoluciones |
@@ -213,7 +215,7 @@ Todo **[PENDIENTE]**:
 
 | # | Pendiente | Prioridad |
 |---|---|---|
-| 1 | Definir proveedor confiable | **URGENTE** |
+| 1 | Definir proveedor confiable | **EN PAUSA** (se retoma después) |
 | 2 | Decidir estrategia de entrega navideña | **URGENTE** |
 | 3 | Pasarela de pago (y MSI, OXXO) | Alta |
 | 4 | Paquetería y costo de envío | Alta |
@@ -233,6 +235,7 @@ Todo **[PENDIENTE]**:
 
 - Responder en **español**.
 - **No acceder, descargar ni modificar el sitio** (Hostinger, WordPress, WooCommerce, Kadence o su child theme, Elementor, la base de datos). No subir al repositorio ningún archivo del sitio. El trabajo aquí es solo documentación, planeación y campañas.
+- El tema del **proveedor está en pausa**. No proponerlo como siguiente paso hasta que Malco lo reactive.
 - No sugerir cambiar el stack (WordPress, WooCommerce, Kadence, Elementor Free, Hostinger) salvo que se pida.
 - No inventar datos marcados como **[PENDIENTE]**. Preguntar.
 - Al resolver un pendiente, actualizar este documento y la fecha de última actualización.
@@ -243,3 +246,4 @@ Todo **[PENDIENTE]**:
 |---|---|
 | 2026-11-17 | Creación del documento a partir de una entrevista de 3 rondas |
 | 2026-11-17 | Regla: el repo es solo para documentación, planeación y campañas; el sitio en Hostinger queda fuera. Se quitan `snippets/` y `wp-content/` |
+| 2026-11-17 | El tema del proveedor queda **en pausa**; se retoma después |

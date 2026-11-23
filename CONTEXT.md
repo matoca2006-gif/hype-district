@@ -283,3 +283,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-23 | Contacto de la empresa (Instagram y correo), links de campaña a la página de inicio y semana 1 sin pauta pagada |
 | 2026-11-23 | Línea de independencia aprobada ("tienda independiente, no afiliada ni distribuidora oficial de Golden Goose… con comprobante de compra"). Dato del acabado hecho a mano en Italia verificado. El Post 11 pasa a "Cómo saber si unos Golden Goose son originales" |
 | 2026-11-23 | Se quita la mención al comprobante de compra en la bio y los posts de marca (queda "Tienda independiente · Golden Goose 100% originales"). En la garantía de autenticidad, el comprobante queda **[PENDIENTE]** hasta definir el proveedor |
+| 2026-11-23 | Se quita el comprobante también del FAQ y de la plantilla de DM ("Todos nuestros pares son 100% originales"). Tip 2 del Post 11 cambia a "políticas claras de devolución". Las versiones con comprobante quedan en pausa en la guía de marca |

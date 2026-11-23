@@ -87,8 +87,20 @@ Sneakers de diseñador 👟 Tallas MX · Envíos a todo México
 Tienda independiente · Golden Goose 100% originales
 ```
 
-> **En pausa hasta definir el proveedor:** no mencionar el **comprobante de compra** en la bio ni en los posts. Cuando se defina, se puede retomar la versión completa:
-> *"HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra."* **[PENDIENTE]**
+### ⏸️ Versiones con comprobante de compra (EN PAUSA)
+
+> **No usar hasta definir el proveedor.** Hoy no se menciona el **comprobante de compra** en ningún texto público: bio, posts, FAQ, DMs.
+> Mientras tanto, la frase vigente es: **"Todos nuestros pares son 100% originales."**
+> Cuando el proveedor esté definido y se pueda dar un comprobante con cada par, estas son las versiones para retomar: **[PENDIENTE]**
+
+| Uso | Versión con comprobante (en pausa) |
+|---|---|
+| Línea completa (garantía, posts de marca) | HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra. |
+| Bio de Instagram | Tienda independiente, no afiliada a Golden Goose. Pares con comprobante de compra |
+| FAQ: "¿Los tenis son originales?" | Sí. HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra. |
+| FAQ: "¿Son distribuidores oficiales?" | No. Somos una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra. |
+| DM: "¿Son originales?" | Sí, en HYPE DISTRICT solo manejamos producto original y todos nuestros pares cuentan con comprobante de compra. Somos una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. |
+| Post 11, tip 2 | **Pide comprobante de compra.** Un vendedor serio te lo da sin problema. |
 
 ### Principios
 - **Responder rápido.** Si no se puede resolver en el momento: "Déjame confirmarlo y te escribo hoy mismo".
@@ -109,7 +121,7 @@ Tienda independiente · Golden Goose 100% originales
 > Déjame confirmar disponibilidad y precio de ese modelo en tu talla, y te escribo en un momento. ✨
 
 **"¿Son originales?"**
-> Sí, en HYPE DISTRICT solo manejamos producto original y todos nuestros pares cuentan con comprobante de compra. Somos una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose.
+> Sí, en HYPE DISTRICT todos nuestros pares son 100% originales. Somos una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose.
 
 **"¿Cuánto tarda en llegar?"**
 > Te confirmo el tiempo de entrega exacto para tu pedido antes de que pagues, para que sepas cuándo esperarlo. [PENDIENTE: tiempos reales según proveedor y paquetería.]

@@ -171,9 +171,9 @@ Hashtags base:
 |---|---|
 | 1 (portada) | **¿Cómo saber si unos Golden Goose son originales?** 5 tips antes de comprar |
 | 2 | **1. Compra en un lugar confiable.** Que tenga historial, reseñas reales y datos de contacto claros. |
-| 3 | **2. Pide comprobante de compra.** Un vendedor serio te lo da sin problema. **[REVISAR]** Invita al cliente a pedirnos comprobante. Mantenerlo solo si para el 14 dic ya se puede dar; si no, cambiar el tip. |
+| 3 | **2. Compra en tiendas con políticas claras de devolución.** Si una tienda explica cómo funcionan sus cambios y devoluciones, es señal de que responde por lo que vende. |
 | 4 | **3. Desconfía de precios demasiado bajos.** Si suena demasiado bueno para ser verdad, probablemente lo es. |
-| 5 | **4. Pregunta todo antes de pagar.** Origen del par, caja, accesorios, cambios y devoluciones. Si no te responden claro, mejor no. |
+| 5 | **4. Pregunta todo antes de pagar.** Origen del par, caja y accesorios. Si no te responden claro, mejor no. |
 | 6 | **5. Que cada par se vea un poco distinto es normal.** Su acabado desgastado se hace a mano en Italia, así que no hay dos idénticos. |
 | 7 (cierre) | **HYPE DISTRICT:** Tienda independiente · Golden Goose 100% originales. ¿Dudas? Escríbenos. |
 

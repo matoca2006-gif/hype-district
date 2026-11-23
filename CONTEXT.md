@@ -201,7 +201,8 @@ Todo **[PENDIENTE]**:
 │       └── preguntas-frecuentes.md
 └── campanas/
     └── navidad-2026/
-        └── calendario-contenido.md     # 4 semanas de posts e historias de Instagram
+        ├── calendario-contenido.md     # 4 semanas de posts e historias de Instagram
+        └── brief-semana-1.md           # producción de la semana 1, sin producto
 ```
 
 ### Documentos del proyecto
@@ -214,7 +215,8 @@ Todo **[PENDIENTE]**:
 | [Garantía de autenticidad](docs/politicas/garantia-de-autenticidad.md) | Borrador del compromiso de originalidad | Borrador. Depende del proveedor (**[EN PAUSA]**) |
 | [Preguntas frecuentes](docs/politicas/preguntas-frecuentes.md) | Borrador de FAQ | Borrador. Pagos, envíos y contacto **[PENDIENTE]** |
 | [Plan de tracking](docs/plan-de-tracking.md) | Qué medir (Meta Pixel + GA4), UTMs y KPIs semanales | Listo como plan. Implementación **[PENDIENTE]**, fuera del repo |
-| [Calendario de contenido Navidad 2026](campanas/navidad-2026/calendario-contenido.md) | 4 semanas de posts e historias con textos | Listo. Producción de fotos y videos **[PENDIENTE]** |
+| [Calendario de contenido Navidad 2026](campanas/navidad-2026/calendario-contenido.md) | 4 semanas de posts e historias con textos | Listo. Semana 1 sin producto; semanas 2–4 marcadas 🔶 donde requieren par real |
+| [Brief de la semana 1](campanas/navidad-2026/brief-semana-1.md) | Slides, tomas, captions, historias y entregables del 23 al 29 nov, sin producto | Listo. Responsables **[PENDIENTE]** |
 | [Plantilla de ficha de producto](docs/plantilla-ficha-producto.md) | Cómo describir cada par, con ejemplo de Super-Star | Lista. Tabla de tallas y materiales por **[VERIFICAR]** |
 
 > Las políticas son **borradores**: no se suben al sitio desde aquí.
@@ -273,3 +275,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-17 | Regla: el repo es solo para documentación, planeación y campañas; el sitio en Hostinger queda fuera. Se quitan `snippets/` y `wp-content/` |
 | 2026-11-17 | El tema del proveedor queda **en pausa**; se retoma después |
 | 2026-11-17 | Se agregan guía de marca, borradores de políticas, plan de tracking, calendario de contenido Navidad 2026 y plantilla de ficha de producto |
+| 2026-11-23 | Brief de la semana 1 sin producto (no hay pares en mano). El reel de acabados pasa a la semana 2 y los posts que requieren par real quedan marcados 🔶 |

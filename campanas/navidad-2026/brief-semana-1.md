@@ -31,7 +31,8 @@
 - Tenis de otra marca haciéndose pasar por Golden Goose.
 - Promesas de disponibilidad o de fechas de entrega.
 
-> **Recomendación [PENDIENTE decidir]:** agregar en la bio o en el pie de los posts de marca una línea como *"HYPE DISTRICT es una tienda independiente, no afiliada a Golden Goose."* Así nadie piensa que somos tienda oficial.
+> **Línea de independencia (aprobada 2026-11-23):** *"HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra."*
+> Va en la bio (versión corta en la [Guía de marca](../../docs/guia-de-marca.md)) y se puede usar al pie de los posts de marca, como el Post 1.
 
 ### Formatos
 | Pieza | Tamaño | Proporción |
@@ -54,13 +55,13 @@
 |---|---|---|
 | 1 (portada) | **Golden Goose: la historia detrás de la estrella** | Estrella gráfica simple + "Desliza →" |
 | 2 | **2000 · Marghera, Venecia.** Alessandro Gallo y Francesca Rinaldo fundan Golden Goose. | Año en grande, mapa o línea simple de Italia (ilustración propia) |
-| 3 | **Hechos a mano.** Su acabado desgastado se aplica a mano, por eso no hay dos pares iguales. **[VERIFICAR]** | Textura de papel o lienzo, trazos tipo pincel |
+| 3 | **Acabado hecho a mano.** Su acabado desgastado se hace a mano en Italia, por eso no hay dos pares iguales. | Textura de papel o lienzo, trazos tipo pincel |
 | 4 | **La estrella.** Su sello más reconocible, en el costado de cada par. | Estrella gráfica grande |
 | 5 | **Vividos desde el día uno.** Un diseño que se ve mejor con historia. | Frase en grande, fondo de color |
 | 6 (cierre) | **Muy pronto en HYPE DISTRICT.** Pregunta por tu talla por DM. | Logo de HYPE DISTRICT |
 
 - **Dato verificado (2026-11-17):** fundación en el 2000 en Marghera, Venecia, por Alessandro Gallo y Francesca Rinaldo.
-- **[VERIFICAR] antes de publicar:** el dato de "hecho a mano" del slide 3.
+- **Dato verificado (2026-11-23):** Golden Goose tiene un **acabado desgastado hecho a mano en Italia** ("fatto a mano"). Decir solo eso: **no** decir que todo el tenis es hecho a mano.
 - **Caption:**
   > Nacieron en Marghera, Venecia, en el año 2000, de la mano de Alessandro Gallo y Francesca Rinaldo. Hoy son uno de los sneakers de diseñador más reconocidos del mundo. 🖤
   > Desliza para conocer la historia ➡️
@@ -136,12 +137,12 @@
 | Entregable | Para cuándo | Responsable | Estado |
 |---|---|---|---|
 | Carrusel historia (6 slides) | **Lun 23 nov** (hoy). Si no está listo, recorrer al martes | **[PENDIENTE]** | ☐ |
-| Verificar dato del slide 3 | Antes de publicar el Post 1 | **[PENDIENTE]** | ☐ |
+| Verificar dato del slide 3 | Antes de publicar el Post 1 | Malco | ☑ Verificado 2026-11-23 |
 | Tomas del reel detrás de cámaras | Mar 24 nov | **[PENDIENTE]** | ☐ |
 | Edición del reel | Mié 25 nov | **[PENDIENTE]** | ☐ |
 | Carrusel de looks (flat lay o moodboard) | Jue 26 nov | **[PENDIENTE]** | ☐ |
 | Plantillas de historias (encuestas, quiz, preguntas) | Lun 23 nov | **[PENDIENTE]** | ☐ |
-| Decidir la línea "no afiliada a Golden Goose" | Antes del Post 1 | Malco y socio | ☐ |
+| Decidir la línea "no afiliada a Golden Goose" | Antes del Post 1 | Malco | ☑ Aprobada 2026-11-23. Poner en la bio (ver guía de marca) |
 
 ## 6. Checklist antes de publicar cada pieza
 

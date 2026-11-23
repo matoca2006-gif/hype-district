@@ -12,6 +12,8 @@
 - **No prometer fechas de entrega** ("llega antes de Navidad", "envío inmediato").
 - Llamado a la acción neutral: **"Pregunta por tu talla por DM"** o **"Escríbenos por WhatsApp"**.
 - **No usar fotos oficiales de Golden Goose ni de otras tiendas**, ni el logo oficial de la marca, ni imágenes de IA que imiten el producto.
+- **Golden Goose:** decir "acabado desgastado hecho a mano en Italia". **No** decir que todo el tenis es hecho a mano.
+- **Línea de independencia** (en la bio y al pie de los posts de marca): *"HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra."*
 - Seguir la [Guía de marca](../../docs/guia-de-marca.md): tono cercano, seguro y premium, sin palabras prohibidas.
 - Usar UTMs del [Plan de tracking](../../docs/plan-de-tracking.md) en todos los links (`utm_campaign=navidad-2026`).
 
@@ -40,7 +42,7 @@ Si llega la semana y todavía no hay par, hay dos opciones:
 | 1 | 23–29 nov | **Historia de la marca y quiénes somos (sin producto)** | No. Ver [brief de la semana 1](brief-semana-1.md) |
 | 2 | 30 nov–6 dic | **Lifestyle** | 🔶 Sí, los 4 posts |
 | 3 | 7–13 dic | **Outfits con Golden Goose** | 🔶 Sí, los 3 posts |
-| 4 | 14–20 dic | **Detrás de cámaras + regalo** | 🔶 Sí, posts 10 y 12 |
+| 4 | 14–20 dic | **Detrás de cámaras, autenticidad y regalo** | 🔶 Sí, posts 10 y 12 (el 11 no) |
 
 **Ritmo sugerido por semana:**
 - 3 publicaciones en el feed (lunes, miércoles y viernes; al menos 1 reel).
@@ -96,7 +98,7 @@ Hashtags base:
 - **Visual:** close-ups del desgaste, la estrella y el talón **de un par real**, con música tranquila y elegante.
 - **Texto:**
   > Ese desgaste no es un error: es su firma. ✨
-  > Cada par se termina a mano para que se vea como si ya tuviera historia. **[VERIFICAR]**
+  > Su acabado desgastado se hace a mano en Italia, para que cada par se vea como si ya tuviera historia.
   > Pregunta por tu talla por DM.
 
 ### Post 5 · Miércoles · Carrusel: "Sneakers que suben de nivel cualquier look" · 🔶 REQUIERE PAR REAL
@@ -159,14 +161,28 @@ Hashtags base:
   > Así cuidamos cada par antes de que llegue a ti. 🤍
   > Revisamos, empacamos y lo tratamos como si fuera nuestro.
 
-### Post 11 · Miércoles · Carrusel: "¿Quiénes somos?"
-- **[REVISAR]** Se cruza con el Post 2 de la semana 1, que ya presenta a HYPE DISTRICT. Opciones:
-  - convertirlo en un "gracias por este primer mes", o
-  - cambiarlo por otro tema.
-- **Visual:** fotos del equipo o de manos trabajando, más la historia de cómo empezó HYPE DISTRICT.
+### Post 11 · Miércoles · Carrusel: "Cómo saber si unos Golden Goose son originales"
+- *Sustituye al antiguo "¿Quiénes somos?", que repetía el Post 2 de la semana 1.*
+- **No requiere par real.** Solo diseño gráfico y texto: íconos simples y fondo liso.
+- **No usar** fotos de producto ajenas ni comparaciones con fotos de réplicas de otras cuentas.
+- Son **tips generales de compra segura**, no una guía técnica de autenticación.
+
+| Slide | Texto en pantalla |
+|---|---|
+| 1 (portada) | **¿Cómo saber si unos Golden Goose son originales?** 5 tips antes de comprar |
+| 2 | **1. Compra en un lugar confiable.** Que tenga historial, reseñas reales y datos de contacto claros. |
+| 3 | **2. Pide comprobante de compra.** Un vendedor serio te lo da sin problema. |
+| 4 | **3. Desconfía de precios demasiado bajos.** Si suena demasiado bueno para ser verdad, probablemente lo es. |
+| 5 | **4. Pregunta todo antes de pagar.** Origen del par, caja, accesorios, cambios y devoluciones. Si no te responden claro, mejor no. |
+| 6 | **5. Que cada par se vea un poco distinto es normal.** Su acabado desgastado se hace a mano en Italia, así que no hay dos idénticos. |
+| 7 (cierre) | **En HYPE DISTRICT:** tienda independiente, pares originales y con comprobante de compra. ¿Dudas? Escríbenos. |
+
 - **Texto:**
-  > Empezamos vendiendo por historias de Instagram con una idea: que en México fuera fácil conseguir sneakers de diseñador originales. 👟
-  > Hoy somos HYPE DISTRICT. Gracias por ser parte de esto. 🖤
+  > Comprar sneakers de diseñador debería emocionarte, no preocuparte. 🖤
+  > Te dejamos 5 tips para comprar con confianza, aquí o en cualquier lugar.
+  > Guarda este post y compártelo con quien esté por comprar sus primeros Golden Goose.
+  >
+  > HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.
 
 ### Post 12 · Viernes · Imagen: cierre de campaña · 🔶 REQUIERE PAR REAL
 - **Visual:** foto principal de la campaña con un par de Golden Goose y ambiente navideño.
@@ -190,4 +206,3 @@ Hashtags base:
 - **[PENDIENTE]** Pauta pagada en las semanas 2–4: si habrá, presupuesto y piezas a promocionar. La semana 1 va sin pauta.
 - **[PENDIENTE]** Número de WhatsApp para los llamados a la acción.
 - **[PENDIENTE]** Validar el cierre de la campaña (semana 4) con la estrategia de entrega navideña que se decida.
-- **[PENDIENTE]** Decidir si se agrega la línea "tienda independiente, no afiliada a Golden Goose".

@@ -281,3 +281,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-17 | Se agregan guía de marca, borradores de políticas, plan de tracking, calendario de contenido Navidad 2026 y plantilla de ficha de producto |
 | 2026-11-23 | Brief de la semana 1 sin producto (no hay pares en mano). El reel de acabados pasa a la semana 2 y los posts que requieren par real quedan marcados 🔶 |
 | 2026-11-23 | Contacto de la empresa (Instagram y correo), links de campaña a la página de inicio y semana 1 sin pauta pagada |
+| 2026-11-23 | Línea de independencia aprobada ("tienda independiente, no afiliada ni distribuidora oficial de Golden Goose… con comprobante de compra"). Dato del acabado hecho a mano en Italia verificado. El Post 11 pasa a "Cómo saber si unos Golden Goose son originales" |

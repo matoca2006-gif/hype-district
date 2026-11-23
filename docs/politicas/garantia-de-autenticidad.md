@@ -8,13 +8,18 @@
 
 ## 1. Nuestro compromiso
 
+> **HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.**
+
 En HYPE DISTRICT **solo vendemos producto original**. No vendemos réplicas, copias ni productos "inspirados en".
 
 ## 2. Cómo lo comprobamos
 
-**[PENDIENTE: depende del proveedor]**. Opciones a definir:
+- **Compromiso definido (2026-11-23):** cada par cuenta con **comprobante de compra**.
+- Qué tipo de comprobante (factura, ticket, otro) y cómo se entrega al cliente: **[PENDIENTE: depende del proveedor, tema en pausa]**.
 
-- Comprobante de compra o factura del proveedor.
+Medidas adicionales a evaluar:
+
+- Factura del proveedor.
 - Revisión de etiquetas, códigos y detalles de fabricación de cada par.
 - Autenticación por un servicio externo especializado.
 - Certificado o tarjeta de autenticidad de HYPE DISTRICT incluida en cada pedido.
@@ -32,4 +37,4 @@ En HYPE DISTRICT **solo vendemos producto original**. No vendemos réplicas, cop
 
 ## 5. Sobre Golden Goose
 
-Los sneakers Golden Goose tienen un **acabado desgastado o vintage hecho a mano**. Por eso cada par puede verse un poco distinto. Estas variaciones son características de la marca, **no indican que el producto sea falso ni que tenga defectos**.
+Los sneakers Golden Goose tienen un **acabado desgastado hecho a mano en Italia**. Por eso cada par puede verse un poco distinto. Estas variaciones son características de la marca, **no indican que el producto sea falso ni que tenga defectos**.

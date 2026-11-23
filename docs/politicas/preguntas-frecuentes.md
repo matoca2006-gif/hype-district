@@ -8,10 +8,13 @@
 ## Producto
 
 **¿Los tenis son originales?**
-Sí. En HYPE DISTRICT solo vendemos producto original. **[PENDIENTE: explicar cómo lo comprobamos, según el proveedor.]** Más detalles en la [Garantía de autenticidad](garantia-de-autenticidad.md).
+Sí. HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra. Más detalles en la [Garantía de autenticidad](garantia-de-autenticidad.md).
+
+**¿Son distribuidores oficiales de Golden Goose?**
+No. Somos una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.
 
 **¿Por qué mis Golden Goose se ven desgastados?**
-Es el estilo de la marca. Golden Goose aplica a mano un acabado vintage, así que cada par es ligeramente distinto. No es un defecto.
+Es el estilo de la marca. Golden Goose tiene un acabado desgastado hecho a mano en Italia, así que cada par es ligeramente distinto. No es un defecto.
 
 **¿Qué marcas manejan?**
 Por ahora Golden Goose. Próximamente más marcas de diseñador.

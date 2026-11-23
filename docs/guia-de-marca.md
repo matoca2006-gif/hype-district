@@ -51,7 +51,7 @@ Opciones para elegir:
 - de diseñador, premium
 - tu talla, tallas MX
 - asesoría, te ayudamos
-- hecho a mano, acabado vintage (al hablar de Golden Goose)
+- "acabado desgastado hecho a mano en Italia" (al hablar de Golden Goose). **No** decir que todo el tenis es hecho a mano.
 - regalo, detalle, sorpresa
 - pieza, par, estilo
 
@@ -74,6 +74,21 @@ Opciones para elegir:
 | Correo | hypedistrict111@gmail.com |
 | Sitio | https://hypedistrict.com.mx |
 
+### Línea de independencia
+
+Texto oficial, para el FAQ, la garantía de autenticidad, los posts de marca y una historia destacada:
+
+> HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.
+
+**Texto sugerido para la bio de Instagram.** La bio admite un máximo de 150 caracteres y la línea completa no cabe, así que se usa una versión corta:
+
+```
+Sneakers de diseñador originales 👟 Tallas MX · Envíos a todo México
+Tienda independiente, no afiliada a Golden Goose. Pares con comprobante de compra
+```
+
+> El renglón de la línea de independencia mide unos 80 caracteres. Si el primer renglón no cabe, se recorta o se quita. La línea completa va en una **historia destacada** ("Originales") o en un **post fijado**.
+
 ### Principios
 - **Responder rápido.** Si no se puede resolver en el momento: "Déjame confirmarlo y te escribo hoy mismo".
 - **Saludar por nombre** cuando se conozca.
@@ -93,7 +108,7 @@ Opciones para elegir:
 > Déjame confirmar disponibilidad y precio de ese modelo en tu talla, y te escribo en un momento. ✨
 
 **"¿Son originales?"**
-> Sí, en HYPE DISTRICT solo manejamos producto original. [PENDIENTE: agregar cómo lo comprobamos, por ejemplo con comprobante o etiquetas, según el proveedor.]
+> Sí, en HYPE DISTRICT solo manejamos producto original y todos nuestros pares cuentan con comprobante de compra. Somos una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose.
 
 **"¿Cuánto tarda en llegar?"**
 > Te confirmo el tiempo de entrega exacto para tu pedido antes de que pagues, para que sepas cuándo esperarlo. [PENDIENTE: tiempos reales según proveedor y paquetería.]

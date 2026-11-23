@@ -73,7 +73,7 @@ El modelo más icónico de Golden Goose: piel blanca, estrella negra y un acabad
 ### Descripción larga
 Los **Super-Star** son el sneaker que convirtió a Golden Goose en un referente del estilo de diseñador. Su silueta baja y limpia combina con todo: jeans y playera, un traje relajado o un look de invierno.
 
-Su sello es el **acabado desgastado aplicado a mano** en Italia, con detalles que se ven como si el par ya tuviera historia. Por eso **no hay dos pares exactamente iguales**: ese carácter es parte del diseño, no un defecto.
+Su sello es el **acabado desgastado hecho a mano en Italia**, con detalles que se ven como si el par ya tuviera historia. Por eso **no hay dos pares exactamente iguales**: ese carácter es parte del diseño, no un defecto.
 
 Un clásico para todos los días y un **regalo premium** que se usa y se recuerda.
 

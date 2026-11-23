@@ -13,7 +13,7 @@
 - Llamado a la acción neutral: **"Pregunta por tu talla por DM"** o **"Escríbenos por WhatsApp"**.
 - **No usar fotos oficiales de Golden Goose ni de otras tiendas**, ni el logo oficial de la marca, ni imágenes de IA que imiten el producto.
 - **Golden Goose:** decir "acabado desgastado hecho a mano en Italia". **No** decir que todo el tenis es hecho a mano.
-- **Línea de independencia** (en la bio y al pie de los posts de marca): *"HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra."*
+- **Línea de independencia** (en la bio y al pie de los posts de marca): *"Tienda independiente · Golden Goose 100% originales"*. **No mencionar el comprobante de compra** hasta que se defina el proveedor.
 - Seguir la [Guía de marca](../../docs/guia-de-marca.md): tono cercano, seguro y premium, sin palabras prohibidas.
 - Usar UTMs del [Plan de tracking](../../docs/plan-de-tracking.md) en todos los links (`utm_campaign=navidad-2026`).
 
@@ -171,18 +171,18 @@ Hashtags base:
 |---|---|
 | 1 (portada) | **¿Cómo saber si unos Golden Goose son originales?** 5 tips antes de comprar |
 | 2 | **1. Compra en un lugar confiable.** Que tenga historial, reseñas reales y datos de contacto claros. |
-| 3 | **2. Pide comprobante de compra.** Un vendedor serio te lo da sin problema. |
+| 3 | **2. Pide comprobante de compra.** Un vendedor serio te lo da sin problema. **[REVISAR]** Invita al cliente a pedirnos comprobante. Mantenerlo solo si para el 14 dic ya se puede dar; si no, cambiar el tip. |
 | 4 | **3. Desconfía de precios demasiado bajos.** Si suena demasiado bueno para ser verdad, probablemente lo es. |
 | 5 | **4. Pregunta todo antes de pagar.** Origen del par, caja, accesorios, cambios y devoluciones. Si no te responden claro, mejor no. |
 | 6 | **5. Que cada par se vea un poco distinto es normal.** Su acabado desgastado se hace a mano en Italia, así que no hay dos idénticos. |
-| 7 (cierre) | **En HYPE DISTRICT:** tienda independiente, pares originales y con comprobante de compra. ¿Dudas? Escríbenos. |
+| 7 (cierre) | **HYPE DISTRICT:** Tienda independiente · Golden Goose 100% originales. ¿Dudas? Escríbenos. |
 
 - **Texto:**
   > Comprar sneakers de diseñador debería emocionarte, no preocuparte. 🖤
   > Te dejamos 5 tips para comprar con confianza, aquí o en cualquier lugar.
   > Guarda este post y compártelo con quien esté por comprar sus primeros Golden Goose.
   >
-  > HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.
+  > Tienda independiente · Golden Goose 100% originales.
 
 ### Post 12 · Viernes · Imagen: cierre de campaña · 🔶 REQUIERE PAR REAL
 - **Visual:** foto principal de la campaña con un par de Golden Goose y ambiente navideño.

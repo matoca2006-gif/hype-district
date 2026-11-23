@@ -8,14 +8,14 @@
 
 ## 1. Nuestro compromiso
 
-> **HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.**
+> **HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales.**
+> Agregar "y cuentan con comprobante de compra" cuando se defina el proveedor: **[PENDIENTE]**.
 
 En HYPE DISTRICT **solo vendemos producto original**. No vendemos réplicas, copias ni productos "inspirados en".
 
 ## 2. Cómo lo comprobamos
 
-- **Compromiso definido (2026-11-23):** cada par cuenta con **comprobante de compra**.
-- Qué tipo de comprobante (factura, ticket, otro) y cómo se entrega al cliente: **[PENDIENTE: depende del proveedor, tema en pausa]**.
+- **Comprobante de compra para cada par:** **[PENDIENTE: depende del proveedor, tema en pausa]**. Esto incluye si se ofrecerá, de qué tipo (factura, ticket, otro) y cómo se entrega al cliente. No mencionarlo en público hasta definirlo.
 
 Medidas adicionales a evaluar:
 

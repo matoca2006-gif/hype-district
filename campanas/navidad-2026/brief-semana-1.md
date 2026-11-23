@@ -31,8 +31,9 @@
 - Tenis de otra marca haciéndose pasar por Golden Goose.
 - Promesas de disponibilidad o de fechas de entrega.
 
-> **Línea de independencia (aprobada 2026-11-23):** *"HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra."*
-> Va en la bio (versión corta en la [Guía de marca](../../docs/guia-de-marca.md)) y se puede usar al pie de los posts de marca, como el Post 1.
+> **Línea de independencia:** *"Tienda independiente · Golden Goose 100% originales"*.
+> Va en la bio (ver la [Guía de marca](../../docs/guia-de-marca.md)) y al pie de los posts de marca, como el Post 1.
+> **No mencionar el comprobante de compra** hasta que se defina el proveedor.
 
 ### Formatos
 | Pieza | Tamaño | Proporción |

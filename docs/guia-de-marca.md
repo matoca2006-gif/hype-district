@@ -76,18 +76,19 @@ Opciones para elegir:
 
 ### Línea de independencia
 
-Texto oficial, para el FAQ, la garantía de autenticidad, los posts de marca y una historia destacada:
+**Línea vigente** para la bio de Instagram y los posts de marca:
 
-> HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra.
+> **Tienda independiente · Golden Goose 100% originales**
 
-**Texto sugerido para la bio de Instagram.** La bio admite un máximo de 150 caracteres y la línea completa no cabe, así que se usa una versión corta:
+**Texto sugerido para la bio de Instagram:**
 
 ```
-Sneakers de diseñador originales 👟 Tallas MX · Envíos a todo México
-Tienda independiente, no afiliada a Golden Goose. Pares con comprobante de compra
+Sneakers de diseñador 👟 Tallas MX · Envíos a todo México
+Tienda independiente · Golden Goose 100% originales
 ```
 
-> El renglón de la línea de independencia mide unos 80 caracteres. Si el primer renglón no cabe, se recorta o se quita. La línea completa va en una **historia destacada** ("Originales") o en un **post fijado**.
+> **En pausa hasta definir el proveedor:** no mencionar el **comprobante de compra** en la bio ni en los posts. Cuando se defina, se puede retomar la versión completa:
+> *"HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son originales y cuentan con comprobante de compra."* **[PENDIENTE]**
 
 ### Principios
 - **Responder rápido.** Si no se puede resolver en el momento: "Déjame confirmarlo y te escribo hoy mismo".

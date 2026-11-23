@@ -78,4 +78,4 @@ Escríbenos y te ayudamos a calcularla. **[PENDIENTE: ¿se permite cambio de tal
 ## Contacto
 
 **¿Cómo los contacto?**
-Por Instagram **[PENDIENTE: @usuario]**, WhatsApp **[PENDIENTE: número]** o correo **[PENDIENTE]**.
+Por Instagram `@hype__district__`, WhatsApp **[PENDIENTE: número]** o correo **hypedistrict111@gmail.com**.

@@ -65,6 +65,15 @@ Opciones para elegir:
 
 ## 5. Cómo hablarle al cliente en Instagram y WhatsApp
 
+### Datos de contacto oficiales
+
+| Canal | Dato |
+|---|---|
+| Instagram | `@hype__district__` |
+| WhatsApp | **[PENDIENTE: número]** |
+| Correo | hypedistrict111@gmail.com |
+| Sitio | https://hypedistrict.com.mx |
+
 ### Principios
 - **Responder rápido.** Si no se puede resolver en el momento: "Déjame confirmarlo y te escribo hoy mismo".
 - **Saludar por nombre** cuando se conozca.

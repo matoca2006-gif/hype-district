@@ -15,6 +15,16 @@
 - Seguir la [Guía de marca](../../docs/guia-de-marca.md): tono cercano, seguro y premium, sin palabras prohibidas.
 - Usar UTMs del [Plan de tracking](../../docs/plan-de-tracking.md) en todos los links (`utm_campaign=navidad-2026`).
 
+## Datos de la campaña
+
+| | |
+|---|---|
+| Cuenta | Instagram `@hype__district__` |
+| Destino de los links | **Página de inicio:** https://hypedistrict.com.mx (con UTM) |
+| WhatsApp | **[PENDIENTE: número]** |
+| Correo | hypedistrict111@gmail.com |
+| Pauta pagada | **Semana 1: sin pauta** (solo orgánico). Semanas 2–4: **[PENDIENTE]** |
+
 ## 🔶 Posts que requieren par real
 
 Hoy **no hay pares en mano**. Los posts marcados con **🔶 REQUIERE PAR REAL** solo se producen cuando haya un par físico.
@@ -177,7 +187,7 @@ Hashtags base:
 
 - **[PENDIENTE]** Contar con al menos un par real antes del **30 nov** (inicio de la semana 2). Si no hay par, adaptar o recorrer los posts 🔶.
 - **[PENDIENTE]** Producción de fotos y videos de las semanas 2–4 (quién, cuándo, con qué pares).
-- **[PENDIENTE]** Si hay pauta pagada: presupuesto y piezas a promocionar.
-- **[PENDIENTE]** Definir si la campaña apunta a la landing page o a la página de inicio.
+- **[PENDIENTE]** Pauta pagada en las semanas 2–4: si habrá, presupuesto y piezas a promocionar. La semana 1 va sin pauta.
+- **[PENDIENTE]** Número de WhatsApp para los llamados a la acción.
 - **[PENDIENTE]** Validar el cierre de la campaña (semana 4) con la estrategia de entrega navideña que se decida.
 - **[PENDIENTE]** Decidir si se agrega la línea "tienda independiente, no afiliada a Golden Goose".

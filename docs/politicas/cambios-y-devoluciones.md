@@ -11,7 +11,7 @@
 Este derecho aplica a **todas las compras** en hypedistrict.com.mx, incluidas las compras sobre pedido, y **no se puede renunciar a él**.
 
 - **Plazo:** tienes **5 días hábiles a partir de la entrega** del producto para revocar tu compra, sin necesidad de dar un motivo.
-- **Cómo avisarnos:** por un medio que deje constancia. Por ejemplo, correo a **[PENDIENTE: correo de la empresa]** o mensaje de WhatsApp **[PENDIENTE: número]**, con tu número de pedido.
+- **Cómo avisarnos:** por un medio que deje constancia. Por ejemplo, correo a **hypedistrict111@gmail.com** o mensaje de WhatsApp **[PENDIENTE: número]**, con tu número de pedido.
 - **Devolución del producto:** devuelves el par que recibiste.
 - **Reembolso:** te devolvemos **lo que pagaste**.
   - Forma de reembolso: **[PENDIENTE: depende de la pasarela de pago]**.
@@ -59,6 +59,6 @@ Estas exclusiones aplican **solo al cambio de talla** del punto 2, no al derecho
 
 ## 6. Cómo solicitarlo
 
-1. Escríbenos por WhatsApp **[PENDIENTE: número]** o a **[PENDIENTE: correo de la empresa]** con tu número de pedido. Indica si es una **revocación** o un **cambio de talla**.
+1. Escríbenos por WhatsApp **[PENDIENTE: número]** o a **hypedistrict111@gmail.com** con tu número de pedido. Indica si es una **revocación** o un **cambio de talla**.
 2. Te confirmamos la recepción de tu solicitud y te enviamos las instrucciones de envío.
 3. Al recibir el par, procesamos el reembolso o el cambio.

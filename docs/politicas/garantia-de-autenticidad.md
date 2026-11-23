@@ -26,7 +26,7 @@ En HYPE DISTRICT **solo vendemos producto original**. No vendemos réplicas, cop
 
 ## 4. Si tienes dudas sobre tu par
 
-- Escríbenos a **[PENDIENTE: WhatsApp / correo]** con fotos del producto, la caja y las etiquetas.
+- Escríbenos a **hypedistrict111@gmail.com** o por WhatsApp **[PENDIENTE: número]** con fotos del producto, la caja y las etiquetas.
 - Revisaremos tu caso en un máximo de **[PENDIENTE]** días hábiles.
 - Si se confirmara que un par vendido por HYPE DISTRICT no es original: **[PENDIENTE: compromiso, por ejemplo reembolso completo]**.
 

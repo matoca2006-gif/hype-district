@@ -33,7 +33,8 @@ Los pedidos tienen dos tiempos:
 
 ## 5. Seguimiento
 
-- Al enviar el pedido, mandamos el número de guía por **[PENDIENTE: WhatsApp / correo]**.
+- Al enviar el pedido, mandamos el número de guía por WhatsApp **[PENDIENTE: número]** o por correo electrónico desde **hypedistrict111@gmail.com**.
+- Para dudas sobre tu envío, escríbenos por Instagram (`@hype__district__`), WhatsApp o correo.
 - Si el pedido tiene algún retraso, avisamos al cliente de forma proactiva.
 
 ## 6. Recepción del pedido

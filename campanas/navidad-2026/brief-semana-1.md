@@ -9,6 +9,8 @@
 
 ## 1. Objetivo de la semana
 
+> **Cuenta:** `@hype__district__` · **Links:** página de inicio (https://hypedistrict.com.mx) con UTM · **Pauta:** sin pauta pagada esta semana, solo orgánico.
+
 - Presentar **HYPE DISTRICT**: quiénes somos, por qué existimos y qué estamos construyendo.
 - Despertar interés en **Golden Goose** a través de su historia y su estilo.
 - Empezar conversación: encuestas, preguntas y DMs.
@@ -65,7 +67,7 @@
   > ¿Ya conocías Golden Goose? Cuéntanos en los comentarios.
   >
   > #HypeDistrict #GoldenGoose #SneakersMexico #SneakersDeDiseñador
-- **Link (bio o historia):** `?utm_source=instagram&utm_medium=bio&utm_campaign=navidad-2026&utm_content=s1-historia`
+- **Link (bio o historia), a la página de inicio:** `https://hypedistrict.com.mx/?utm_source=instagram&utm_medium=bio&utm_campaign=navidad-2026&utm_content=s1-historia`
 
 ### Post 2 · Miércoles 25 nov · Reel: "Así estamos armando HYPE DISTRICT"
 - **Formato:** reel de 20–30 s. Detrás de cámaras **sin producto**.

@@ -38,7 +38,10 @@
 | Profesora (clase con Gennova Innovation) | Revisa avances de tracking, landing page y campañas | Carpeta compartida con las ligas del sitio |
 | Asesora de ventas | Recomendó vender a todo México y empezar con Golden Goose, luego Veja | — |
 
-- La empresa tiene un **correo propio**. La cuenta de Instagram del negocio está registrada con ese correo.
+- **Contacto de la empresa:**
+  - Instagram: `@hype__district__`
+  - Correo: hypedistrict111@gmail.com (la cuenta de Instagram está registrada con este correo)
+  - WhatsApp: **[PENDIENTE: número]**
 - Hostinger y el sitio están registrados con el **correo personal** de Malco.
 
 ## 4. Clientes
@@ -142,7 +145,8 @@ Opciones por decidir:
 - **Canal histórico:** historias de Instagram.
 - **Canal de pauta:** **[SUPUESTO]** Meta (Instagram y Facebook). Falta confirmar.
 - **Herramientas de tracking:** **[PENDIENTE]** Meta Pixel, GA4, Google Tag Manager, TikTok Pixel.
-- **Landing page:** existe. **[PENDIENTE]** si es una página aparte para la campaña o la página de inicio.
+- **Landing page:** existe. Los links de la campaña navideña van a la **página de inicio** (https://hypedistrict.com.mx) con UTM.
+- **Pauta pagada:** la semana 1 de la campaña navideña va **sin pauta**, solo orgánico. Semanas 2–4: **[PENDIENTE]**.
 - **Campaña activa:** Golden Goose como regalo de Navidad (nov–dic 2026).
 - El tracking, la landing page y las campañas son el foco de la clase con Gennova Innovation.
 
@@ -252,7 +256,7 @@ Todo **[PENDIENTE]**:
 | 8 | Cómo comprobar la autenticidad | Alta |
 | 9 | Rol y accesos del socio | Media |
 | 10 | ¿Instagram en paralelo? | Media |
-| 11 | Landing aparte o página de inicio | Media |
+| 11 | Número de WhatsApp de la empresa | Alta |
 | 12 | Metas numéricas por etapa | Media |
 | 13 | Fechas de entrega de la clase | Media |
 | 14 | Constitución formal y CFDI | Media |
@@ -276,3 +280,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-17 | El tema del proveedor queda **en pausa**; se retoma después |
 | 2026-11-17 | Se agregan guía de marca, borradores de políticas, plan de tracking, calendario de contenido Navidad 2026 y plantilla de ficha de producto |
 | 2026-11-23 | Brief de la semana 1 sin producto (no hay pares en mano). El reel de acabados pasa a la semana 2 y los posts que requieren par real quedan marcados 🔶 |
+| 2026-11-23 | Contacto de la empresa (Instagram y correo), links de campaña a la página de inicio y semana 1 sin pauta pagada |

@@ -5,10 +5,12 @@
 > Convención: **[PENDIENTE]** = no definido aún · **[SUPUESTO]** = asumido, falta confirmar · **[URGENTE]** = bloquea la temporada navideña · **[EN PAUSA]** = detenido a propósito, se retoma después.
 
 > ## ⚠️ Regla del repositorio
-> **Este repositorio es solo para documentación, planeación y campañas.**
+> **Este repositorio es para documentación, planeación, campañas y el sitio académico `web/`.**
 > El sitio en Hostinger (WordPress, WooCommerce, Kadence y su child theme, Elementor, la base de datos y los archivos del servidor) **queda fuera del repositorio**:
-> - No se sube al repo ningún archivo del sitio: ni el child theme, ni código, plugins, respaldos o exportaciones.
-> - Ningún colaborador ni asistente de IA accede, descarga ni modifica el sitio como parte del trabajo de este repositorio.
+> - No se sube al repo ningún archivo del sitio de Hostinger: ni el child theme, ni código, plugins, respaldos o exportaciones.
+> - Ningún colaborador ni asistente de IA accede, descarga ni modifica el sitio de Hostinger como parte del trabajo de este repositorio.
+>
+> **Excepción permitida: `web/`.** Es un sitio independiente de HYPE DISTRICT para la **materia de programación**, hecho en HTML, CSS y JavaScript puro, con productos y precios de demostración. No es el sitio de Hostinger, no usa WordPress y **no se sube a Hostinger**.
 
 ---
 
@@ -172,13 +174,14 @@ Todo **[PENDIENTE]**:
 ## 13. Control de versiones (Git)
 
 - **Remoto:** https://github.com/matoca2006-gif/hype-district (privado), rama `main`.
-- **Regla:** el repositorio es **solo para documentación, planeación y campañas**. El sitio en Hostinger queda fuera (ver la regla al inicio).
+- **Regla:** el repositorio es para **documentación, planeación, campañas y el sitio académico `web/`**. El sitio en Hostinger queda fuera (ver la regla al inicio).
 
 ### Qué se versiona
 
 - Documentación (`CONTEXT.md`, `PRODUCT.md`, `DESIGN.md`, `docs/`)
 - Planeación y campañas (`campanas/`), incluidas las plantillas gráficas de Instagram (HTML/CSS y sus PNG)
 - Contexto de diseño de Impeccable (`.impeccable/design.json`, `.impeccable/surfaces/`)
+- Sitio académico `web/` (materia de programación): HTML, CSS y JavaScript puro, con datos de demostración en `web/data/`
 
 ### Qué NO se versiona (nunca)
 
@@ -276,7 +279,7 @@ Todo **[PENDIENTE]**:
 ## 16. Notas para asistentes de IA
 
 - Responder en **español**.
-- **No acceder, descargar ni modificar el sitio** (Hostinger, WordPress, WooCommerce, Kadence o su child theme, Elementor, la base de datos). No subir al repositorio ningún archivo del sitio. El trabajo aquí es solo documentación, planeación y campañas.
+- **No acceder, descargar ni modificar el sitio** (Hostinger, WordPress, WooCommerce, Kadence o su child theme, Elementor, la base de datos). No subir al repositorio ningún archivo del sitio de Hostinger. El trabajo aquí es documentación, planeación, campañas y el sitio académico `web/`, que es independiente y nunca se sube a Hostinger.
 - El tema del **proveedor está en pausa**. No proponerlo como siguiente paso hasta que Malco lo reactive.
 - No sugerir cambiar el stack (WordPress, WooCommerce, Kadence, Elementor Free, Hostinger) salvo que se pida.
 - No inventar datos marcados como **[PENDIENTE]**. Preguntar.
@@ -296,3 +299,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-23 | Se quita la mención al comprobante de compra en la bio y los posts de marca (queda "Tienda independiente · Golden Goose 100% originales"). En la garantía de autenticidad, el comprobante queda **[PENDIENTE]** hasta definir el proveedor |
 | 2026-11-23 | Se quita el comprobante también del FAQ y de la plantilla de DM ("Todos nuestros pares son 100% originales"). Tip 2 del Post 11 cambia a "políticas claras de devolución". Las versiones con comprobante quedan en pausa en la guía de marca |
 | 2026-11-23 | Plantillas de los posts de la semana 1 con Impeccable (mundo visual «Etiqueta de caja», revisión final: ship). Se agregan `PRODUCT.md` y `DESIGN.md` |
+| 2026-11-23 | La regla del repositorio permite `web/`: sitio académico independiente (materia de programación) en HTML, CSS y JS puro. El sitio de Hostinger sigue fuera |

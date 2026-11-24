@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T12:00:00Z",
+  "title": "Design System: HYPE DISTRICT",
+  "extensions": {
+    "status": "Sistema propuesto y construido para las plantillas de Instagram de Navidad 2026, semana 1 (campanas/navidad-2026/posts-semana-1/). Colores y tipografías oficiales de marca siguen por definir en docs/guia-de-marca.md.",
+    "colorMeta": {
+      "rojo": { "role": "primary", "displayName": "Rojo Señal", "canonical": "#e0322b", "tonalRamp": ["#3d0d0b", "#6b1713", "#9a1f1a", "#b8231d", "#e0322b", "#ec6b62", "#f5a8a2", "#fde4e2"] },
+      "carton": { "role": "neutral", "displayName": "Cartón de Caja", "canonical": "#1a1a1a", "tonalRamp": ["#0d0d0d", "#1a1a1a", "#333333", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#f2f2f2"] },
+      "etiqueta": { "role": "neutral", "displayName": "Papel de Etiqueta", "canonical": "#ffffff", "tonalRamp": ["#262626", "#474747", "#6b6b6b", "#949494", "#bdbdbd", "#dedede", "#f2f2f2", "#ffffff"] },
+      "tinta": { "role": "neutral", "displayName": "Tinta", "canonical": "#111111", "tonalRamp": ["#111111", "#2b2b2b", "#454545", "#666666", "#8a8a8a", "#b0b0b0", "#d6d6d6", "#f0f0f0"] },
+      "sobre-carton": { "role": "neutral", "displayName": "Blanco Hueso", "canonical": "#f2efea", "tonalRamp": ["#2a2824", "#4a4640", "#6e6960", "#948e84", "#b8b2a8", "#d6d1c9", "#f2efea", "#faf8f5"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Una cifra protagonista que llena la etiqueta; una por lámina como máximo." },
+      "headline": { "displayName": "Headline", "purpose": "Título de lámina corto, en mayúsculas con text-wrap: balance." },
+      "headline-md": { "displayName": "Headline MD", "purpose": "Títulos medianos." },
+      "headline-sm": { "displayName": "Headline SM", "purpose": "Títulos largos." },
+      "lede": { "displayName": "Lede", "purpose": "Una frase de apoyo bajo el título, máx. 22ch." },
+      "field-value": { "displayName": "Field value", "purpose": "Valor de un campo de la retícula; variante de 34px/1.08 para valores largos." },
+      "field-key": { "displayName": "Field key", "purpose": "Claves de campo, cabeceras de lista, lotes, folios y pie, en Archivo Narrow mayúsculas espaciado (22–26px, 0.10–0.16em)." },
+      "wordmark": { "displayName": "Wordmark", "purpose": "HYPE DISTRICT arriba a la izquierda sobre el cartón." },
+      "action": { "displayName": "Action", "purpose": "Texto de la píldora roja de acción." }
+    },
+    "shadows": [
+      { "name": "etiqueta", "value": "0 2px 3px rgba(0,0,0,.35), 0 18px 40px -18px rgba(0,0,0,.6)", "purpose": "Única sombra del sistema: la etiqueta adhesiva sobre el cartón." },
+      { "name": "etiqueta-overlay", "value": "0 2px 3px rgba(0,0,0,.25), 0 24px 60px -20px rgba(0,0,0,.55)", "purpose": "Etiqueta de la variante superpuesta de reel, sobre video." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(.16,1,.3,1)", "purpose": "Elevación de miniaturas en la vista previa (translateY(-4px), 0.5s), sólo con prefers-reduced-motion: no-preference. Las láminas exportadas son estáticas." }
+    ],
+    "breakpoints": [
+      { "name": "lamina-feed", "value": "1080x1350" },
+      { "name": "lamina-reel", "value": "1080x1920" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Etiqueta",
+      "kind": "card",
+      "refersTo": "etiqueta",
+      "description": "El adhesivo blanco sobre cartón; única superficie de lectura y única con sombra.",
+      "html": "<div class=\"ds-floor\"><div class=\"ds-etiqueta\"><h2 class=\"ds-etiqueta-title\">La estrella</h2><p class=\"ds-etiqueta-lede\">Su sello más reconocible, en el costado de cada par.</p></div></div>",
+      "css": ".ds-floor { background: #1a1a1a; padding: 24px; } .ds-etiqueta { background: #ffffff; color: #111111; border-radius: 14px; padding: 28px 28px 22px; box-shadow: 0 2px 3px rgba(0,0,0,.35), 0 18px 40px -18px rgba(0,0,0,.6); font-family: Archivo, sans-serif; } .ds-etiqueta-title { margin: 0; font-weight: 900; font-size: 48px; line-height: 1.02; letter-spacing: -.035em; text-transform: uppercase; } .ds-etiqueta-lede { margin: 14px 0 0; font-weight: 500; font-size: 20px; line-height: 1.18; max-width: 22ch; }"
+    },
+    {
+      "name": "Retícula de campos",
+      "kind": "custom",
+      "refersTo": "campo",
+      "description": "Campos clave/valor en columnas iguales con filetes de 3px; la casilla MX va en rojo.",
+      "html": "<dl class=\"ds-fields\"><div><dt>Marca</dt><dd>Golden Goose</dd></div><div><dt>Desde</dt><dd>2000</dd></div><div class=\"ds-fields-mx\"><dt>Numeración</dt><dd>MX</dd></div></dl>",
+      "css": ".ds-fields { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; background: #ffffff; color: #111111; border-top: 3px solid #111111; border-bottom: 3px solid #111111; font-family: Archivo, sans-serif; } .ds-fields > div { padding: 10px 12px 12px; border-left: 3px solid #111111; } .ds-fields > div:first-child { border-left: 0; padding-left: 0; } .ds-fields dt { font-family: 'Archivo Narrow', Archivo, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; } .ds-fields dd { margin: 4px 0 0; font-weight: 800; font-size: 22px; line-height: 1; letter-spacing: -.02em; } .ds-fields .ds-fields-mx { background: #e0322b; color: #ffffff; padding-left: 12px; }"
+    },
+    {
+      "name": "Acción",
+      "kind": "button",
+      "refersTo": "accion",
+      "description": "Píldora roja con verbo y flecha SVG; vive sobre el cartón, fuera de la etiqueta.",
+      "html": "<a class=\"ds-accion\" href=\"#\">Desliza <svg viewBox=\"0 0 56 28\" aria-hidden=\"true\"><path d=\"M2 14h46M36 3l12 11-12 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-accion { display: inline-flex; align-items: center; gap: 10px; background: #e0322b; color: #ffffff; padding: 11px 16px 11px 18px; border-radius: 999px; font-family: Archivo, sans-serif; font-weight: 900; font-size: 20px; letter-spacing: -.01em; text-transform: uppercase; text-decoration: none; white-space: nowrap; } .ds-accion svg { width: 28px; height: 14px; } .ds-accion:hover { background: #b8231d; } .ds-accion:focus-visible { outline: 3px solid #e0322b; outline-offset: 4px; }"
+    },
+    {
+      "name": "Lote y código de barras",
+      "kind": "custom",
+      "refersTo": "etiqueta",
+      "description": "Franja de código de barras decorativa con el lote legible en Narrow; cierra cada etiqueta.",
+      "html": "<div class=\"ds-lot\"><svg viewBox=\"0 0 60 40\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect x=\"0\" width=\"4\" height=\"40\"/><rect x=\"6\" width=\"2\" height=\"40\"/><rect x=\"12\" width=\"6\" height=\"40\"/><rect x=\"20\" width=\"2\" height=\"40\"/><rect x=\"26\" width=\"4\" height=\"40\"/><rect x=\"34\" width=\"2\" height=\"40\"/><rect x=\"38\" width=\"6\" height=\"40\"/><rect x=\"48\" width=\"2\" height=\"40\"/><rect x=\"54\" width=\"4\" height=\"40\"/></svg><span>LOTE HD·S1·01</span></div>",
+      "css": ".ds-lot { display: flex; align-items: end; gap: 14px; background: #ffffff; color: #111111; padding: 12px; } .ds-lot svg { flex: 1; height: 40px; display: block; fill: #111111; } .ds-lot span { font-family: 'Archivo Narrow', Archivo, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .14em; font-variant-numeric: tabular-nums; white-space: nowrap; }"
+    },
+    {
+      "name": "Lista de contenido",
+      "kind": "custom",
+      "refersTo": "campo",
+      "description": "El contenido de la caja: filas con cantidad tabular en Narrow y prenda en 800, separadas por filetes.",
+      "html": "<ol class=\"ds-contents\"><li class=\"ds-contents-head\"><span class=\"ds-q\">Cant.</span>Prenda</li><li><span class=\"ds-q\">01</span>Jeans rectos</li><li><span class=\"ds-q\">01</span>Playera blanca</li><li class=\"ds-contents-plus\"><span class=\"ds-q\">+</span>Tus sneakers blancos</li></ol>",
+      "css": ".ds-contents { list-style: none; margin: 0; padding: 0 12px; background: #ffffff; color: #111111; border-top: 3px solid #111111; font-family: Archivo, sans-serif; } .ds-contents li { display: flex; align-items: baseline; gap: 12px; padding: 10px 0; border-bottom: 3px solid #111111; font-weight: 800; font-size: 22px; line-height: 1.05; letter-spacing: -.02em; } .ds-q { font-family: 'Archivo Narrow', Archivo, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .12em; min-width: 3.2ch; font-variant-numeric: tabular-nums; } .ds-contents .ds-contents-head { padding: 6px 0; font-family: 'Archivo Narrow', Archivo, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; } .ds-contents .ds-contents-plus { font-weight: 500; }"
+    },
+    {
+      "name": "Fila de muestras",
+      "kind": "custom",
+      "refersTo": "etiqueta",
+      "description": "Paleta de un look: tres celdas con bloque de color y nombre en Narrow. Los rellenos son contenido del look, no tokens.",
+      "html": "<div class=\"ds-swatches\"><div><i style=\"background:#3d5f8c\"></i><span>Índigo</span></div><div><i style=\"background:#f6f5f1\"></i><span>Blanco</span></div><div><i style=\"background:#7b9cc4\"></i><span>Mezclilla clara</span></div></div>",
+      "css": ".ds-swatches { display: grid; grid-template-columns: repeat(3, 1fr); background: #ffffff; color: #111111; border: 3px solid #111111; } .ds-swatches > div { border-left: 3px solid #111111; } .ds-swatches > div:first-child { border-left: 0; } .ds-swatches i { display: block; height: 32px; border-bottom: 3px solid #111111; } .ds-swatches span { display: block; padding: 6px 8px 7px; font-family: 'Archivo Narrow', Archivo, sans-serif; font-weight: 700; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Rejilla de tallas",
+      "kind": "chip",
+      "refersTo": "campo",
+      "description": "Celdas iguales con borde de 3px y cifras 900 tabulares; tallas MX u opciones de respuesta.",
+      "html": "<div class=\"ds-sizes\"><span>1</span><span>2</span><span>3</span></div>",
+      "css": ".ds-sizes { display: grid; grid-template-columns: repeat(3, 1fr); background: #ffffff; color: #111111; border: 3px solid #111111; font-family: Archivo, sans-serif; } .ds-sizes span { padding: 8px 0 10px; text-align: center; font-weight: 900; font-size: 24px; letter-spacing: -.02em; border-left: 3px solid #111111; font-variant-numeric: tabular-nums; } .ds-sizes span:first-child { border-left: 0; }"
+    },
+    {
+      "name": "Esquinas del cartón",
+      "kind": "nav",
+      "refersTo": "lamina-feed",
+      "description": "Marca arriba a la izquierda y folio de lote arriba a la derecha, sobre el cartón.",
+      "html": "<div class=\"ds-corners\"><span class=\"ds-wordmark\">HYPE DISTRICT</span><span class=\"ds-folio\">HD·S1·01/06</span></div>",
+      "css": ".ds-corners { display: flex; justify-content: space-between; align-items: baseline; background: #1a1a1a; color: #f2efea; padding: 16px 24px; } .ds-wordmark { font-family: Archivo, sans-serif; font-weight: 900; font-size: 16px; letter-spacing: .02em; text-transform: uppercase; } .ds-folio { font-family: 'Archivo Narrow', Archivo, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Etiqueta de caja",
+    "overview": "Cada lámina es la etiqueta pegada en una caja de sneakers. El suelo es cartón casi negro a sangre; encima va una sola etiqueta adhesiva blanca, la única superficie de lectura. La información se ordena como en un inventario: campos con nombre (MARCA, DESDE, NUMERACIÓN), filetes negros que arman la retícula, un código de lote legible y una franja de código de barras decorativa. La talla MX es el dato estrella y es lo único que se pinta de rojo, junto con la acción.\n\nEl tono es de tienda seria y cuidadosa, no de lujo minimalista: títulos enormes en Archivo 900 en mayúsculas que llenan la etiqueta, datos secos en Archivo Narrow espaciado, cero fotografía de producto. El premium sale del orden y del oficio tipográfico, no de la exageración. Se rechaza el post de lujo con foto de producto al centro.\n\nLa densidad es alta pero ordenada: todo cabe en la etiqueta, y lo que vive fuera (marca, lote, acción, pie) se queda en el cartón, alineado al margen de 96 px.",
+    "keyCharacteristics": [
+      "Suelo de cartón oscuro a sangre y una sola etiqueta blanca por lámina.",
+      "Retículas de campos con filetes de 3 px en tinta.",
+      "Rojo reservado para la casilla MX y la acción.",
+      "Archivo pesado en mayúsculas para títulos; Archivo Narrow espaciado para claves y metadatos.",
+      "Código de lote legible y código de barras decorativo como firma."
+    ],
+    "rules": [
+      { "name": "The Tres Pasos Rule", "body": "El título usa headline, headline-md o headline-sm según su longitud, o display para una sola cifra. Un tamaño fuera de esos pasos es una excepción de lámina, no una regla.", "section": "typography" },
+      { "name": "The Una Sola Señal Rule", "body": "El rojo sólo aparece en la casilla MX y en la acción. Nunca en títulos, filetes ni decoración. Si una lámina no tiene casilla MX ni acción, no lleva rojo.", "section": "colors" },
+      { "name": "The Paleta Es Contenido Rule", "body": "Los colores de las muestras de los looks (índigo, camel, carbón…) son datos del contenido, no tokens del sistema. Se escriben por look y no se reutilizan como acentos.", "section": "colors" },
+      { "name": "The Dos Anchos Rule", "body": "Archivo ancho para lo que se lee de lejos (títulos, valores, acción); Archivo Narrow espaciado para lo que nombra o clasifica (claves, lotes, cantidades). No se cruzan.", "section": "typography" },
+      { "name": "The Cifras Tabulares Rule", "body": "Lotes, cantidades y tallas usan `font-variant-numeric: tabular-nums`.", "section": "typography" },
+      { "name": "The Un Solo Adhesivo Rule", "body": "Una etiqueta por lámina y sólo ella tiene sombra. La jerarquía dentro de la etiqueta se resuelve con filetes y peso tipográfico, nunca con más capas.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** poner una sola etiqueta blanca por lámina sobre cartón a sangre, con margen lateral de 96 px.",
+      "**Do** expresar los datos como campos con clave y valor separados por filetes de 3 px en tinta.",
+      "**Do** reservar el rojo para la casilla MX y la píldora de acción.",
+      "**Do** cerrar cada etiqueta con el código de barras decorativo y un lote legible.",
+      "**Do** usar Archivo 900 en mayúsculas para títulos y Archivo Narrow espaciado para claves, lotes y folios.",
+      "**Do** dibujar iconos como SVG de trazo en `currentColor`."
+    ],
+    "donts": [
+      "**Don't** centrar una foto de producto como protagonista; la etiqueta es el protagonista.",
+      "**Don't** usar el rojo en títulos, filetes, fondos de etiqueta o decoración.",
+      "**Don't** apilar superficies con sombra dentro de la etiqueta ni poner más de una etiqueta por lámina.",
+      "**Don't** usar el logo oficial de Golden Goose; la estrella es siempre un dibujo de trazo propio.",
+      "**Don't** redondear celdas, tallas o muestras; sólo la etiqueta y la píldora tienen radio."
+    ]
+  }
+}

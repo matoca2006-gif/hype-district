@@ -27,13 +27,14 @@ export async function cargarProductos() {
 // Mensaje cuando la página se abre sin servidor (file://) o falla la carga.
 export function mensajeErrorCarga(contenedor) {
   const sinServidor = location.protocol === 'file:';
+  const tag = contenedor.tagName === 'UL' || contenedor.tagName === 'OL' ? 'li' : 'div';
   contenedor.innerHTML = `
-    <div class="estado" role="alert">
+    <${tag} class="estado" role="alert">
       <p class="titulo sm">No pudimos cargar los productos</p>
       <p>${sinServidor
         ? 'Abriste el archivo directamente. Este sitio lee <code>data/productos.json</code>, así que necesita un servidor local: ejecuta <code>web/servir.ps1</code> (o «Live Server» en VS Code) y abre <code>http://localhost:8080/web/</code>.'
         : 'Recarga la página. Si el problema sigue, revisa que exista <code>web/data/productos.json</code>.'}</p>
-    </div>`;
+    </${tag}>`;
 }
 
 // ---------- Carrito en localStorage ----------

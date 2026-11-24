@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HYPE DISTRICT · Sneakers de diseñador en tu talla MX</title>
+<meta name="description" content="Sitio académico de HYPE DISTRICT: sneakers de diseñador originales en tallas MX. Demostración para la materia de programación.">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/inicio.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca" href="index.html">HYPE DISTRICT</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="square"/></svg>
+      <span class="visualmente-oculto">Abrir menú</span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="ayuda.html">Ayuda</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+      <a class="carrito-enlace" href="carrito.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13L4 8Zm4 0V6a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        Carrito <span data-contador-carrito>00</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+
+  <section class="hero" aria-labelledby="hero-titulo">
+    <div class="etiqueta">
+      <svg class="estrella" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 61.8,34.6 94.2,35.6 69.1,56.4 77.9,88 50,70.4 22.1,88 30.9,56.4 5.8,35.6 38.2,34.6" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+      <h1 id="hero-titulo" class="titulo">Sneakers de diseñador, en tu talla MX</h1>
+      <p class="lede">Golden Goose <strong>originales</strong> en un solo lugar, con asesoría por DM y envíos a todo México.</p>
+      <dl class="campos">
+        <div><dt>Marca</dt><dd>Golden Goose</dd></div>
+        <div class="mx"><dt>Numeración</dt><dd>MX</dd></div>
+        <div><dt>Envíos</dt><dd>A todo México</dd></div>
+      </dl>
+      <div class="hero-acciones">
+        <a class="accion" href="catalogo.html">Ver catálogo
+          <svg viewBox="0 0 56 28" aria-hidden="true"><path d="M2 14h46M36 3l12 11-12 11" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/></svg>
+        </a>
+        <a class="boton-secundario" href="#como-comprar">Cómo comprar</a>
+      </div>
+      <div class="lote"><svg data-code="HDWEB01"></svg><span>LOTE HD·WEB·01</span></div>
+    </div>
+
+    <div class="hero-lado">
+      <p class="clave">Destacado de la semana</p>
+      <div id="hero-destacado" class="hero-lado"></div>
+    </div>
+  </section>
+
+  <section class="seccion" id="como-comprar" aria-labelledby="comprar-titulo">
+    <div class="etiqueta">
+      <h2 id="comprar-titulo" class="titulo md">Cómo comprar</h2>
+      <ol class="contenido" style="margin-top: var(--aire-bloque)">
+        <li><span class="q">01</span><div><strong>Elige el modelo y tu talla MX</strong><p>Filtra el catálogo por modelo, talla y precio. Si no sabes tu talla, te ayudamos.</p></div></li>
+        <li><span class="q">02</span><div><strong>Agrégalo al carrito</strong><p>O escríbenos por Instagram con el modelo que te interesa.</p></div></li>
+        <li><span class="q">03</span><div><strong>Te confirmamos todo antes de pagar</strong><p>Disponibilidad, precio final y tiempo de entrega: nada se cobra sin que lo sepas.</p></div></li>
+      </ol>
+      <div class="lote"><svg data-code="HDWEB02"></svg><span>LOTE HD·WEB·02</span></div>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="destacados-titulo">
+    <div class="seccion-cabeza">
+      <h2 id="destacados-titulo" class="seccion-titulo">Destacados</h2>
+      <a href="catalogo.html">Ver todo el catálogo</a>
+    </div>
+    <ul class="rejilla-productos" id="destacados" aria-live="polite">
+      <li class="estado cargando">Cargando productos…</li>
+    </ul>
+  </section>
+
+  <section class="seccion" aria-labelledby="talla-titulo">
+    <div class="etiqueta banda">
+      <h2 id="talla-titulo" class="titulo sm">¿Dudas con tu talla?</h2>
+      <a class="accion" href="https://www.instagram.com/hype__district__/" rel="noopener">Escríbenos por DM
+        <svg viewBox="0 0 56 28" aria-hidden="true"><path d="M2 14h46M36 3l12 11-12 11" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div>
+      <p class="marca">HYPE DISTRICT</p>
+      <p>Tienda independiente · Golden Goose 100% originales</p>
+    </div>
+    <div>
+      <p class="clave">Contacto</p>
+      <p><a href="https://www.instagram.com/hype__district__/" rel="noopener">Instagram @hype__district__</a></p>
+      <p><a href="mailto:hypedistrict111@gmail.com">hypedistrict111@gmail.com</a></p>
+    </div>
+    <div>
+      <p class="clave">Tienda</p>
+      <p><a href="catalogo.html">Catálogo</a></p>
+      <p><a href="ayuda.html">Ayuda y políticas</a></p>
+      <p><a href="nosotros.html">Nosotros</a></p>
+    </div>
+    <p class="aviso-demo"><strong>Sitio de demostración académica</strong> (materia de programación). No es la tienda oficial: productos, precios y tallas son de ejemplo, el pago es simulado y las ilustraciones son dibujos propios. HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -322,6 +322,32 @@ button, input, select { font: inherit; color: inherit; }
   .linea-precio { grid-column: 2; text-align: left; }
 }
 
+/* ---------- Ayuda ---------- */
+.ayuda { display: grid; grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }
+.indice { position: sticky; top: 16px; }
+.indice ol { list-style: none; margin: 14px 0 0; padding: 0; border-top: var(--filete) solid var(--tinta); }
+.indice li { border-bottom: var(--filete) solid var(--tinta); }
+.indice a { display: grid; grid-template-columns: 3ch 1fr; gap: 10px; padding: 12px 0; font-weight: 800; text-decoration: none; }
+.indice a:hover { text-decoration: underline; text-decoration-color: var(--rojo); }
+.indice .q { font-family: var(--angosto); font-weight: 700; font-size: .8rem; letter-spacing: .1em; padding-top: 3px; font-variant-numeric: tabular-nums; }
+.documentos { display: grid; gap: clamp(20px, 3vw, 32px); }
+.documento { scroll-margin-top: 16px; }
+.documento h2 { margin: 0 0 18px; font-weight: 900; font-size: var(--fs-headline-sm); line-height: 1.05; letter-spacing: -.03em; text-transform: uppercase; text-wrap: balance; }
+.documento h3 { margin: 28px 0 10px; padding-top: 14px; border-top: var(--filete) solid var(--tinta); font-weight: 900; font-size: 1.15rem; text-transform: uppercase; }
+.documento h4 { margin: 18px 0 8px; font-weight: 800; font-size: 1.05rem; }
+.documento p, .documento li { max-width: 70ch; }
+.documento ul, .documento ol { padding-left: 1.3em; }
+.documento li { margin: 4px 0; }
+.documento details { border-bottom: 1px solid #d9d5cd; }
+.documento summary { cursor: pointer; padding: 12px 0; font-weight: 800; }
+.documento details > p { margin: 0 0 14px; }
+.tbd { display: inline-block; background: #f1efea; color: var(--tinta); border: 1px dashed #8c8a86; padding: 0 6px; font-family: var(--angosto); font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.aviso-borrador { margin: 0 0 clamp(20px, 3vw, 32px); }
+@media (max-width: 900px) {
+  .ayuda { grid-template-columns: 1fr; }
+  .indice { position: static; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
 }

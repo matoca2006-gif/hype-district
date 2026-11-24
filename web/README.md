@@ -19,7 +19,7 @@ El sitio lee `data/productos.json` y las políticas en Markdown de `docs/politic
 | Inicio | `index.html` | Portada con la propuesta, cómo comprar y productos destacados |
 | Catálogo | `catalogo.html` | Lista desde `data/productos.json` con filtros por modelo, talla MX y precio, y orden |
 | Detalle | `producto.html?id=…` | Ficha con selector de talla MX y botón para agregar al carrito |
-| Carrito | `carrito.html` | Carrito en `localStorage`, cantidades, total y checkout simulado |
+| Carrito | `carrito.html` | Carrito en `localStorage`, cantidades, total y checkout simulado. `carrito.html?demo=1` carga un carrito de ejemplo si está vacío |
 | Ayuda | `ayuda.html` | Preguntas frecuentes y políticas leídas de `docs/politicas/*.md` |
 | Nosotros | `nosotros.html` | Historia y propósito de la tienda |
 

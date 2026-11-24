@@ -176,8 +176,9 @@ Todo **[PENDIENTE]**:
 
 ### Qué se versiona
 
-- Documentación (`CONTEXT.md`, `docs/`)
-- Planeación y campañas (`campanas/`)
+- Documentación (`CONTEXT.md`, `PRODUCT.md`, `DESIGN.md`, `docs/`)
+- Planeación y campañas (`campanas/`), incluidas las plantillas gráficas de Instagram (HTML/CSS y sus PNG)
+- Contexto de diseño de Impeccable (`.impeccable/design.json`, `.impeccable/surfaces/`)
 
 ### Qué NO se versiona (nunca)
 
@@ -192,6 +193,8 @@ Todo **[PENDIENTE]**:
 ```
 .
 ├── CONTEXT.md                          # este documento
+├── PRODUCT.md                          # contexto de producto para Impeccable
+├── DESIGN.md                           # sistema visual propuesto «Etiqueta de caja»
 ├── README.md
 ├── .gitignore
 ├── docs/
@@ -206,7 +209,12 @@ Todo **[PENDIENTE]**:
 └── campanas/
     └── navidad-2026/
         ├── calendario-contenido.md     # 4 semanas de posts e historias de Instagram
-        └── brief-semana-1.md           # producción de la semana 1, sin producto
+        ├── brief-semana-1.md           # producción de la semana 1, sin producto
+        └── posts-semana-1/             # plantillas de los 3 posts de la semana 1
+            ├── index.html              # vista previa; ?solo=<id> muestra una lámina a 1080 px
+            ├── styles.css
+            ├── fonts/                  # Archivo y Archivo Narrow (licencia OFL)
+            └── exports/                # PNG listos para publicar (p2-*-overlay = fondo transparente)
 ```
 
 ### Documentos del proyecto
@@ -221,6 +229,9 @@ Todo **[PENDIENTE]**:
 | [Plan de tracking](docs/plan-de-tracking.md) | Qué medir (Meta Pixel + GA4), UTMs y KPIs semanales | Listo como plan. Implementación **[PENDIENTE]**, fuera del repo |
 | [Calendario de contenido Navidad 2026](campanas/navidad-2026/calendario-contenido.md) | 4 semanas de posts e historias con textos | Listo. Semana 1 sin producto; semanas 2–4 marcadas 🔶 donde requieren par real |
 | [Brief de la semana 1](campanas/navidad-2026/brief-semana-1.md) | Slides, tomas, captions, historias y entregables del 23 al 29 nov, sin producto | Listo. Responsables **[PENDIENTE]** |
+| [Plantillas posts semana 1](campanas/navidad-2026/posts-semana-1/index.html) | Los 3 posts de la semana 1 en estilo «Etiqueta de caja»: carrusel de historia (6), placas de reel (5, opacas y transparentes) y carrusel de looks (5) | Listas, con PNG en `exports/`. Colores de los looks: sugerencias |
+| [PRODUCT.md](PRODUCT.md) | Contexto de producto para la skill de diseño Impeccable | Aprobado 2026-11-23 |
+| [DESIGN.md](DESIGN.md) | Sistema visual propuesto: paleta, tipografías, retícula y componentes de «Etiqueta de caja» | Propuesta. La identidad oficial (colores y tipografías en la guía de marca) sigue **[PENDIENTE]** |
 | [Plantilla de ficha de producto](docs/plantilla-ficha-producto.md) | Cómo describir cada par, con ejemplo de Super-Star | Lista. Tabla de tallas y materiales por **[VERIFICAR]** |
 
 > Las políticas son **borradores**: no se suben al sitio desde aquí.
@@ -284,3 +295,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-23 | Línea de independencia aprobada ("tienda independiente, no afiliada ni distribuidora oficial de Golden Goose… con comprobante de compra"). Dato del acabado hecho a mano en Italia verificado. El Post 11 pasa a "Cómo saber si unos Golden Goose son originales" |
 | 2026-11-23 | Se quita la mención al comprobante de compra en la bio y los posts de marca (queda "Tienda independiente · Golden Goose 100% originales"). En la garantía de autenticidad, el comprobante queda **[PENDIENTE]** hasta definir el proveedor |
 | 2026-11-23 | Se quita el comprobante también del FAQ y de la plantilla de DM ("Todos nuestros pares son 100% originales"). Tip 2 del Post 11 cambia a "políticas claras de devolución". Las versiones con comprobante quedan en pausa en la guía de marca |
+| 2026-11-23 | Plantillas de los posts de la semana 1 con Impeccable (mundo visual «Etiqueta de caja», revisión final: ship). Se agregan `PRODUCT.md` y `DESIGN.md` |

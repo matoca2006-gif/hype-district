@@ -128,7 +128,7 @@ try {
     <section class="etiqueta documento" id="${d.id}" aria-labelledby="t-${d.id}">
       <h2 id="t-${d.id}">${d.titulo}</h2>
       ${markdownAHtml(textos[i], d.omitir)}
-      <div class="lote"><svg data-code="HDAYUDA0${i + 1}"></svg><span>HD·AYUDA·0${i + 1}</span></div>
+      <div class="lote"><svg aria-hidden="true" data-code="HDAYUDA0${i + 1}"></svg><span>HD·AYUDA·0${i + 1}</span></div>
     </section>`).join('');
   pintarCodigos(contenedor);
   // Si se llegó con un ancla (#envios), baja a esa sección ya pintada.

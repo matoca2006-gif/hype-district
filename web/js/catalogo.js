@@ -98,7 +98,7 @@ function pintar() {
   pintarChips();
   if (!lista.length) {
     resultados.innerHTML = `
-      <li class="vacio" style="grid-column: 1 / -1">
+      <li class="vacio completo">
         <p class="titulo sm">Sin resultados</p>
         <p>Ningún modelo coincide con esos filtros. Prueba con otra talla o un precio más alto.</p>
         <button type="button" class="boton-secundario" data-limpiar>Quitar filtros</button>

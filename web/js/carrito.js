@@ -51,8 +51,8 @@ function pintar() {
     <div class="carrito">
       <section class="etiqueta" aria-labelledby="lineas-titulo">
         <h2 id="lineas-titulo" class="titulo sm">Tus pares <span class="folio">(${String(piezas).padStart(2, '0')})</span></h2>
-        <ul class="lineas" style="margin-top: 18px">${lineas.map(filaLinea).join('')}</ul>
-        <div class="lote"><svg data-code="HDCARRITO"></svg><span>CARRITO HD·${String(piezas).padStart(2, '0')}</span></div>
+        <ul class="lineas arriba-sm">${lineas.map(filaLinea).join('')}</ul>
+        <div class="lote"><svg aria-hidden="true" data-code="HDCARRITO"></svg><span>CARRITO HD·${String(piezas).padStart(2, '0')}</span></div>
       </section>
 
       <section class="etiqueta resumen" aria-labelledby="resumen-titulo">
@@ -153,7 +153,7 @@ function confirmar(datos, lineas) {
       <div class="hero-acciones">
         <a class="accion" href="catalogo.html">Seguir viendo ${FLECHA}</a>
       </div>
-      <div class="lote"><svg data-code="${folio}"></svg><span>${folio}</span></div>
+      <div class="lote"><svg aria-hidden="true" data-code="${folio}"></svg><span>${folio}</span></div>
     </section>`;
   pintarCodigos(raiz);
   document.getElementById('exito').focus();

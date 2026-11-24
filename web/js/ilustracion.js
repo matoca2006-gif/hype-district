@@ -13,11 +13,13 @@ export function sneakerSVG(producto, titulo = true) {
   const s = SILUETAS[producto.silueta] || SILUETAS.baja;
   const piso = 140;
   const tope = piso - s.suela; // donde termina la suela
+  // Con título es una imagen con nombre; sin título es decorativa y se oculta a lectores de pantalla.
   const etiqueta = titulo ? `<title>Ilustración de demostración: ${producto.nombre}</title>` : '';
+  const semantica = titulo ? 'role="img"' : 'aria-hidden="true" focusable="false"';
   const alto = producto.silueta === 'media' ? 12 : 36;
 
   return `
-<svg viewBox="0 0 320 160" role="img" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 320 160" ${semantica} xmlns="http://www.w3.org/2000/svg">
   ${etiqueta}
   <g stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
     <!-- suela -->

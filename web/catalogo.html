@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · HYPE DISTRICT</title>
+<meta name="description" content="Catálogo de demostración de HYPE DISTRICT con filtros por modelo, talla MX y precio.">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<script type="module" src="js/catalogo.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca" href="index.html">HYPE DISTRICT</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="square"/></svg>
+      <span class="visualmente-oculto">Abrir menú</span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a href="ayuda.html">Ayuda</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+      <a class="carrito-enlace" href="carrito.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13L4 8Zm4 0V6a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        Carrito <span data-contador-carrito>00</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+  <div class="pagina-cabeza">
+    <h1 class="titulo md">Catálogo</h1>
+    <p>Filtra por modelo, talla MX y precio. Productos y precios de demostración.</p>
+  </div>
+
+  <div class="catalogo">
+    <details class="etiqueta filtros" id="panel-filtros" open>
+      <summary>Filtros
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+      </summary>
+      <form class="filtros-cuerpo" id="filtros" novalidate>
+        <fieldset class="filtro">
+          <legend class="clave">Modelo</legend>
+          <div id="f-modelos"></div>
+        </fieldset>
+
+        <fieldset class="filtro">
+          <legend class="clave">Talla MX</legend>
+          <div class="tallas" id="f-tallas" role="group" aria-label="Tallas MX"></div>
+        </fieldset>
+
+        <div class="filtro">
+          <label class="clave" for="f-precio">Precio máximo</label>
+          <input class="rango" type="range" id="f-precio" name="max" step="100">
+          <output class="rango-valor" for="f-precio" id="f-precio-valor"></output>
+        </div>
+
+        <div class="filtro">
+          <label class="clave" for="f-orden">Ordenar por</label>
+          <select class="selector" id="f-orden" name="orden">
+            <option value="destacados">Destacados</option>
+            <option value="precio-asc">Precio: menor a mayor</option>
+            <option value="precio-desc">Precio: mayor a menor</option>
+            <option value="nombre">Nombre (A–Z)</option>
+          </select>
+        </div>
+
+        <div class="filtros-acciones">
+          <button class="boton-secundario" type="reset" id="limpiar">Quitar filtros</button>
+        </div>
+      </form>
+    </details>
+
+    <section aria-labelledby="resultados-titulo">
+      <h2 id="resultados-titulo" class="visualmente-oculto">Resultados</h2>
+      <div class="resultados-barra">
+        <p class="folio" id="conteo" aria-live="polite">Cargando…</p>
+        <ul class="chips" id="chips" aria-label="Filtros activos"></ul>
+      </div>
+      <ul class="rejilla-productos" id="resultados">
+        <li class="estado cargando">Cargando productos…</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div>
+      <p class="marca">HYPE DISTRICT</p>
+      <p>Tienda independiente · Golden Goose 100% originales</p>
+    </div>
+    <div>
+      <p class="clave">Contacto</p>
+      <p><a href="https://www.instagram.com/hype__district__/" rel="noopener">Instagram @hype__district__</a></p>
+      <p><a href="mailto:hypedistrict111@gmail.com">hypedistrict111@gmail.com</a></p>
+    </div>
+    <div>
+      <p class="clave">Tienda</p>
+      <p><a href="catalogo.html">Catálogo</a></p>
+      <p><a href="ayuda.html">Ayuda y políticas</a></p>
+      <p><a href="nosotros.html">Nosotros</a></p>
+    </div>
+    <p class="aviso-demo"><strong>Sitio de demostración académica</strong> (materia de programación). No es la tienda oficial: productos, precios y tallas son de ejemplo, el pago es simulado y las ilustraciones son dibujos propios. HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose.</p>
+  </div>
+</footer>
+</body>
+</html>

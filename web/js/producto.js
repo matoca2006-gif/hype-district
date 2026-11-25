@@ -6,6 +6,7 @@ const contenedor = document.getElementById('ficha');
 const id = new URLSearchParams(location.search).get('id');
 
 const FLECHA = '<svg viewBox="0 0 56 28" aria-hidden="true"><path d="M2 14h46M36 3l12 11-12 11" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/></svg>';
+const PALOMITA = '<svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 15l7 7L24 7" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="square"/></svg>';
 
 function noEncontrado() {
   document.title = 'Producto no encontrado · HYPE DISTRICT';
@@ -112,6 +113,15 @@ function pintarFicha(p) {
     }
     agregarAlCarrito(p.id, Number(elegida));
     confirmacion.innerHTML = `Agregaste talla ${talla(Number(elegida))} MX al carrito. <a href="carrito.html">Ver carrito</a>`;
+    // El botón confirma el gesto durante unos segundos y luego vuelve a su estado normal.
+    const boton = form.querySelector('button[type="submit"]');
+    clearTimeout(boton._regreso);
+    boton.classList.add('agregado');
+    boton.innerHTML = `Agregado ${PALOMITA}`;
+    boton._regreso = setTimeout(() => {
+      boton.classList.remove('agregado');
+      boton.innerHTML = `Agregar al carrito ${FLECHA}`;
+    }, 2600);
   });
 }
 

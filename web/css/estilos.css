@@ -76,14 +76,15 @@ button, input, select { font: inherit; color: inherit; }
 a.marca { display: inline-flex; align-items: center; gap: 12px; }
 .marca .logo { width: 52px; height: auto; flex: none; border-radius: 4px; transition: transform .3s cubic-bezier(.16, 1, .3, 1); }
 a.marca:hover .logo { transform: rotate(-3deg); }
-@media (max-width: 380px) { .marca .logo { width: 44px; } a.marca { gap: 9px; font-size: 1rem; } }
+@media (max-width: 420px) { .marca .logo { width: 40px; } a.marca { gap: 8px; font-size: .95rem; } }
 @media (prefers-reduced-motion: reduce) { .marca .logo { transition: none; } a.marca:hover .logo { transform: none; } }
-.nav { display: flex; align-items: center; gap: 6px 26px; }
+.nav { display: flex; align-items: center; gap: 6px 26px; margin-left: auto; }
 .nav ul { list-style: none; display: flex; gap: 6px 26px; margin: 0; padding: 0; }
 .nav a, .carrito-enlace { font-family: var(--angosto); font-weight: 700; font-size: .9rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; padding: 8px 0; display: inline-block; }
 .nav a:hover, .nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--rojo); text-decoration-thickness: 3px; text-underline-offset: .45em; }
-.nav .carrito-enlace { display: inline-flex; align-items: center; gap: 10px; border: 2px solid var(--sobre-carton); border-radius: var(--radio-pill); padding: 7px 16px; font-variant-numeric: tabular-nums; }
-.nav .carrito-enlace:hover, .nav .carrito-enlace[aria-current="page"] { background: var(--sobre-carton); color: var(--carton); text-decoration: none; }
+/* El carrito vive fuera del menú: siempre visible, también en celular. */
+.cabecera .carrito-enlace { display: inline-flex; align-items: center; gap: 10px; border: 2px solid var(--sobre-carton); border-radius: var(--radio-pill); padding: 7px 16px; font-variant-numeric: tabular-nums; }
+.cabecera .carrito-enlace:hover, .cabecera .carrito-enlace[aria-current="page"] { background: var(--sobre-carton); color: var(--carton); text-decoration: none; }
 .carrito-enlace svg { width: 20px; height: 20px; }
 /* Contador del carrito: salta brevemente al agregar un par. */
 [data-contador-carrito] { display: inline-block; min-width: 1ch; text-align: center; font-variant-numeric: tabular-nums; }
@@ -103,7 +104,11 @@ a.marca:hover .logo { transform: rotate(-3deg); }
   .nav.abierta { display: flex; }
   .nav ul { flex-direction: column; gap: 0; }
   .nav a { display: block; padding: 12px 0; font-size: 1rem; }
-  .carrito-enlace { align-self: flex-start; margin: 10px 0 4px; }
+  /* Celular: marca · carrito · menú en una fila; el menú se despliega abajo. */
+  .cabecera .envoltura { gap: 12px; }
+  .cabecera .carrito-enlace { order: 1; margin-left: auto; min-height: 44px; padding: 6px 14px; gap: 8px; }
+  .menu-boton { order: 2; min-height: 44px; }
+  .carrito-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 
 /* ---------- Pie ---------- */
@@ -404,3 +409,7 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 
 /* Nota bajo una línea del carrito (p. ej. tope de pares por talla). */
 .nota-linea { margin: 8px 0 0; font-size: .85rem; font-weight: 600; }
+
+/* Botón «Agregar al carrito» tras agregar: confirma el gesto unos segundos. */
+.accion.agregado { background: var(--tinta); }
+.accion.agregado svg { width: 22px; height: 22px; }

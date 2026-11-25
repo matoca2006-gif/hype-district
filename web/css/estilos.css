@@ -169,7 +169,8 @@ button, input, select { font: inherit; color: inherit; }
 .producto:hover { transform: translateY(-4px); box-shadow: 0 2px 3px rgba(0, 0, 0, .35), 0 28px 50px -20px rgba(0, 0, 0, .75); }
 .producto .producto-nombre { margin: 16px 0 0; font-weight: 900; font-size: 1.35rem; line-height: 1.08; letter-spacing: -.02em; text-transform: uppercase; text-wrap: balance; }
 .producto .campos { --cols: 2; margin-top: auto; }
-.producto .producto-nombre { margin-bottom: 16px; }
+/* Siempre dos renglones reservados para el nombre: todas las tarjetas miden lo mismo. */
+.producto .producto-nombre { margin-bottom: 16px; min-height: calc(2 * 1.08em); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .producto .campos dd { font-size: 1.05rem; }
 .producto .lote { margin-top: 16px; }
 .producto .lote svg { height: 28px; }

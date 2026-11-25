@@ -401,3 +401,6 @@ a.marca:hover .logo { transform: rotate(-3deg); }
   .rejilla-productos > li:nth-child(even) .producto:focus-visible { transform: none; }
   .accion:active { transform: none; }
 }
+
+/* Nota bajo una línea del carrito (p. ej. tope de pares por talla). */
+.nota-linea { margin: 8px 0 0; font-size: .85rem; font-weight: 600; }

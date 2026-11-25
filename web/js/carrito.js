@@ -18,7 +18,7 @@ function vacio() {
     <div class="vacio">
       <h2 class="titulo sm">Tu carrito está vacío</h2>
       <p>Elige un modelo y tu talla MX en el catálogo.</p>
-      <a class="accion" href="catalogo.html">Ir al catálogo ${FLECHA}</a>
+      <a class="accion" href="catalogo.html">Ver catálogo ${FLECHA}</a>
     </div>`;
 }
 
@@ -38,6 +38,7 @@ function filaLinea(l, i) {
           </div>
           <button type="button" class="quitar" data-accion="quitar">Quitar</button>
         </div>
+        ${l.cantidad >= MAX_POR_LINEA ? `<p class="nota-linea">Máximo ${MAX_POR_LINEA} pares por talla. ¿Necesitas más? Escríbenos por DM.</p>` : ''}
       </div>
       <p class="linea-precio">${precio(p.precio * l.cantidad)}</p>
     </li>`;

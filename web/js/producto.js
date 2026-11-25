@@ -13,7 +13,7 @@ function noEncontrado() {
     <div class="vacio">
       <h1 class="titulo sm">Producto no encontrado</h1>
       <p>El enlace no corresponde a ningún producto del catálogo de demostración.</p>
-      <a class="accion" href="catalogo.html">Ir al catálogo ${FLECHA}</a>
+      <a class="accion" href="catalogo.html">Ver catálogo ${FLECHA}</a>
     </div>`;
 }
 
@@ -76,7 +76,7 @@ function pintarFicha(p) {
             <li>No intentes «limpiar» el acabado desgastado: es parte del diseño.</li>
           </ul></div>
         </details>
-        <details>
+        <details open>
           <summary>Autenticidad</summary>
           <div><p>HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose. Todos nuestros pares son 100% originales. <a href="ayuda.html#garantia-de-autenticidad">Ver garantía de autenticidad</a>.</p></div>
         </details>

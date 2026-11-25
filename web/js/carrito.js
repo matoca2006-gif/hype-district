@@ -53,7 +53,7 @@ function pintar() {
       <section class="etiqueta" aria-labelledby="lineas-titulo">
         <h2 id="lineas-titulo" class="titulo sm">Tus pares <span class="folio">(${String(piezas).padStart(2, '0')})</span></h2>
         <ul class="lineas arriba-sm">${lineas.map(filaLinea).join('')}</ul>
-        <div class="lote"><svg aria-hidden="true" data-code="HDCARRITO"></svg><span>CARRITO HD·${String(piezas).padStart(2, '0')}</span></div>
+        <div class="lote"><svg aria-hidden="true" data-code="HDCARRITO"></svg><span>CARRITO HD</span></div>
       </section>
 
       <section class="etiqueta resumen" aria-labelledby="resumen-titulo">

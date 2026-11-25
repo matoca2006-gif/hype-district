@@ -413,3 +413,9 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 /* Botón «Agregar al carrito» tras agregar: confirma el gesto unos segundos. */
 .accion.agregado { background: var(--tinta); }
 .accion.agregado svg { width: 22px; height: 22px; }
+
+/* Pulido: sin palabras sueltas al final de los párrafos y botón de checkout en una línea. */
+p, li, dd { text-wrap: pretty; }
+.form-checkout .accion { font-size: .95rem; padding-left: 20px; padding-right: 18px; gap: 10px; }
+.form-checkout .accion svg { width: 30px; }
+.documento h3, .documento summary { text-wrap: balance; }

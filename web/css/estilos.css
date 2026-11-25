@@ -217,13 +217,20 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .hero .titulo { font-size: clamp(2.3rem, 5.2vw, 4.4rem); padding-right: clamp(52px, 7vw, 84px); }
 .hero .estrella { position: absolute; top: var(--pad-etiqueta); right: var(--pad-etiqueta); width: clamp(40px, 6vw, 64px); height: auto; }
 .hero-acciones { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin-top: var(--aire-bloque); }
-.hero-lado { display: flex; flex-direction: column; }
-.hero-lado .producto, .hero-lado .celda-producto { flex: 1; }
-.hero-lado .producto .ilustracion { flex: 1; aspect-ratio: auto; min-height: 220px; }
-.hero-lado p.clave { margin: 0 0 10px; color: var(--sobre-carton); }
+/* Etiqueta de confianza: la columna derecha del héroe, a la misma altura que la principal. */
+.confianza { display: flex; flex-direction: column; }
+.confianza-campos { --cols: 1; margin-top: 22px; }
+.hero .confianza .titulo { font-size: var(--fs-headline-sm); padding-right: 0; }
+.confianza-campos > div, .confianza-campos > div:nth-child(3) { border-left: 0; padding-left: 0; padding-right: 0; grid-column: auto; }
+.confianza-campos dd { font-size: clamp(1.1rem, 1.9vw, 1.35rem); }
+.confianza-campos p { margin: 6px 0 0; font-size: .92rem; line-height: 1.45; max-width: 40ch; }
+.confianza-campos > div + div { border-top: var(--filete) solid var(--tinta); }
+.enlace-flecha { display: inline-flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 22px; font-weight: 800; text-transform: uppercase; font-size: .95rem; text-decoration: underline; text-decoration-color: var(--rojo); text-underline-offset: .3em; }
+.enlace-flecha svg { width: 30px; height: 15px; flex: none; transition: transform .25s cubic-bezier(.16, 1, .3, 1); }
+.enlace-flecha:hover svg { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { .enlace-flecha svg { transition: none; } .enlace-flecha:hover svg { transform: none; } }
 @media (max-width: 860px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
-  .hero-lado .producto .ilustracion { aspect-ratio: 2 / 1; min-height: 0; }
 }
 
 .banda { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }

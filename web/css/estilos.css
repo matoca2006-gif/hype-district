@@ -72,6 +72,12 @@ button, input, select { font: inherit; color: inherit; }
 .cabecera { padding: 22px 0; }
 .cabecera .envoltura { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
 .marca { font-weight: 900; font-size: 1.15rem; letter-spacing: .02em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+/* Logo «HD»: la etiqueta blanca con la estrella de trazo, junto al nombre. */
+a.marca { display: inline-flex; align-items: center; gap: 12px; }
+.marca .logo { width: 52px; height: auto; flex: none; border-radius: 4px; transition: transform .3s cubic-bezier(.16, 1, .3, 1); }
+a.marca:hover .logo { transform: rotate(-3deg); }
+@media (max-width: 380px) { .marca .logo { width: 44px; } a.marca { gap: 9px; font-size: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .marca .logo { transition: none; } a.marca:hover .logo { transform: none; } }
 .nav { display: flex; align-items: center; gap: 6px 26px; }
 .nav ul { list-style: none; display: flex; gap: 6px 26px; margin: 0; padding: 0; }
 .nav a, .carrito-enlace { font-family: var(--angosto); font-weight: 700; font-size: .9rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; padding: 8px 0; display: inline-block; }

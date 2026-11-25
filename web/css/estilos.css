@@ -85,6 +85,15 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .nav .carrito-enlace { display: inline-flex; align-items: center; gap: 10px; border: 2px solid var(--sobre-carton); border-radius: var(--radio-pill); padding: 7px 16px; font-variant-numeric: tabular-nums; }
 .nav .carrito-enlace:hover, .nav .carrito-enlace[aria-current="page"] { background: var(--sobre-carton); color: var(--carton); text-decoration: none; }
 .carrito-enlace svg { width: 20px; height: 20px; }
+/* Contador del carrito: salta brevemente al agregar un par. */
+[data-contador-carrito] { display: inline-block; min-width: 1ch; text-align: center; font-variant-numeric: tabular-nums; }
+[data-contador-carrito].pulso { animation: pulso .45s cubic-bezier(.16, 1, .3, 1); }
+@keyframes pulso {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.6) translateY(-2px); }
+  100% { transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) { [data-contador-carrito].pulso { animation: none; } }
 .menu-boton { display: none; background: none; border: 2px solid var(--sobre-carton); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
 .menu-boton svg { width: 22px; height: 22px; }
 

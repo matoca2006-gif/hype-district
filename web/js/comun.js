@@ -70,7 +70,15 @@ export const totalPiezas = (lineas = leerCarrito()) => lineas.reduce((s, l) => s
 export function actualizarContador() {
   const n = totalPiezas();
   document.querySelectorAll('[data-contador-carrito]').forEach((el) => {
-    el.textContent = String(n).padStart(2, '0');
+    const antes = Number(el.textContent) || 0;
+    el.textContent = String(n);
+    // Si subió (se agregó un par), el contador da un pequeño salto.
+    if (n > antes && el.dataset.listo) {
+      el.classList.remove('pulso');
+      void el.offsetWidth; // reinicia la animación si se agregan pares seguidos
+      el.classList.add('pulso');
+    }
+    el.dataset.listo = '1';
   });
   document.querySelectorAll('.carrito-enlace').forEach((el) => {
     el.setAttribute('aria-label', `Carrito, ${n} ${n === 1 ? 'par' : 'pares'}`);

@@ -338,6 +338,28 @@ Todo **[PENDIENTE]**:
   - `--error-suave` #fff5f4: fondo de un campo con error.
   - `--texto-tenue` #6b6965: textos de ejemplo en campos.
   - `--sobre-rojo`: texto sobre el rojo (= papel de etiqueta).
+- **Colores de contenido** (no son colores de marca ni de la interfaz): pintan las ilustraciones de cada modelo y viven en `web/data/productos.json`, campo `colores` (`base`, `detalle`, `talon`, `suela`). Describen el color de cada tenis de ejemplo, así que cambian con el inventario y no se usan como acentos (regla «La paleta es contenido» de `DESIGN.md`).
+
+  | Hex | Dónde se usa |
+  |---|---|
+  | #f4f2ee | Piel blanca: base de Super-Star, Hi Star y Mid Star; detalle y talón del Super-Star negro |
+  | #f6f4ef | Piel blanca de Ball Star (base y talón) |
+  | #f7f6f2 | Piel blanca de Purestar (base y talón) |
+  | #f1efea | Piel blanca de Stardan (base) |
+  | #e4e0d8 | Detalle de Purestar |
+  | #ece6da | Suela crema: Super-Star, Hi Star, Mid Star y Purestar |
+  | #e9e2d4 | Suela de Ball Star |
+  | #ddd8cd | Suela de Stardan |
+  | #141414 | Negro: detalle y talón de los modelos «blanco / negro» |
+  | #2a2a2c | Piel negra: base del Super-Star negro |
+  | #b9bcc2 | Plata: detalle y talón del Super-Star plata |
+  | #7d8088 | Gris: detalle y talón de Stardan |
+  | #2f6b4f | Verde: talón del Super-Star verde |
+  | #1f2d4d | Azul marino: detalle y talón del Ball Star marino |
+  | #b59a72 | Arena: detalle y talón del Mid Star |
+
+  El trazo de las ilustraciones usa `currentColor` (= `--tinta`).
+- **Negro por defecto del navegador:** al medir los colores aparece `rgb(0, 0, 0)`. Es el valor inicial de la propiedad `fill`, que todos los elementos heredan. En el sitio publicado se comprobó que ninguna forma SVG se pinta con él (todas tienen relleno propio, variable o `currentColor`), así que no es un color de la interfaz y no va en `:root`.
 - **Tipografías oficiales** (desde 2026-11-26, en `docs/guia-de-marca.md` §6): **Archivo** para títulos, valores, acciones y texto corrido, y **Archivo Narrow** para claves y rótulos. No se usa una tercera tipografía.
 - **Logo provisional:** el «HD» del sitio `web/`, con letras en tinta sobre una etiqueta blanca y una estrella de trazo propia, junto a «HYPE DISTRICT». Variantes **[PENDIENTE]**.
 - **Imágenes:**
@@ -394,3 +416,4 @@ Sin confirmar:
 | 2026-11-26 | Dato confirmado: el negocio opera desde Querétaro, con envíos a todo México. Parcial: precios y tallas se mostrarán como [PENDIENTE] en el sitio `web/` (opción A del criterio 7) |
 | 2026-11-26 | La paleta de «Etiqueta de caja» (`DESIGN.md`) pasa a ser la **paleta oficial** en la guía de marca y en este documento, con los tonos de apoyo del sitio. Tipografías y logo siguen [PENDIENTE] |
 | 2026-11-26 | Archivo y Archivo Narrow pasan a ser las **tipografías oficiales**. El «HD» del sitio queda como **logo provisional** |
+| 2026-11-26 | Se documentan los colores de contenido de las ilustraciones (15 valores de `productos.json`) y el origen del negro por defecto del navegador |

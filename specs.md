@@ -8,7 +8,7 @@
 
 ### Decisiones del equipo (2026-11-26)
 
-1. **Criterio 7, opción A:** precios y tallas se muestran como **[PENDIENTE]** en todo el sitio. Se quitan los precios y tallas de demostración.
+1. **Criterio 7, opción A:** precios y tallas se muestran como **[PENDIENTE]** en todo el sitio. Se quitan los precios y tallas de demostración. El carrito se reemplaza por una **«Lista de interés»** (modelo y color) que se envía por Instagram o por correo; el menú dice «Mi lista».
 2. **Ubicación confirmada:** el negocio opera desde **Querétaro**, con envíos a todo México (agregado a «Datos reales» de `CONTEXT.md`). El `title` usa Querétaro. La dirección exacta sigue **[PENDIENTE]**.
 
 ---
@@ -208,9 +208,15 @@
   - Se quitan los filtros por talla y por precio, porque sin datos no se puede filtrar.
   - Queda el filtro por modelo.
   - El orden se reduce a «Destacados» y «Nombre (A–Z)».
-- **Carrito y checkout simulado:**
-  - El subtotal y el total se muestran como **[PENDIENTE]**.
-  - Como ya no se elige talla, el carrito guarda solo el modelo, o se reemplaza por «Lista de interés», que se manda por DM. **[PENDIENTE: decidir cuál]**
+- **El carrito se reemplaza por una «Lista de interés»** (decidido el 2026-11-26):
+  - Se guarda en `localStorage` y solo lleva **modelo y color** de cada par. No lleva talla, precio ni total.
+  - El texto «Carrito» del menú cambia a **«Mi lista»** en las 6 páginas. El contador cuenta los modelos de la lista.
+  - En la ficha, «Agregar al carrito» pasa a **«Agregar a mi lista»**.
+  - Desaparecen el checkout simulado, el subtotal y el total.
+  - Al final de la lista hay dos botones:
+    - **«Enviar por Instagram»:** copia la lista al portapapeles, avisa en pantalla que se copió («Lista copiada: pégala en el chat») y abre `https://ig.me/m/hype__district__`.
+    - **«Enviar por correo»:** abre un `mailto:hypedistrict111@gmail.com` con asunto y con la lista en el cuerpo, un modelo y color por renglón.
+  - Si el navegador no deja copiar, se muestra la lista seleccionable para copiarla a mano.
 - Revisar todo el sitio contra «Datos reales» de `CONTEXT.md`: teléfonos, dirección, años, cifras y testimonios.
 - Únicos datos permitidos:
   - Instagram, correo, envíos a todo México y Querétaro.
@@ -222,6 +228,7 @@
 - [ ] Todo precio, teléfono, dirección, año, cifra o testimonio es real o dice [PENDIENTE].
 - [ ] **Completo:** todo dato del sitio está en el archivo de contexto o dice [PENDIENTE].
 - [ ] Ninguna página muestra un precio ni una talla que no estén en `CONTEXT.md`. Se comprueba buscando «$» y números de talla en el HTML ya renderizado de las 6 páginas.
+- [ ] La «Lista de interés» guarda modelo y color en `localStorage`; «Enviar por Instagram» copia la lista, avisa y abre `ig.me/m/hype__district__`; «Enviar por correo» abre el correo a hypedistrict111@gmail.com con la lista en el cuerpo. El menú dice «Mi lista».
 
 **Archivos:** `web/data/productos.json`, `web/js/tarjeta.js`, `web/js/producto.js`, `web/js/catalogo.js`, `web/catalogo.html`, `web/js/carrito.js`, el pie de las 6 páginas y `web/index.html` (cuando se implemente; no se tocó al escribir este spec).
 

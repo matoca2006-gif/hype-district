@@ -149,11 +149,13 @@ Tienda independiente · Golden Goose 100% originales
 
 ## 6. Identidad visual
 
+> **Paleta oficial desde el 2026-11-26.** Es la de «Etiqueta de caja» (`DESIGN.md`), la que ya usan el sitio `web/` y las plantillas de Instagram. Tipografías y logo siguen **[PENDIENTE]**.
+
 | Elemento | Definición |
 |---|---|
-| Color principal | **[PENDIENTE]** |
-| Colores secundarios | **[PENDIENTE]** |
-| Color de acento | **[PENDIENTE]** |
+| Color principal | **Cartón de caja `#1a1a1a`** (fondo) y **Papel de etiqueta `#ffffff`** (superficie de lectura) |
+| Colores secundarios | **Tinta `#111111`** (texto y filetes sobre la etiqueta) y **Blanco hueso `#f2efea`** (texto sobre el cartón) |
+| Color de acento | **Rojo señal `#e0322b`**, solo en la numeración MX y en las acciones, siempre con texto blanco encima |
 | Tipografía de títulos | **[PENDIENTE]** |
 | Tipografía de texto | **[PENDIENTE]** |
 | Logo y variantes | **[PENDIENTE]** |

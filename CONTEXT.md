@@ -224,7 +224,7 @@ Todo **[PENDIENTE]**:
 
 | Documento | Para qué sirve | Estado |
 |---|---|---|
-| [Guía de marca](docs/guia-de-marca.md) | Cómo habla HYPE DISTRICT en el sitio, Instagram y WhatsApp | Lista. Colores y tipografías **[PENDIENTE]** (los llena Malco) |
+| [Guía de marca](docs/guia-de-marca.md) | Cómo habla HYPE DISTRICT en el sitio, Instagram y WhatsApp | Lista. Paleta oficial desde 2026-11-26; tipografías y logo **[PENDIENTE]** |
 | [Política de cambios y devoluciones](docs/politicas/cambios-y-devoluciones.md) | Borrador de la política | Borrador **pendiente de revisión legal**. Respeta el art. 56 LFPC (revocación en 5 días hábiles). Cambios de talla **[PENDIENTE]** |
 | [Política de envíos](docs/politicas/envios.md) | Borrador de la política | Borrador. Paquetería, costos y tiempos **[PENDIENTE]** |
 | [Garantía de autenticidad](docs/politicas/garantia-de-autenticidad.md) | Borrador del compromiso de originalidad | Borrador. Depende del proveedor (**[EN PAUSA]**) |
@@ -234,7 +234,7 @@ Todo **[PENDIENTE]**:
 | [Brief de la semana 1](campanas/navidad-2026/brief-semana-1.md) | Slides, tomas, captions, historias y entregables del 23 al 29 nov, sin producto | Listo. Responsables **[PENDIENTE]** |
 | [Plantillas posts semana 1](campanas/navidad-2026/posts-semana-1/index.html) | Los 3 posts de la semana 1 en estilo «Etiqueta de caja»: carrusel de historia (6), placas de reel (5, opacas y transparentes) y carrusel de looks (5) | Listas, con PNG en `exports/`. Colores de los looks: sugerencias |
 | [PRODUCT.md](PRODUCT.md) | Contexto de producto para la skill de diseño Impeccable | Aprobado 2026-11-23 |
-| [DESIGN.md](DESIGN.md) | Sistema visual propuesto: paleta, tipografías, retícula y componentes de «Etiqueta de caja» | Propuesta. La identidad oficial (colores y tipografías en la guía de marca) sigue **[PENDIENTE]** |
+| [DESIGN.md](DESIGN.md) | Sistema visual propuesto: paleta, tipografías, retícula y componentes de «Etiqueta de caja» | Su paleta es la oficial (2026-11-26). Tipografías y logo siguen como propuesta |
 | [Plantilla de ficha de producto](docs/plantilla-ficha-producto.md) | Cómo describir cada par, con ejemplo de Super-Star | Lista. Tabla de tallas y materiales por **[VERIFICAR]** |
 
 > Las políticas son **borradores**: no se suben al sitio desde aquí.
@@ -318,17 +318,30 @@ Todo **[PENDIENTE]**:
 
 ### Diseño
 
-- **Mundo visual «Etiqueta de caja»** (ver `DESIGN.md`):
-  - Suelo de cartón oscuro (#1a1a1a) con etiquetas blancas.
-  - Tinta #111111.
-  - Retícula de campos con filetes de 3 px.
-  - Código de lote decorativo con su código de barras.
-- **Rojo #e0322b** reservado para la numeración MX y las acciones.
-- **Tipografías:** Archivo (títulos y valores) y Archivo Narrow (claves y lotes).
+- **Mundo visual «Etiqueta de caja»** (ver `DESIGN.md`): suelo de cartón oscuro con etiquetas blancas y retícula de campos con filetes de 3 px. En las plantillas de Instagram lleva además un código de lote decorativo; en el sitio `web/` se quitó.
+- **Paleta oficial** (desde 2026-11-26, en `docs/guia-de-marca.md` §6):
+
+  | Color | Variable en `web/css/estilos.css` | Hex | Uso |
+  |---|---|---|---|
+  | Cartón de caja | `--carton` | #1a1a1a | Fondo de todas las páginas |
+  | Papel de etiqueta | `--etiqueta` | #ffffff | Etiquetas, única superficie de lectura |
+  | Tinta | `--tinta` | #111111 | Texto, filetes e ilustraciones sobre la etiqueta |
+  | Blanco hueso | `--sobre-carton` | #f2efea | Texto sobre el cartón |
+  | Rojo señal | `--rojo` | #e0322b | Solo numeración MX y acciones, con texto blanco |
+
+- **Tonos de apoyo del sitio** (derivados de la paleta, no son colores de marca):
+  - `--rojo-hondo` #b8231d: rojo al pasar el cursor sobre una acción.
+  - `--papel-suave` #f1efea: fondo de las ilustraciones y de los avisos.
+  - `--filete-suave` #d9d5cd: separadores finos dentro de la etiqueta.
+  - `--filete-carton` #3a3836: bordes sobre el cartón.
+  - `--gris-inactivo` #8c8a86: controles deshabilitados.
+  - `--error-suave` #fff5f4: fondo de un campo con error.
+  - `--texto-tenue` #6b6965: textos de ejemplo en campos.
+  - `--sobre-rojo`: texto sobre el rojo (= papel de etiqueta).
+- **Tipografías:** Archivo (títulos y valores) y Archivo Narrow (claves). Es una **propuesta**: las tipografías oficiales siguen **[PENDIENTE]**.
 - **Imágenes:**
   - Ilustraciones SVG propias y logo «HD» con estrella de trazo.
   - **Sin** fotos ni logo oficiales de Golden Goose.
-- Es una **propuesta**: los colores y tipografías oficiales de la marca siguen **[PENDIENTE]**.
 
 ### Datos reales
 
@@ -378,3 +391,4 @@ Sin confirmar:
 | 2026-11-23 | La regla del repositorio permite `web/`: sitio académico independiente (materia de programación) en HTML, CSS y JS puro. El sitio de Hostinger sigue fuera |
 | 2026-11-26 | Se agregan las secciones de la plantilla del parcial (Negocio, Cliente, Tono, Diseño, Datos reales y Reglas) como resumen del documento |
 | 2026-11-26 | Dato confirmado: el negocio opera desde Querétaro, con envíos a todo México. Parcial: precios y tallas se mostrarán como [PENDIENTE] en el sitio `web/` (opción A del criterio 7) |
+| 2026-11-26 | La paleta de «Etiqueta de caja» (`DESIGN.md`) pasa a ser la **paleta oficial** en la guía de marca y en este documento, con los tonos de apoyo del sitio. Tipografías y logo siguen [PENDIENTE] |

@@ -1,6 +1,6 @@
 ---
 name: HYPE DISTRICT
-description: 'Etiqueta de caja. Sistema visual propuesto y construido para las plantillas de Instagram de Navidad 2026, semana 1. No es la identidad de marca definitiva.'
+description: 'Etiqueta de caja. Sistema visual propuesto y construido para las plantillas de Instagram de Navidad 2026, semana 1. La paleta es la oficial desde 2026-11-26 (guía de marca §6); tipografías y logo siguen como propuesta.'
 colors:
   carton: "#1a1a1a"
   etiqueta: "#ffffff"

@@ -33,7 +33,7 @@ export function mensajeErrorCarga(contenedor) {
     <${tag} class="estado" role="alert">
       <p class="titulo sm">No pudimos cargar los productos</p>
       <p>${sinServidor
-        ? 'Abriste el archivo directamente. Este sitio lee <code>data/productos.json</code>, así que necesita un servidor local: ejecuta <code>web/servir.ps1</code> (o «Live Server» en VS Code) y abre <code>http://localhost:8080/web/</code>.'
+        ? 'Abriste el archivo directamente. Este sitio lee <strong>data/productos.json</strong>, así que necesita un servidor local: ejecuta <strong>web/servir.ps1</strong> (o «Live Server» en VS Code) y abre <strong>http://localhost:8080/web/</strong>.'
         : 'Recarga la página en un momento. Si sigue sin cargar, escríbenos por Instagram.'}</p>
     </${tag}>`;
 }

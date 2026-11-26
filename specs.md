@@ -150,6 +150,29 @@
 - Aclarar que las ilustraciones son marcadores («Ilustración de demostración»).
 - Revisar el aire entre secciones en celular y en laptop.
 
+**Implementado (2026-11-26).** Las casillas se marcan solo después de verificar en el sitio publicado.
+
+- **Colores solo en variables:**
+  - Fuera de `:root` ya no queda ningún color escrito a mano en CSS, HTML ni JS. La única excepción es `<meta name="theme-color">`, que no admite variables.
+  - El logo «HD» de las 6 páginas usa clases con `var(--etiqueta)` y `var(--tinta)`.
+  - Las ilustraciones usan `currentColor`, que es la tinta.
+  - La flecha del selector de orden se dibuja con `var(--tinta)`.
+  - La sombra al pasar el cursor pasó a la variable `--sombra-etiqueta-alta`, y el texto sobre rojo a la variable `--sobre-rojo`.
+- **Coinciden con el contexto:**
+  - La guía de marca tenía los colores en [PENDIENTE]. La paleta de `DESIGN.md` pasó a ser la **paleta oficial** en `docs/guia-de-marca.md` §6 y en la sección «Diseño» de `CONTEXT.md`, con los tonos de apoyo del sitio.
+  - Los 12 valores hex de `:root` aparecen en `CONTEXT.md` (comprobado uno por uno).
+- **Contraste de las variables, contra el mínimo de 4.5:1:**
+  - Tinta sobre etiqueta: 18.88:1.
+  - Blanco hueso sobre cartón: 15.18:1.
+  - Blanco sobre rojo: **4.51:1** (justo en el mínimo).
+  - Blanco sobre rojo hondo (al pasar el cursor): 6.37:1.
+  - Texto tenue de los campos: 5.48:1.
+  - Solo el gris de controles deshabilitados queda debajo (3.45:1), y está exento.
+- **Dos tipografías:** Archivo y Archivo Narrow. `<code>` ya no usa la monoespaciada del navegador: en Ayuda pasó a negritas y además se fija a Archivo Narrow.
+- **Detector:** `impeccable detect` sobre las 6 páginas, a 1440 y 390 px, en local.
+  - Dio 0 hallazgos en 5 páginas.
+  - En Ayuda avisa que «[PENDIENTE]» se repite. Es intencional (Spec 7), así que no se cambia.
+
 **Listo cuando:**
 - [ ] Hay jerarquía visual: título, subtítulo y texto tienen tamaños distintos y lo importante se lee primero.
 - [ ] Hay espacio en blanco: las secciones respiran, sin bloques pegados.

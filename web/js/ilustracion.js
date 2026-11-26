@@ -33,7 +33,7 @@ function suelaPlana(h, color, canto = 8) {
 
 // Desgaste hecho a mano: trazos cortos y tenues.
 const desgaste = (t) => `
-  <g stroke="#111" stroke-width="1.6" stroke-linecap="round" opacity=".28" fill="none">
+  <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".28" fill="none">
     <path d="M44,${t - 14} l10,-3 M58,${t - 22} l7,-1 M232,${t - 26} l9,2 M240,${t - 12} l6,-2 M96,${t - 30} l8,-2"/>
   </g>`;
 
@@ -52,7 +52,7 @@ const MODELOS = {
   'Ball Star': (c) => {
     const t = PISO - 16;
     const puntos = [[40, t - 8], [48, t - 14], [52, t - 6], [60, t - 12], [44, t - 18], [62, t - 4]]
-      .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="#111" stroke="none"/>`).join('');
+      .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="currentColor" stroke="none"/>`).join('');
     return `<path d="M22,${t} L298,${t} L299,${PISO - 4} Q299,${PISO} 294,${PISO} L28,${PISO} Q21,${PISO} 21,${PISO - 5} Z" fill="${c.suela}"/>
       <path d="M23,${t + 5} L297,${t + 5}" fill="none" stroke-width="4" stroke="${c.detalle}"/>
       ${corte(t, 78, c.base)}
@@ -117,6 +117,6 @@ export function sneakerSVG(producto, titulo = true) {
   return `
 <svg viewBox="0 0 320 160" ${semantica} xmlns="http://www.w3.org/2000/svg">
   ${etiqueta}
-  <g stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${dibujar(producto.colores)}</g>
+  <g stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${dibujar(producto.colores)}</g>
 </svg>`;
 }

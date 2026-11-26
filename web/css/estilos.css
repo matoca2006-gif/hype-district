@@ -326,7 +326,8 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .lineas { list-style: none; margin: 0; padding: 0; border-top: var(--filete) solid var(--tinta); }
 .linea { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; gap: 8px 18px; align-items: center; padding: 16px 0; border-bottom: var(--filete) solid var(--tinta); }
 .linea .ilustracion { aspect-ratio: 3 / 2; padding: 6%; border-radius: 6px; }
-.linea h3 { margin: 0; font-weight: 900; font-size: 1.05rem; line-height: 1.15; text-transform: uppercase; }
+/* Nombre del modelo: bastante más grande que el color (Spec 3). */
+.linea h3 { margin: 0; font-weight: 900; font-size: clamp(1.2rem, 1.6vw, 1.4rem); line-height: 1.1; letter-spacing: -.02em; text-transform: uppercase; }
 .linea h3 a { text-decoration: none; }
 .linea h3 a:hover { text-decoration: underline; text-decoration-color: var(--rojo); }
 .linea-datos { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 8px; }
@@ -370,6 +371,8 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 /* ---------- Ayuda ---------- */
 .ayuda { display: grid; grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }
 .indice { position: sticky; top: 16px; }
+/* «En esta página» es un h2: título de sección, más grande que los h3 de los documentos (18 px). */
+.indice-titulo { margin: 0; font-weight: 900; font-size: clamp(1.35rem, 2vw, 1.6rem); line-height: 1.05; letter-spacing: -.02em; text-transform: uppercase; }
 .indice ol { list-style: none; margin: 14px 0 0; padding: 0; border-top: var(--filete) solid var(--tinta); }
 .indice li { border-bottom: var(--filete) solid var(--tinta); }
 .indice a { display: grid; grid-template-columns: 3ch 1fr; gap: 10px; padding: 12px 0; font-weight: 800; text-decoration: none; }
@@ -438,8 +441,9 @@ p, li, dd { text-wrap: pretty; }
 section[id], aside[id] { scroll-margin-top: 16px; }
 
 /* «Qué ofrecemos»: subtítulo h2 de la etiqueta principal, con voz de clave de campo. */
-.hero-subtitulo { margin: var(--aire-bloque) 0 0; font-family: var(--angosto); font-weight: 700; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
-.hero-subtitulo + .campos { margin-top: 10px; }
+/* «Qué ofrecemos» es un h2: se ve como título de sección, del mismo paso que «Compra con confianza» (Spec 3). */
+.hero-subtitulo { margin: var(--aire-bloque) 0 0; font-weight: 900; font-size: var(--fs-headline-sm); line-height: 1.05; letter-spacing: -.03em; text-transform: uppercase; text-wrap: balance; }
+.hero-subtitulo + .campos { margin-top: 16px; }
 
 /* ---------- Mi lista (lista de interés) ---------- */
 .lista-cuerpo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }

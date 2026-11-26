@@ -73,7 +73,7 @@ export function quitarDeLista(id) {
   guardarLista(leerLista().filter((it) => it.id !== id));
 }
 
-export function actualizarContador() {
+function actualizarContador() {
   const n = leerLista().length;
   document.querySelectorAll('[data-contador-carrito]').forEach((el) => {
     const antes = Number(el.textContent) || 0;

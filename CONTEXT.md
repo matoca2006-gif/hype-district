@@ -335,8 +335,6 @@ Todo **[PENDIENTE]**:
   - `--filete-suave` #d9d5cd: separadores finos dentro de la etiqueta.
   - `--filete-carton` #3a3836: bordes sobre el cartón.
   - `--gris-inactivo` #8c8a86: controles deshabilitados.
-  - `--error-suave` #fff5f4: fondo de un campo con error.
-  - `--texto-tenue` #6b6965: textos de ejemplo en campos.
   - `--sobre-rojo`: texto sobre el rojo (= papel de etiqueta).
 - **Colores de contenido** (no son colores de marca ni de la interfaz): pintan las ilustraciones de cada modelo y viven en `web/data/productos.json`, campo `colores` (`base`, `detalle`, `talon`, `suela`). Describen el color de cada tenis de ejemplo, así que cambian con el inventario y no se usan como acentos (regla «La paleta es contenido» de `DESIGN.md`).
 
@@ -417,3 +415,4 @@ Sin confirmar:
 | 2026-11-26 | La paleta de «Etiqueta de caja» (`DESIGN.md`) pasa a ser la **paleta oficial** en la guía de marca y en este documento, con los tonos de apoyo del sitio. Tipografías y logo siguen [PENDIENTE] |
 | 2026-11-26 | Archivo y Archivo Narrow pasan a ser las **tipografías oficiales**. El «HD» del sitio queda como **logo provisional** |
 | 2026-11-26 | Se documentan los colores de contenido de las ilustraciones (15 valores de `productos.json`) y el origen del negro por defecto del navegador |
+| 2026-11-26 | Spec 6: se quitan los tonos `--error-suave` y `--texto-tenue`, que solo usaba el formulario de checkout anterior |

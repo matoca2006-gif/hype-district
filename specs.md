@@ -390,6 +390,40 @@
   - Nombres accesibles.
 - Confirmar que no se carga ningún script que no se use. Cada página carga solo su módulo y `comun.js`.
 
+**Implementado (2026-11-26).** Las casillas se marcan solo después de verificar en el sitio publicado.
+
+**Medición inicial: PageSpeed Insights en celular, sitio publicado antes de los cambios.**
+- La API pública de PageSpeed agotó su cuota diaria anónima, así que se midió en pagespeed.web.dev.
+
+| Página | Rendimiento | Accesibilidad | Causa principal |
+|---|---|---|---|
+| Inicio | 100 | 96 | `<dl>` con `<p>` sueltos (en «Compra con confianza» y Contacto) |
+| Catálogo | **82** | 100 | CLS 0.394: el pie salta cuando llegan las tarjetas |
+| Ficha | **76** | 100 | CLS 0.801: `#ficha` se pinta con JavaScript y empuja el pie |
+| Mi lista | 99 | 100 | CLS 0.065 |
+| Ayuda | 100 | 100 | — |
+| Nosotros | 100 | 100 | — |
+
+En todas, además: «solicitudes que bloquean el renderizado» (la hoja de estilos, unos 130 ms) y «minifica CSS» (2 KiB).
+
+**Correcciones:**
+- **CLS:**
+  - En catálogo y ficha, el aviso de carga ocupa una pantalla, así que el pie arranca fuera de la vista.
+  - Mi lista se pinta enseguida desde `localStorage` y se repinta con las ilustraciones cuando llega el catálogo.
+  - Resultado en local: CLS de 0 a 0.012 en las 6 páginas, a 390 y 1440 px.
+- **Accesibilidad:** las notas bajo cada valor pasan a un segundo `<dd class="campo-nota">`; la vista no cambia.
+- **Código sin uso:**
+  - Se quitaron 62 reglas CSS del carrito y el checkout anteriores: selector de tallas, cantidades, totales, formulario, rango de precio, `display`, `.push`, `.tallas` y `.carrito`. La hoja bajó de 40.2 a 34.2 KB.
+  - Se quitaron 3 variables sin uso (`--fs-display`, `--error-suave` y `--texto-tenue`), también de `CONTEXT.md`.
+  - `actualizarContador` ya no se exporta, porque solo la usa `comun.js`.
+  - `web/.vercelignore` deja fuera del sitio publicado `README.md` y `servir.ps1`, que solo sirven para desarrollar.
+- **Imágenes:**
+  - No hay fotos. Las ilustraciones son SVG dentro del HTML y se adaptan al tamaño en que se muestran.
+  - `og-imagen.png` (1200×630, 51 KB) solo la usan las redes al compartir; ninguna página la descarga.
+  - Las fuentes son WOFF2 propias (19–35 KB) con `unicode-range`, así que solo se descarga la parte latina.
+- **Sin cambiar:**
+  - La hoja de estilos sigue bloqueando el renderizado unos 130 ms y sin minificar. Quitar eso exige incrustar el CSS en cada página o agregar un paso de compilación, y las páginas sin CLS ya marcan 100.
+
 **Listo cuando:**
 - [ ] El rendimiento es de 90 o más en celular.
 - [ ] La accesibilidad es de 90 o más.

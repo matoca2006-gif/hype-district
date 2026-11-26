@@ -103,6 +103,9 @@ raiz.addEventListener('click', (e) => {
 document.addEventListener('lista:cambio', () => { if (!leerLista().length) vacio(); });
 
 // ---------- Inicio ----------
+// Primero se pinta la lista guardada, sin esperar al catálogo: así el pie no «salta» (Spec 6, CLS).
+// Al llegar el catálogo se vuelve a pintar con las ilustraciones (su caja ya tiene la misma altura).
+pintar();
 try {
   productos = await cargarProductos();
 } catch (error) {

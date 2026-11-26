@@ -434,3 +434,7 @@ p, li, dd { text-wrap: pretty; }
 }
 /* Al saltar desde el menú, la sección no queda pegada al borde. */
 section[id], aside[id] { scroll-margin-top: 16px; }
+
+/* «Qué ofrecemos»: subtítulo h2 de la etiqueta principal, con voz de clave de campo. */
+.hero-subtitulo { margin: var(--aire-bloque) 0 0; font-family: var(--angosto); font-weight: 700; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
+.hero-subtitulo + .campos { margin-top: 10px; }

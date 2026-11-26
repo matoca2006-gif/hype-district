@@ -19,7 +19,7 @@ const PREGUNTA = /^\*\*(¿.+\?)\*\*$/;
 
 function enLinea(texto) {
   return esc(texto)
-    .replace(/\*\*\[(PENDIENTE|VERIFICAR)[^\]]*\]\*\*|\[(PENDIENTE|VERIFICAR)[^\]]*\]/g, '<span class="tbd">Por definir</span>')
+    .replace(/\*\*\[(PENDIENTE|VERIFICAR)[^\]]*\]\*\*|\[(PENDIENTE|VERIFICAR)[^\]]*\]/g, '<span class="tbd">[PENDIENTE]</span>')
     .replace(/\*\*\[EN PAUSA\]\*\*/g, '<span class="tbd">En pausa</span>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*])\*(?!\s)(.+?)\*/g, '$1<em>$2</em>')

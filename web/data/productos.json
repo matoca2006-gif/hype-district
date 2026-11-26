@@ -1,5 +1,5 @@
 {
-  "aviso": "Datos de demostración para la materia de programación. Precios, tallas y productos no son reales.",
+  "aviso": "Modelos de ejemplo para la materia de programación. Precios y tallas: [PENDIENTE] (no hay datos confirmados en CONTEXT.md).",
   "productos": [
     {
       "id": "superstar-blanco-negro",
@@ -9,9 +9,14 @@
       "nombre": "Super-Star Blanco / Negro",
       "color": "Blanco con detalle y talón negros",
       "silueta": "baja",
-      "precio": 11900,
-      "tallas": [23, 23.5, 24, 24.5, 25, 25.5, 26, 26.5, 27, 27.5, 28],
-      "colores": { "base": "#f4f2ee", "detalle": "#141414", "talon": "#141414", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f4f2ee",
+        "detalle": "#141414",
+        "talon": "#141414",
+        "suela": "#ece6da"
+      },
       "destacado": true
     },
     {
@@ -22,9 +27,14 @@
       "nombre": "Super-Star Blanco / Plata",
       "color": "Blanco con detalle y talón plata",
       "silueta": "baja",
-      "precio": 12600,
-      "tallas": [22.5, 23, 23.5, 24, 24.5, 25, 25.5, 26],
-      "colores": { "base": "#f4f2ee", "detalle": "#b9bcc2", "talon": "#b9bcc2", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f4f2ee",
+        "detalle": "#b9bcc2",
+        "talon": "#b9bcc2",
+        "suela": "#ece6da"
+      },
       "destacado": false
     },
     {
@@ -35,9 +45,14 @@
       "nombre": "Super-Star Blanco / Verde",
       "color": "Blanco con detalle negro y talón verde",
       "silueta": "baja",
-      "precio": 11900,
-      "tallas": [25, 25.5, 26, 26.5, 27, 27.5, 28, 29],
-      "colores": { "base": "#f4f2ee", "detalle": "#141414", "talon": "#2f6b4f", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f4f2ee",
+        "detalle": "#141414",
+        "talon": "#2f6b4f",
+        "suela": "#ece6da"
+      },
       "destacado": true
     },
     {
@@ -48,9 +63,14 @@
       "nombre": "Ball Star Blanco / Negro",
       "color": "Blanco con detalle negro",
       "silueta": "baja",
-      "precio": 11400,
-      "tallas": [24, 24.5, 25, 25.5, 26, 26.5, 27, 28],
-      "colores": { "base": "#f6f4ef", "detalle": "#141414", "talon": "#f6f4ef", "suela": "#e9e2d4" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f6f4ef",
+        "detalle": "#141414",
+        "talon": "#f6f4ef",
+        "suela": "#e9e2d4"
+      },
       "destacado": false
     },
     {
@@ -61,9 +81,14 @@
       "nombre": "Ball Star Blanco / Marino",
       "color": "Blanco con detalle azul marino",
       "silueta": "baja",
-      "precio": 11400,
-      "tallas": [25.5, 26, 26.5, 27, 27.5, 28, 29],
-      "colores": { "base": "#f6f4ef", "detalle": "#1f2d4d", "talon": "#1f2d4d", "suela": "#e9e2d4" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f6f4ef",
+        "detalle": "#1f2d4d",
+        "talon": "#1f2d4d",
+        "suela": "#e9e2d4"
+      },
       "destacado": false
     },
     {
@@ -74,9 +99,14 @@
       "nombre": "Hi Star Blanco / Negro",
       "color": "Blanco con detalle negro, suela alta",
       "silueta": "plataforma",
-      "precio": 13200,
-      "tallas": [22.5, 23, 23.5, 24, 24.5, 25, 25.5],
-      "colores": { "base": "#f4f2ee", "detalle": "#141414", "talon": "#141414", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f4f2ee",
+        "detalle": "#141414",
+        "talon": "#141414",
+        "suela": "#ece6da"
+      },
       "destacado": true
     },
     {
@@ -87,9 +117,14 @@
       "nombre": "Mid Star Blanco / Arena",
       "color": "Blanco con detalle arena, caña media",
       "silueta": "media",
-      "precio": 13900,
-      "tallas": [23, 23.5, 24, 24.5, 25, 26, 27],
-      "colores": { "base": "#f4f2ee", "detalle": "#b59a72", "talon": "#b59a72", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f4f2ee",
+        "detalle": "#b59a72",
+        "talon": "#b59a72",
+        "suela": "#ece6da"
+      },
       "destacado": false
     },
     {
@@ -100,9 +135,14 @@
       "nombre": "Purestar Total blanco",
       "color": "Blanco total",
       "silueta": "baja",
-      "precio": 10900,
-      "tallas": [23, 24, 25, 25.5, 26, 26.5, 27, 28],
-      "colores": { "base": "#f7f6f2", "detalle": "#e4e0d8", "talon": "#f7f6f2", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f7f6f2",
+        "detalle": "#e4e0d8",
+        "talon": "#f7f6f2",
+        "suela": "#ece6da"
+      },
       "destacado": false
     },
     {
@@ -113,9 +153,14 @@
       "nombre": "Stardan Blanco / Gris",
       "color": "Blanco con paneles gris",
       "silueta": "baja",
-      "precio": 12300,
-      "tallas": [25, 25.5, 26, 26.5, 27, 28],
-      "colores": { "base": "#f1efea", "detalle": "#7d8088", "talon": "#7d8088", "suela": "#ddd8cd" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#f1efea",
+        "detalle": "#7d8088",
+        "talon": "#7d8088",
+        "suela": "#ddd8cd"
+      },
       "destacado": false
     },
     {
@@ -126,9 +171,14 @@
       "nombre": "Super-Star Negro / Blanco",
       "color": "Negro con detalle blanco",
       "silueta": "baja",
-      "precio": 12900,
-      "tallas": [25.5, 26, 26.5, 27, 27.5, 28],
-      "colores": { "base": "#2a2a2c", "detalle": "#f4f2ee", "talon": "#f4f2ee", "suela": "#ece6da" },
+      "precio": null,
+      "tallas": [],
+      "colores": {
+        "base": "#2a2a2c",
+        "detalle": "#f4f2ee",
+        "talon": "#f4f2ee",
+        "suela": "#ece6da"
+      },
       "destacado": false
     }
   ]

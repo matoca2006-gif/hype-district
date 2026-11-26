@@ -1,4 +1,4 @@
-import { cargarProductos, mensajeErrorCarga, pintarCodigos, agregarAlCarrito, precio, talla, esc } from './comun.js';
+import { cargarProductos, mensajeErrorCarga, pintarCodigos, agregarALista, enLista, precio, PENDIENTE, esc } from './comun.js';
 import { sneakerSVG } from './ilustracion.js';
 import { tarjetaProducto } from './tarjeta.js';
 
@@ -41,26 +41,18 @@ function pintarFicha(p) {
       </dl>
 
       <div class="ficha-precio">
-        <span class="clave">Precio de demostración</span>
+        <span class="clave">Precio</span>
         <strong>${precio(p.precio)}</strong>
       </div>
 
-      <form id="form-compra" novalidate>
-        <fieldset class="selector-talla" id="selector-talla" aria-describedby="error-talla">
-          <legend><span class="clave">Elige tu talla MX</span><a class="clave" href="ayuda.html#preguntas-frecuentes">¿Cuál es mi talla?</a></legend>
-          <div class="tallas">
-            ${p.tallas.map((t) => `
-              <label class="talla-opcion">
-                <input class="visualmente-oculto" type="radio" name="talla" value="${t}">
-                <span aria-hidden="true">${talla(t)}</span>
-                <span class="visualmente-oculto">Talla ${t} MX</span>
-              </label>`).join('')}
-          </div>
-          <p class="error-campo" id="error-talla" role="alert" hidden>Elige una talla MX para agregar al carrito.</p>
-        </fieldset>
+      <dl class="campos" style="--cols:1">
+        <div class="mx"><dt>Tallas MX</dt><dd>${PENDIENTE}</dd></div>
+      </dl>
+      <p class="ficha-nota">Pregunta por tu talla por <a href="https://www.instagram.com/hype__district__/" rel="noopener">DM en Instagram</a>: te confirmamos tallas MX, precio y tiempo de entrega.</p>
 
+      <form id="form-lista" novalidate>
         <div class="ficha-comprar">
-          <button class="accion" type="submit">Agregar al carrito ${FLECHA}</button>
+          <button class="accion" type="submit">${enLista(p.id) ? `Ya está en tu lista ${PALOMITA}` : `Agregar a mi lista ${FLECHA}`}</button>
         </div>
         <p class="confirmacion" id="confirmacion" role="status" aria-live="polite"></p>
       </form>
@@ -91,36 +83,23 @@ function pintarFicha(p) {
 
   pintarCodigos(contenedor);
 
-  const form = document.getElementById('form-compra');
-  const selector = document.getElementById('selector-talla');
-  const error = document.getElementById('error-talla');
+  const form = document.getElementById('form-lista');
   const confirmacion = document.getElementById('confirmacion');
-
-  form.addEventListener('change', () => {
-    selector.removeAttribute('aria-invalid');
-    error.hidden = true;
-  });
+  const boton = form.querySelector('button[type="submit"]');
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const elegida = form.elements.talla.value;
-    if (!elegida) {
-      selector.setAttribute('aria-invalid', 'true');
-      error.hidden = false;
-      form.querySelector('input[name="talla"]').focus();
-      confirmacion.textContent = '';
-      return;
-    }
-    agregarAlCarrito(p.id, Number(elegida));
-    confirmacion.innerHTML = `Agregaste talla ${talla(Number(elegida))} MX al carrito. <a href="carrito.html">Ver carrito</a>`;
-    // El botón confirma el gesto durante unos segundos y luego vuelve a su estado normal.
-    const boton = form.querySelector('button[type="submit"]');
+    const nuevo = agregarALista(p);
+    confirmacion.innerHTML = nuevo
+      ? `Agregaste ${esc(p.modelo)} · ${esc(p.color)} a tu lista. <a href="lista.html">Ver mi lista</a>`
+      : `Este modelo ya está en tu lista. <a href="lista.html">Ver mi lista</a>`;
+    // El botón confirma el gesto durante unos segundos y luego muestra que ya está en la lista.
     clearTimeout(boton._regreso);
     boton.classList.add('agregado');
     boton.innerHTML = `Agregado ${PALOMITA}`;
     boton._regreso = setTimeout(() => {
       boton.classList.remove('agregado');
-      boton.innerHTML = `Agregar al carrito ${FLECHA}`;
+      boton.innerHTML = `Ya está en tu lista ${PALOMITA}`;
     }, 2600);
   });
 }

@@ -71,6 +71,7 @@
   - «Qué ofrece» no tenía `h2` propio, solo el `h1`.
   - «Por qué elegirnos» era un `<aside>` dentro del héroe, en vez de una `<section>`.
 - **Matiz del punto 5:** ningún enlace llevaba explícitamente a `#ofrece`; el logo lleva al inicio de la página.
+- **Estado tras la corrección:** con el Spec 7 implementado, el inicio ya no muestra precios ni tallas, y «Cómo comprar» habla de la lista. El punto 6 queda **listo para volver a verificar**; no se marca hasta esa verificación.
 - **Corrección:** se hace en commits separados:
   1. Esta anotación.
   2. `section` y `h2` para «Qué ofrece» y «Por qué elegirnos».
@@ -231,6 +232,30 @@
 - No hay testimonios ni cifras inventadas.
 
 **Decisión:** **opción A**, para buscar **Completo**: precios y tallas como **[PENDIENTE]** en todo el sitio.
+
+**Implementado (2026-11-26).** Las casillas de «Listo cuando» quedan sin marcar hasta una verificación aparte.
+
+- **Datos:** `productos.json` tiene `precio: null` y `tallas: []` en los 10 modelos. `precio()` devuelve «[PENDIENTE]».
+- **Tarjetas:** «Precio [PENDIENTE]» y «Tallas MX [PENDIENTE]».
+- **Ficha:** precio y tallas en [PENDIENTE], «Pregunta por tu talla por DM en Instagram» y el botón «Agregar a mi lista». Se quitó el selector de talla.
+- **Catálogo:** solo filtro por modelo y orden «Destacados» o «Nombre». Se quitaron los filtros de talla y precio.
+- **«Mi lista»** (`lista.html` y `js/lista.js`, antes `carrito.html` y `carrito.js`):
+  - Guarda `{id, modelo, color}` en `localStorage` (`hd-lista-v1`). El carrito viejo (`hd-carrito-v1`) se borra.
+  - «Enviar por Instagram» copia la lista, avisa «Lista copiada…» y abre `https://ig.me/m/hype__district__`. Si no se puede copiar, muestra la lista para copiarla a mano.
+  - «Enviar por correo» abre un `mailto:hypedistrict111@gmail.com` con asunto «Mi lista de interés · HYPE DISTRICT» y un modelo y color por renglón.
+  - El menú dice «Mi lista» y usa ícono de marcador.
+- **Inicio:** «Cómo comprar» pasa a «Elige los modelos que te gustan», «Agrégalos a tu lista» y «Te confirmamos todo antes de pagar».
+- **Pie de las 6 páginas:** «los modelos son de ejemplo, precios y tallas están [PENDIENTE]».
+- **Ayuda:** los pendientes de las políticas se muestran como «[PENDIENTE]» en vez de «Por definir».
+- **Evidencia del agente** (local, antes de publicar):
+  - HTML renderizado de las 6 páginas: 0 precios con «$», 0 tallas numéricas y 0 menciones de «carrito» o «checkout». La excepción es Ayuda, donde una pregunta frecuente de `docs/politicas/` dice «agrégalo al carrito» (texto de la tienda oficial).
+  - Prueba con clics en Chrome:
+    - Agregar guarda modelo y color, y el contador sube a 1.
+    - El `mailto` lleva el destinatario, el asunto y la lista.
+    - «Enviar por Instagram» muestra «Lista copiada…» y apunta a `ig.me/m/hype__district__`. Durante la prueba se bloqueó la apertura de Instagram.
+    - «Quitar» vacía la lista.
+  - Detector de Impeccable: 0 hallazgos en inicio, catálogo, ficha y lista, en 1440 y 390 px.
+- **Pendiente de revisar:** los nombres de los 10 modelos y sus códigos de lote (HD-GG-…) son de ejemplo, porque el inventario está [PENDIENTE] en `CONTEXT.md`. Se declaran en el pie y en la nota de entrega.
 
 **Qué cambia:**
 - **Datos:** `web/data/productos.json` deja de tener precios y tallas inventados. `precio` y `tallas` quedan vacíos (`null` / `[]`) y el código los muestra como [PENDIENTE].

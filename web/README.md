@@ -2,7 +2,7 @@
 
 Sitio de HYPE DISTRICT hecho para la **materia de programación** con **HTML, CSS y JavaScript puro**, sin frameworks ni dependencias. Usa el mundo visual «Etiqueta de caja» de [`DESIGN.md`](../DESIGN.md).
 
-> **Es una demostración.** No es la tienda oficial (que vive en Hostinger) y nunca se sube a ella. Productos, precios y tallas son de ejemplo, el checkout es simulado (no cobra ni guarda datos personales) y las ilustraciones son dibujos propios: no hay fotos ni logos oficiales de Golden Goose.
+> **Es una demostración.** No es la tienda oficial (que vive en Hostinger) y nunca se sube a ella. Los modelos son de ejemplo y precios y tallas están [PENDIENTE] (no hay datos confirmados); no hay pagos y las ilustraciones son dibujos propios: no hay fotos ni logos oficiales de Golden Goose.
 
 ## Cómo verlo
 
@@ -17,9 +17,9 @@ El sitio lee `data/productos.json` y las políticas en Markdown de `docs/politic
 | Página | Archivo | Qué hace |
 |---|---|---|
 | Inicio | `index.html` | Portada con la propuesta, cómo comprar y productos destacados |
-| Catálogo | `catalogo.html` | Lista desde `data/productos.json` con filtros por modelo, talla MX y precio, y orden |
-| Detalle | `producto.html?id=…` | Ficha con selector de talla MX y botón para agregar al carrito |
-| Carrito | `carrito.html` | Carrito en `localStorage`, cantidades, total y checkout simulado. `carrito.html?demo=1` carga un carrito de ejemplo si está vacío |
+| Catálogo | `catalogo.html` | Lista desde `data/productos.json` con filtro por modelo y orden |
+| Detalle | `producto.html?id=…` | Ficha con botón para agregar a «Mi lista»; tallas y precio [PENDIENTE] |
+| Mi lista | `lista.html` | Lista de interés en `localStorage` (solo modelo y color) que se envía por Instagram (copia la lista y abre el chat) o por correo. `lista.html?demo=1` carga una lista de ejemplo si está vacía |
 | Ayuda | `ayuda.html` | Preguntas frecuentes y políticas leídas de `docs/politicas/*.md` |
 | Nosotros | `nosotros.html` | Historia y propósito de la tienda |
 
@@ -27,10 +27,10 @@ El sitio lee `data/productos.json` y las políticas en Markdown de `docs/politic
 
 ```
 web/
-├── index.html, catalogo.html, producto.html, carrito.html, ayuda.html, nosotros.html
+├── index.html, catalogo.html, producto.html, lista.html, ayuda.html, nosotros.html
 ├── css/estilos.css        # tokens y componentes «Etiqueta de caja»
 ├── js/
-│   ├── comun.js           # formato, carga de productos, carrito (localStorage), código de barras, menú
+│   ├── comun.js           # formato, carga de productos, lista de interés (localStorage), código de barras, menú
 │   ├── ilustracion.js     # sneaker genérico en SVG (placeholder propio)
 │   ├── tarjeta.js         # etiqueta de producto reutilizable
 │   └── <página>.js        # lógica de cada página
@@ -45,5 +45,5 @@ web/
 - Manipulación del DOM y delegación de eventos.
 - Filtros combinados y sincronización con la URL (`URLSearchParams`, `history.replaceState`).
 - Persistencia en `localStorage` con manejo de errores.
-- Validación de formularios accesible (`aria-invalid`, mensajes por campo).
+- Portapapeles (`navigator.clipboard`) con alternativa manual, y enlaces `mailto:` con asunto y cuerpo codificados.
 - Un mini-intérprete de Markdown para mostrar las políticas.

@@ -1,12 +1,13 @@
 // HYPE DISTRICT · utilidades compartidas (JavaScript puro, módulos ES)
 
-const CLAVE_CARRITO = 'hd-carrito-v1';
+const CLAVE_LISTA = 'hd-lista-v1';
 const RUTA_PRODUCTOS = 'data/productos.json';
 
-// ---------- Formato ----------
+// ---------- Datos sin confirmar ----------
+// Precios y tallas no están confirmados en CONTEXT.md: se muestran como [PENDIENTE].
+export const PENDIENTE = '[PENDIENTE]';
 const formatoMXN = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', maximumFractionDigits: 0 });
-export const precio = (n) => formatoMXN.format(n);
-export const talla = (t) => String(t).replace('.5', '½');
+export const precio = (n) => (typeof n === 'number' ? formatoMXN.format(n) : PENDIENTE);
 
 // Escapa texto para insertarlo como HTML.
 export function esc(texto) {
@@ -37,51 +38,56 @@ export function mensajeErrorCarga(contenedor) {
     </${tag}>`;
 }
 
-// ---------- Carrito en localStorage ----------
-export function leerCarrito() {
+// ---------- Lista de interés en localStorage (solo modelo y color) ----------
+export function leerLista() {
   try {
-    const datos = JSON.parse(localStorage.getItem(CLAVE_CARRITO) || '[]');
-    return Array.isArray(datos) ? datos.filter((l) => l && l.id && l.talla && l.cantidad > 0) : [];
+    const datos = JSON.parse(localStorage.getItem(CLAVE_LISTA) || '[]');
+    return Array.isArray(datos) ? datos.filter((it) => it && it.id && it.modelo && it.color) : [];
   } catch {
     return [];
   }
 }
 
-export function guardarCarrito(lineas) {
+export function guardarLista(items) {
   try {
-    localStorage.setItem(CLAVE_CARRITO, JSON.stringify(lineas));
+    localStorage.setItem(CLAVE_LISTA, JSON.stringify(items));
   } catch {
-    /* almacenamiento bloqueado: el carrito vive solo en esta página */
+    /* almacenamiento bloqueado: la lista vive solo en esta página */
   }
   actualizarContador();
-  document.dispatchEvent(new CustomEvent('carrito:cambio'));
+  document.dispatchEvent(new CustomEvent('lista:cambio'));
 }
 
-export function agregarAlCarrito(id, tallaElegida, cantidad = 1) {
-  const lineas = leerCarrito();
-  const existente = lineas.find((l) => l.id === id && l.talla === tallaElegida);
-  if (existente) existente.cantidad = Math.min(existente.cantidad + cantidad, 5);
-  else lineas.push({ id, talla: tallaElegida, cantidad });
-  guardarCarrito(lineas);
+export const enLista = (id) => leerLista().some((it) => it.id === id);
+
+// Devuelve false si el modelo ya estaba en la lista.
+export function agregarALista(producto) {
+  const items = leerLista();
+  if (items.some((it) => it.id === producto.id)) return false;
+  items.push({ id: producto.id, modelo: producto.modelo, color: producto.color });
+  guardarLista(items);
+  return true;
 }
 
-export const totalPiezas = (lineas = leerCarrito()) => lineas.reduce((s, l) => s + l.cantidad, 0);
+export function quitarDeLista(id) {
+  guardarLista(leerLista().filter((it) => it.id !== id));
+}
 
 export function actualizarContador() {
-  const n = totalPiezas();
+  const n = leerLista().length;
   document.querySelectorAll('[data-contador-carrito]').forEach((el) => {
     const antes = Number(el.textContent) || 0;
     el.textContent = String(n);
-    // Si subió (se agregó un par), el contador da un pequeño salto.
+    // Si subió (se agregó un modelo), el contador da un pequeño salto.
     if (n > antes && el.dataset.listo) {
       el.classList.remove('pulso');
-      void el.offsetWidth; // reinicia la animación si se agregan pares seguidos
+      void el.offsetWidth; // reinicia la animación si se agregan modelos seguidos
       el.classList.add('pulso');
     }
     el.dataset.listo = '1';
   });
   document.querySelectorAll('.carrito-enlace').forEach((el) => {
-    el.setAttribute('aria-label', `Carrito, ${n} ${n === 1 ? 'par' : 'pares'}`);
+    el.setAttribute('aria-label', `Mi lista, ${n} ${n === 1 ? 'modelo' : 'modelos'}`);
   });
 }
 
@@ -122,4 +128,6 @@ function iniciarMenu() {
 iniciarMenu();
 actualizarContador();
 pintarCodigos();
-window.addEventListener('storage', (e) => { if (e.key === CLAVE_CARRITO) actualizarContador(); });
+window.addEventListener('storage', (e) => { if (e.key === CLAVE_LISTA) actualizarContador(); });
+// El carrito anterior (con tallas y cantidades) ya no se usa.
+try { localStorage.removeItem('hd-carrito-v1'); } catch { /* sin acceso a almacenamiento */ }

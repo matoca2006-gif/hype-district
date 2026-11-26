@@ -438,3 +438,28 @@ section[id], aside[id] { scroll-margin-top: 16px; }
 /* «Qué ofrecemos»: subtítulo h2 de la etiqueta principal, con voz de clave de campo. */
 .hero-subtitulo { margin: var(--aire-bloque) 0 0; font-family: var(--angosto); font-weight: 700; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
 .hero-subtitulo + .campos { margin-top: 10px; }
+
+/* ---------- Mi lista (lista de interés) ---------- */
+.lista-cuerpo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }
+.linea.linea-lista { grid-template-columns: 120px minmax(0, 1fr) auto; }
+.linea-color { margin: 4px 0 0; font-size: .95rem; }
+.lista-enviar p { max-width: 42ch; }
+.lista-botones { display: flex; flex-direction: column; align-items: stretch; gap: 12px; margin-top: 20px; }
+.lista-botones .accion, .lista-botones .boton-secundario { min-height: 48px; }
+.ficha-nota { margin: 12px 0 0; font-size: .95rem; }
+.copia-manual { margin-top: 14px; }
+.copia-manual label { display: block; margin-bottom: 6px; }
+.copia-manual textarea { width: 100%; border: var(--filete) solid var(--tinta); border-radius: 0; padding: 10px 12px; font: inherit; font-size: .95rem; resize: vertical; }
+@media (max-width: 900px) { .lista-cuerpo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .linea.linea-lista { grid-template-columns: 84px minmax(0, 1fr); } .linea.linea-lista .quitar { grid-column: 2; justify-self: start; } }
+
+/* Tarjeta de producto: precio y tallas en filas (clave a la izquierda, valor a la derecha),
+   para que «[PENDIENTE]» quepa también en las tarjetas angostas de 3 columnas. */
+.producto .campos { --cols: 1; grid-template-columns: minmax(0, 1fr); }
+.producto .campos > div, .producto .campos > div:first-child, .producto .campos > div:nth-child(3) { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-left: 0; padding: 9px 0; grid-column: auto; }
+.producto .campos > div + div { border-top: var(--filete) solid var(--tinta); }
+.producto .campos > .mx, .producto .campos > .mx:first-child { padding: 9px 12px; }
+.producto .campos dd { margin: 0; font-size: .95rem; }
+/* La casilla MX conserva su relleno aunque sea la primera de la retícula. */
+.campos > .mx:first-child { padding-left: 14px; }
+.lista-botones .accion { font-size: .98rem; }

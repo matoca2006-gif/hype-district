@@ -109,14 +109,13 @@ const MODELOS = {
   },
 };
 
-export function sneakerSVG(producto, titulo = true) {
+export function sneakerSVG(producto) {
   const dibujar = MODELOS[producto.modelo] || MODELOS['Super-Star'];
-  // Con título es una imagen con nombre; sin título es decorativa y se oculta a lectores de pantalla.
-  const etiqueta = titulo ? `<title>Ilustración de demostración: ${producto.nombre}</title>` : '';
-  const semantica = titulo ? 'role="img"' : 'aria-hidden="true" focusable="false"';
+  // Texto alternativo (Spec 5): describe el dibujo y aclara que no es foto del producto.
+  const alt = `Dibujo de demostración de unos Golden Goose ${producto.modelo}, ${producto.color.toLowerCase()} (no es foto del producto)`;
   return `
-<svg viewBox="0 0 320 160" ${semantica} xmlns="http://www.w3.org/2000/svg">
-  ${etiqueta}
+<svg viewBox="0 0 320 160" role="img" aria-label="${alt.replace(/"/g, '&quot;')}" xmlns="http://www.w3.org/2000/svg">
+  <title>${alt.replace(/</g, '&lt;')}</title>
   <g stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${dibujar(producto.colores)}</g>
 </svg>`;
 }

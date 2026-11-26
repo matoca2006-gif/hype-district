@@ -314,6 +314,27 @@
 - `web/sitemap.xml` con las 6 páginas, y `web/robots.txt` que apunte al sitemap. Que abran en `https://hype-district-nine.vercel.app/sitemap.xml` y `/robots.txt`.
 - Toda imagen o SVG con significado tiene texto alternativo que describe lo que muestra.
 
+**Implementado (2026-11-26).** Las casillas se marcan solo después de verificar en el sitio publicado.
+
+- **Títulos:** únicos, de 54 a 60 caracteres, y todos mencionan Querétaro.
+  - Inicio: «HYPE DISTRICT · Sneakers de diseñador en Querétaro, México».
+  - En la ficha, el título cambia con el modelo: «<nombre> · HYPE DISTRICT Querétaro», de 51 caracteres como máximo.
+- **Meta descriptions:** de 137 a 148 caracteres, con datos solo de `CONTEXT.md`: Golden Goose 100% originales, numeración MX, envíos a todo México desde Querétaro, acabado desgastado hecho a mano en Italia e historias de Instagram.
+- **`html lang="es"`** en las 6 páginas.
+- **Texto alternativo:**
+  - No hay etiquetas `<img>`.
+  - Todas las ilustraciones de producto son `<svg role="img">` con `aria-label` y `<title>` que describen el dibujo. Por ejemplo: «Dibujo de demostración de unos Golden Goose Ball Star, blanco con detalle negro (no es foto del producto)».
+  - Los íconos y el logo, que ya tienen texto al lado, quedan como decorativos (`aria-hidden`), el equivalente a `alt=""`.
+- **Open Graph en las 6 páginas:**
+  - `og:title`, `og:description`, `og:url` y `og:image`.
+  - También `og:type`, `og:site_name`, `og:locale`, `og:image:width`/`height`/`alt`, `twitter:card` y `link rel="canonical"`.
+- **Imagen OG:** `web/og-imagen.png`, de 1200×630 y 51 KB.
+  - Estilo «Etiqueta de caja»: etiqueta blanca sobre cartón, logo «HD», titular y fila de campos con la casilla MX en rojo.
+  - Sin fotos ni logo de Golden Goose.
+  - Fuente para regenerarla: `docs/recursos/og-imagen-fuente.html`.
+- **`web/sitemap.xml`:** 15 URL (inicio, catálogo, las 10 fichas, Nosotros, Ayuda y Mi lista).
+- **`web/robots.txt`:** permite todo y apunta al sitemap.
+
 **Listo cuando:**
 - [ ] El `title` es único y descriptivo: negocio, qué ofrece y ciudad, en unos 60 caracteres.
 - [ ] La meta description tiene unos 150 caracteres e invita a entrar.

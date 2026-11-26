@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>OG HYPE DISTRICT</title>
+<!-- Fuente de web/og-imagen.png (1200×630). Para regenerarla: captura de pantalla de esta página a 1200×630 con las fuentes cargadas. -->
+<style>
+@font-face { font-family: "Archivo"; font-weight: 400 900; src: url("../../web/fonts/archivo-latin.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Narrow"; font-weight: 400 700; src: url("../../web/fonts/archivo-narrow-latin.woff2") format("woff2"); }
+:root { --carton: #1a1a1a; --etiqueta: #ffffff; --tinta: #111111; --rojo: #e0322b; --sobre-carton: #f2efea; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body { background: var(--carton); color: var(--sobre-carton); font-family: "Archivo", sans-serif; position: relative; }
+.banda { position: absolute; top: 36px; left: 64px; right: 64px; display: flex; align-items: center; justify-content: space-between; }
+.marca { display: flex; align-items: center; gap: 16px; font-weight: 900; font-size: 30px; letter-spacing: .02em; text-transform: uppercase; }
+.marca svg { width: 72px; height: auto; }
+.esquina { font-family: "Archivo Narrow"; font-weight: 700; font-size: 20px; letter-spacing: .16em; text-transform: uppercase; }
+.etiqueta { position: absolute; left: 64px; right: 64px; top: 124px; bottom: 48px; background: var(--etiqueta); color: var(--tinta); border-radius: 18px; padding: 44px 52px; display: flex; flex-direction: column; box-shadow: 0 2px 3px rgba(0,0,0,.35), 0 18px 40px -18px rgba(0,0,0,.6); }
+h1 { font-weight: 900; font-size: 82px; line-height: .98; letter-spacing: -.04em; text-transform: uppercase; max-width: 16ch; padding-bottom: 28px; }
+.estrella { position: absolute; top: 40px; right: 48px; width: 96px; height: 96px; color: var(--tinta); }
+.campos { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 1.2fr; border-top: 4px solid var(--tinta); border-bottom: 4px solid var(--tinta); }
+.campos div { padding: 14px 20px 16px; }
+.campos div:first-child { padding-left: 0; }
+.campos div + div { border-left: 4px solid var(--tinta); }
+.campos .mx { background: var(--rojo); color: var(--etiqueta); padding-left: 20px; }
+dt { font-family: "Archivo Narrow"; font-weight: 700; font-size: 18px; letter-spacing: .14em; text-transform: uppercase; }
+dd { margin-top: 6px; font-weight: 800; font-size: 36px; line-height: 1; }
+</style>
+</head>
+<body>
+  <div class="banda">
+    <div class="marca"><svg viewBox="5 13 54 38" aria-hidden="true"><rect x="5" y="13" width="54" height="38" rx="5" fill="#ffffff"/><g fill="#111111"><rect x="11" y="22" width="5.5" height="20"/><rect x="23" y="22" width="5.5" height="20"/><rect x="11" y="29.25" width="17.5" height="5.5"/><path fill-rule="evenodd" d="M31,22 h6 a9.5,10 0 0 1 0,20 h-6 Z M36.2,27.2 v9.6 h1 a4.6,4.8 0 0 0 0,-9.6 Z"/></g><polygon points="53.6,15.2 54.6,17.8 57.4,18 55.2,19.7 55.95,22.4 53.6,20.9 51.25,22.4 52,19.7 49.8,18 52.6,17.8" fill="none" stroke="#111111" stroke-width="1.2"/></svg>HYPE DISTRICT</div>
+    <div class="esquina">Querétaro · México</div>
+  </div>
+  <div class="etiqueta">
+    <svg class="estrella" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 61.8,34.6 94.2,35.6 69.1,56.4 77.9,88 50,70.4 22.1,88 30.9,56.4 5.8,35.6 38.2,34.6" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+    <h1>Sneakers de diseñador, en tu talla MX</h1>
+    <dl class="campos">
+      <div><dt>Marca</dt><dd>Golden Goose</dd></div>
+      <div class="mx"><dt>Numeración</dt><dd>MX</dd></div>
+      <div><dt>Envíos</dt><dd>A todo México</dd></div>
+    </dl>
+  </div>
+</body>
+</html>

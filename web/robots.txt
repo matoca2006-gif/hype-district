@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hype-district-nine.vercel.app/sitemap.xml

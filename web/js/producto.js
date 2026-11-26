@@ -19,7 +19,7 @@ function noEncontrado() {
 }
 
 function pintarFicha(p) {
-  document.title = `${p.nombre} · HYPE DISTRICT`;
+  document.title = `${p.nombre} · HYPE DISTRICT Querétaro`;
   contenedor.innerHTML = `
   <article class="ficha" aria-labelledby="producto-nombre">
     <div class="ficha-visual etiqueta">

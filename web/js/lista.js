@@ -30,7 +30,7 @@ function fila(it) {
   const p = buscar(it.id);
   return `
     <li class="linea linea-lista" data-id="${esc(it.id)}">
-      <div class="ilustracion">${p ? sneakerSVG(p, false) : ''}</div>
+      <div class="ilustracion">${p ? sneakerSVG(p) : ''}</div>
       <div>
         <h3><a href="producto.html?id=${encodeURIComponent(it.id)}">${esc(it.modelo)}</a></h3>
         <p class="linea-color">${esc(it.color)}</p>

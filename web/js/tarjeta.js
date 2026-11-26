@@ -11,8 +11,8 @@ export function tarjetaProducto(p, envoltura = 'li', nivel = 3) {
   return `
   <${tag} class="celda-producto">
     <a class="etiqueta producto" href="producto.html?id=${encodeURIComponent(p.id)}">
-      <div class="ilustracion">${sneakerSVG(p, false)}</div>
-      <p class="producto-aviso">Ilustración de demostración</p>
+      <div class="ilustracion">${sneakerSVG(p)}</div>
+      <p class="producto-aviso" aria-hidden="true">Ilustración de demostración</p>
       <h${h} class="producto-nombre">${esc(p.nombre)}</h${h}>
       <dl class="campos">
         <div><dt>Precio</dt><dd>${precio(p.precio)}</dd></div>

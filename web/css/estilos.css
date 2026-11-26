@@ -98,7 +98,7 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .menu-boton { display: none; background: none; border: 2px solid var(--sobre-carton); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
 .menu-boton svg { width: 22px; height: 22px; }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .menu-boton { display: inline-flex; }
   .nav { order: 3; width: 100%; display: none; flex-direction: column; align-items: stretch; gap: 0; border-top: 2px solid var(--filete-carton); padding-top: 6px; }
   .nav.abierta { display: flex; }
@@ -208,7 +208,7 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .contenido { list-style: none; margin: 0; padding: 0; border-top: var(--filete) solid var(--tinta); }
 .contenido li { display: grid; grid-template-columns: 3.4ch 1fr; gap: 14px; align-items: baseline; padding: 16px 0; border-bottom: var(--filete) solid var(--tinta); }
 .contenido .q { font-family: var(--angosto); font-weight: 700; font-size: .85rem; letter-spacing: .12em; font-variant-numeric: tabular-nums; }
-.contenido strong { display: block; font-weight: 900; font-size: clamp(1.15rem, 2.4vw, 1.5rem); line-height: 1.12; letter-spacing: -.015em; text-transform: uppercase; }
+.contenido strong, .contenido h3 { margin: 0; display: block; font-weight: 900; font-size: clamp(1.15rem, 2.4vw, 1.5rem); line-height: 1.12; letter-spacing: -.015em; text-transform: uppercase; }
 .contenido p { margin: 4px 0 0; max-width: 60ch; }
 
 /* Secciones sobre el cartón */
@@ -419,3 +419,18 @@ p, li, dd { text-wrap: pretty; }
 .form-checkout .accion { font-size: .95rem; padding-left: 20px; padding-right: 18px; gap: 10px; }
 .form-checkout .accion svg { width: 30px; }
 .documento h3, .documento summary { text-wrap: balance; }
+
+/* ---------- Contacto (inicio) ---------- */
+.contacto .lede { max-width: 46ch; }
+.contacto-campos { --cols: 2; }
+.contacto-campos > div:nth-child(odd) { border-left: 0; padding-left: 0; }
+.contacto-campos > div:nth-child(n+3) { border-top: var(--filete) solid var(--tinta); }
+.contacto-campos dd a { text-decoration: underline; text-decoration-color: var(--rojo); text-underline-offset: .2em; }
+.contacto-campos p { margin: 4px 0 0; font-size: .92rem; }
+@media (max-width: 560px) {
+  .contacto-campos { --cols: 1; grid-template-columns: minmax(0, 1fr); }
+  .contacto-campos > div, .contacto-campos > div:nth-child(3) { border-left: 0; padding-left: 0; grid-column: auto; }
+  .contacto-campos > div + div { border-top: var(--filete) solid var(--tinta); }
+}
+/* Al saltar desde el menú, la sección no queda pegada al borde. */
+section[id], aside[id] { scroll-margin-top: 16px; }

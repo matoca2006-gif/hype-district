@@ -33,13 +33,32 @@
 - Revisar que los `h3` (nombres de productos, pasos) estén dentro de su `h2`, sin saltar niveles.
 - Todo el texto sale de `CONTEXT.md` y de `productos.json`, sin relleno.
 
+**Implementado (2026-11-26):**
+- Orden del inicio:
+  1. **Qué ofrece**: `#ofrece`, el héroe con el `h1`.
+  2. **Por qué elegirnos**: `#por-que`, `h2` «Compra con confianza».
+  3. **Productos**: `#productos`, `h2` «Destacados» con los nombres de producto en `h3`.
+  4. **Cómo comprar**: `#como-comprar`, `h2` con sus 3 pasos en `h3`.
+  5. **Contacto**: `#contacto`, `h2` nuevo.
+- La sección Contacto incluye:
+  - Instagram `@hype__district__`.
+  - El correo.
+  - WhatsApp **[PENDIENTE]**.
+  - «Operamos desde Querétaro · Envíos a todo México».
+- La banda «¿Dudas con tu talla?» se integró a Contacto.
+- El menú del inicio enlaza a «Por qué elegirnos», «Productos», «Contacto» y «Catálogo». Ayuda y Nosotros siguen en el pie.
+- El menú hamburguesa ahora aparece hasta 900 px, para que el menú quepa en tableta.
+- Verificación:
+  - Detector sin hallazgos a 1440, 768 y 390 px.
+  - Capturas en las tres medidas.
+
 **Listo cuando:**
-- [ ] Hay un solo `h1` que dice qué ofrece el negocio.
-- [ ] Las secciones tienen `h2` en orden lógico: qué ofrece, por qué elegirlo, productos o servicios, contacto.
-- [ ] Los subtítulos `h3` están dentro de sus secciones, sin saltarse niveles.
-- [ ] Se usan las etiquetas semánticas `header`, `nav`, `main`, `section` y `footer`.
-- [ ] El menú o los enlaces internos llevan a cada sección.
-- [ ] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno.
+- [x] Hay un solo `h1` que dice qué ofrece el negocio.
+- [x] Las secciones tienen `h2` en orden lógico: qué ofrece, por qué elegirlo, productos o servicios, contacto.
+- [x] Los subtítulos `h3` están dentro de sus secciones, sin saltarse niveles.
+- [x] Se usan las etiquetas semánticas `header`, `nav`, `main`, `section` y `footer`.
+- [x] El menú o los enlaces internos llevan a cada sección.
+- [x] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno.
 
 **Archivos:** `web/index.html`, `web/css/estilos.css`.
 

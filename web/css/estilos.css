@@ -487,3 +487,27 @@ code, kbd, samp, pre { font-family: var(--angosto); }
 @media (min-width: 1024px) and (max-width: 1279px) { .catalogo .rejilla-productos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Si clave y valor no caben en un renglón, el valor baja en vez de desbordarse. */
 .producto .campos > div { flex-wrap: wrap; }
+
+/* ---------- Spec 4: responsivo ----------
+   Objetivos táctiles de al menos 44 px de alto (los enlaces dentro de un párrafo quedan
+   exentos) y texto corrido de al menos 16 px, probado a 390, 768 y 1440 px. */
+a.marca { min-height: 44px; }
+@media (min-width: 901px) {
+  .nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+  .cabecera .carrito-enlace { min-height: 44px; }
+}
+.seccion-cabeza a, .volver, .linea h3 a, .contacto-campos dd a { display: inline-flex; align-items: center; min-height: 44px; }
+.volver { margin-bottom: 8px; }
+.opcion { min-height: 44px; padding: 2px 0; }
+.pie p { margin: 0; }
+.pie a { display: inline-flex; align-items: center; min-height: 44px; }
+.pie .clave { margin-bottom: 4px; }
+
+/* Texto corrido a 16 px como mínimo (los rótulos en mayúsculas siguen en 12 px). */
+.pie, .confianza-campos p, .contacto-campos p, .linea-color, .ficha-nota, .aviso-pedido { font-size: 1rem; }
+
+/* Nombres de tarjeta completos: la fila de la rejilla ya iguala la altura, no hace falta recortar. */
+.producto .producto-nombre { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
+/* Destacados y «También te puede gustar» siempre muestran 3 modelos: en tableta van en 3 columnas
+   para no dejar una tarjeta sola con un hueco al lado. */
+@media (min-width: 720px) { .rejilla-productos.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

@@ -235,6 +235,33 @@
 - Revisar que el texto se lea sin zoom (cuerpo de al menos 16 px) y que todos los enlaces del pie y del menú sean fáciles de pulsar con el dedo.
 - Agregar las nuevas secciones del Spec 1 sin romper el diseño en celular.
 
+**Implementado (2026-11-26).** Se probó a 390, 768 y 1440 px. Las casillas se marcan solo después de verificar en el sitio publicado.
+
+- **Auditoría local de las 6 páginas a las 3 medidas:** se midieron el scroll horizontal, los elementos fuera de pantalla, el texto recortado, el tamaño de letra, el tamaño táctil de cada enlace y botón, y el menú.
+- **Lo que ya estaba bien:**
+  - No hay scroll horizontal.
+  - Hay menú hamburguesa a 390 y 768 px (abre 3–4 enlaces de 49 px) y barra visible a 1440.
+- **Correcciones** (bloque «Spec 4» al final de `web/css/estilos.css`):
+  - **Objetivos táctiles de 44 px como mínimo.** Antes medían menos:
+    - enlaces del pie: 16 px;
+    - correo e Instagram en Contacto: 20 px;
+    - «Ver catálogo» en Destacados y «Volver al catálogo»: 22 px;
+    - nombres en Mi lista: 21 px;
+    - logo a 390: 28 px;
+    - filtros del catálogo: 37 px;
+    - menú de escritorio: 38 px.
+
+    Los enlaces dentro de un párrafo quedan exentos.
+  - **Texto corrido de 16 px como mínimo.** Antes medían menos:
+    - pie: 14.7 px;
+    - descripciones de «Compra con confianza» y de Contacto: 14.7 px;
+    - notas de la ficha y color en Mi lista: 15.2 px.
+
+    Los rótulos en mayúsculas de las tarjetas siguen en 12 px, y el valor «[PENDIENTE]» en 15.2 px negritas.
+  - **Nombres de tarjeta completos:** se quitó el recorte a 2 renglones, que a 1440 cortaba «Ball Star Blanco / Marino».
+  - **Destacados y «También te puede gustar» en 3 columnas desde 720 px:** a 768 la tercera tarjeta quedaba sola con un hueco al lado.
+- **Revisado en capturas a 768 px:** inicio (héroe y «Compra con confianza» apilados), catálogo (2 columnas y filtros plegados), ficha y Ayuda.
+
 **Listo cuando:**
 - [ ] No hay scroll horizontal en celular.
 - [ ] El menú se usa en celular (visible o hamburguesa).

@@ -6,6 +6,11 @@
 > **Escala:** Completo = cumple todos los puntos (en criterios de 5 o 6 puntos se tolera uno que falte). Parcial = más de la mitad. Mínimo = al menos uno. Sin evidencia = ninguno.
 > **Estado revisado:** 2026-11-26, antes de cambiar nada. `index.html` no se modificó al escribir este archivo.
 
+### Decisiones del equipo (2026-11-26)
+
+1. **Criterio 7, opción A:** precios y tallas se muestran como **[PENDIENTE]** en todo el sitio. Se quitan los precios y tallas de demostración.
+2. **Ubicación confirmada:** el negocio opera desde **Querétaro**, con envíos a todo México (agregado a «Datos reales» de `CONTEXT.md`). El `title` usa Querétaro. La dirección exacta sigue **[PENDIENTE]**.
+
 ---
 
 ## Spec 1 — Estructura y jerarquía de contenido (12%)
@@ -132,9 +137,10 @@
 - Los títulos de las otras páginas son cortos («Ayuda · HYPE DISTRICT»).
 
 **Qué cambia:**
-- Título de unos 60 caracteres con negocio, qué ofrece y lugar. Ejemplo: «HYPE DISTRICT · Sneakers de diseñador originales en México».
-  - La ciudad está **[PENDIENTE]**: se usa «México» porque los envíos son a todo el país.
-  - Cada página tiene su propio título.
+- **Título del inicio (decidido):** «HYPE DISTRICT · Sneakers de diseñador en Querétaro, México» (58 caracteres): negocio, qué ofrece y ciudad.
+  - Querétaro está confirmado en `CONTEXT.md` («Datos reales»). Se agrega «México» porque los envíos son a todo el país.
+  - Cada página tiene su propio título y menciona Querétaro cuando cabe en unos 60 caracteres.
+  - La meta description del inicio también dice que el negocio opera desde Querétaro con envíos a todo México.
 - Meta description de unos 150 caracteres que invite a entrar, en cada página.
 - Open Graph en cada página:
   - `og:title`, `og:description`, `og:url` y `og:type`.
@@ -189,18 +195,35 @@
 - El sitio los marca como «Precio demo» y lo avisa en el pie.
 - No hay testimonios ni cifras inventadas.
 
+**Decisión:** **opción A**, para buscar **Completo**: precios y tallas como **[PENDIENTE]** en todo el sitio.
+
 **Qué cambia:**
-- Hay que elegir una de dos opciones:
-  - **Opción A (Completo):** los precios se muestran como «Precio: **[PENDIENTE]**» y las tallas como «Tallas MX: **[PENDIENTE]**».
-  - **Opción B (Parcial):** se conservan los precios y tallas de demostración y se declaran en la nota de entrega.
-- Revisar todo el sitio contra la sección «Datos reales» de `CONTEXT.md`: precios, teléfonos, dirección, años, cifras y testimonios.
+- **Datos:** `web/data/productos.json` deja de tener precios y tallas inventados. `precio` y `tallas` quedan vacíos (`null` / `[]`) y el código los muestra como [PENDIENTE].
+- **Tarjetas** (inicio, catálogo, relacionados): «Precio: **[PENDIENTE]**» y «Tallas MX: **[PENDIENTE]**».
+- **Ficha de producto:**
+  - El precio se muestra como **[PENDIENTE]**.
+  - El selector de talla se cambia por «Tallas MX: **[PENDIENTE]**. Pregunta por tu talla por DM», con enlace a Instagram.
+  - «Agregar al carrito» se cambia por el botón de contacto del Spec 2.
+- **Catálogo:**
+  - Se quitan los filtros por talla y por precio, porque sin datos no se puede filtrar.
+  - Queda el filtro por modelo.
+  - El orden se reduce a «Destacados» y «Nombre (A–Z)».
+- **Carrito y checkout simulado:**
+  - El subtotal y el total se muestran como **[PENDIENTE]**.
+  - Como ya no se elige talla, el carrito guarda solo el modelo, o se reemplaza por «Lista de interés», que se manda por DM. **[PENDIENTE: decidir cuál]**
+- Revisar todo el sitio contra «Datos reales» de `CONTEXT.md`: teléfonos, dirección, años, cifras y testimonios.
+- Únicos datos permitidos:
+  - Instagram, correo, envíos a todo México y Querétaro.
+  - El año 2000, Marghera, Venecia y los fundadores de Golden Goose.
+  - «100% originales», que es la promesa de la marca registrada en el contexto.
+- Quitar del pie el aviso «productos, precios y tallas son de ejemplo», porque ya no aplica. Se conserva «sitio académico» y «pago simulado».
 
 **Listo cuando:**
 - [ ] Todo precio, teléfono, dirección, año, cifra o testimonio es real o dice [PENDIENTE].
 - [ ] **Completo:** todo dato del sitio está en el archivo de contexto o dice [PENDIENTE].
-- [ ] *(Parcial, si se elige la opción B: uno o dos datos sin respaldo, declarados en la nota.)*
+- [ ] Ninguna página muestra un precio ni una talla que no estén en `CONTEXT.md`. Se comprueba buscando «$» y números de talla en el HTML ya renderizado de las 6 páginas.
 
-**Archivos:** `web/data/productos.json`, `web/js/tarjeta.js`, `web/js/producto.js`, `web/js/carrito.js`, `web/index.html`.
+**Archivos:** `web/data/productos.json`, `web/js/tarjeta.js`, `web/js/producto.js`, `web/js/catalogo.js`, `web/catalogo.html`, `web/js/carrito.js`, el pie de las 6 páginas y `web/index.html` (cuando se implemente; no se tocó al escribir este spec).
 
 ---
 

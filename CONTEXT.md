@@ -337,6 +337,7 @@ Solo datos confirmados:
 - **Instagram:** `@hype__district__`
 - **Correo:** hypedistrict111@gmail.com
 - **Envíos:** a todo México.
+- **Ubicación:** el negocio opera desde **Querétaro**, con envíos a todo México. La dirección exacta sigue **[PENDIENTE]**.
 - **Golden Goose:** fundada en el año 2000 en Marghera (Venecia) por Alessandro Gallo y Francesca Rinaldo.
 
 Sin confirmar:
@@ -376,3 +377,4 @@ Sin confirmar:
 | 2026-11-23 | Plantillas de los posts de la semana 1 con Impeccable (mundo visual «Etiqueta de caja», revisión final: ship). Se agregan `PRODUCT.md` y `DESIGN.md` |
 | 2026-11-23 | La regla del repositorio permite `web/`: sitio académico independiente (materia de programación) en HTML, CSS y JS puro. El sitio de Hostinger sigue fuera |
 | 2026-11-26 | Se agregan las secciones de la plantilla del parcial (Negocio, Cliente, Tono, Diseño, Datos reales y Reglas) como resumen del documento |
+| 2026-11-26 | Dato confirmado: el negocio opera desde Querétaro, con envíos a todo México. Parcial: precios y tallas se mostrarán como [PENDIENTE] en el sitio `web/` (opción A del criterio 7) |

@@ -174,12 +174,48 @@
   - En Ayuda avisa que «[PENDIENTE]» se repite. Es intencional (Spec 7), así que no se cambia.
 
 **Listo cuando:**
-- [ ] Hay jerarquía visual: título, subtítulo y texto tienen tamaños distintos y lo importante se lee primero.
-- [ ] Hay espacio en blanco: las secciones respiran, sin bloques pegados.
-- [ ] Hay contraste: el texto se lee sobre su fondo, botones incluidos.
-- [ ] No hay más de dos tipografías, y son legibles.
-- [ ] Los colores están en variables en `:root` y coinciden con el archivo de contexto.
-- [ ] Las imágenes tienen calidad y proporción consistente, o hay marcadores claros.
+- [x] Hay jerarquía visual: título, subtítulo y texto tienen tamaños distintos y lo importante se lee primero.
+- [x] Hay espacio en blanco: las secciones respiran, sin bloques pegados.
+- [x] Hay contraste: el texto se lee sobre su fondo, botones incluidos.
+- [x] No hay más de dos tipografías, y son legibles.
+- [x] Los colores están en variables en `:root` y coinciden con el archivo de contexto.
+- [x] Las imágenes tienen calidad y proporción consistente, o hay marcadores claros.
+
+**Primera verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `70cb59d`): 4/6.**
+- Medición: Edge sin ventana, leyendo los estilos calculados de las 6 páginas a 1440 y 390 px, más capturas de página completa.
+- **Punto 1, casi:** en la ficha, el nombre del producto y «También te puede gustar» medían igual (44 px a 1440 y 27 a 390).
+- **Punto 5, casi:** los colores de las ilustraciones salían de `productos.json` y no estaban en el contexto. Además apareció un negro sin origen ubicado.
+- **Cumplían:** espacio, contraste (mínimo 4.51:1), dos tipografías e imágenes.
+- **Matices:**
+  - En la ficha a 1440 quedaba un hueco de ~790 px bajo la ilustración.
+  - Los rótulos de las tarjetas medían 11.2 px.
+  - El aviso de ilustración en las tarjetas solo existía para lectores de pantalla.
+
+**Correcciones (commits aparte):**
+- `b6a9825`: nombre del producto en headline-md y plegables bajo la ilustración. El hueco bajó a 131 px.
+- `83f719f`: los 15 colores de contenido de las ilustraciones van en `CONTEXT.md`. El negro resultó ser el `fill` inicial del navegador, que no pinta ninguna forma.
+- `7157000`: rótulos de las tarjetas a 12 px y aviso visible «Ilustración de demostración». Entre 1024 y 1279 px el catálogo pasa a 2 columnas porque «[PENDIENTE]» se desbordaba.
+- `bd5132a`: «Pedir por Instagram» también en Nosotros.
+
+**Segunda verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `bd5132a`): 6/6.**
+1. **Jerarquía:**
+   - En la ficha, el nombre mide 64 px a 1440 y 34 a 390, contra 44 y 27 de «También te puede gustar».
+   - En las 6 páginas los tamaños bajan en orden: `h1` 64–84 / 34–40, `h2` 44–64 / 27–34, `h3` 17–24, texto 15–16 px.
+2. **Espacio:** entre secciones hay 112 px a 1440 y 56 a 390; entre tarjetas, 20–32 px. No hay scroll horizontal en ninguna página.
+3. **Contraste:** 0 textos bajo el mínimo. El mínimo medido es 4.51:1 (blanco sobre rojo).
+4. **Tipografías:** solo Archivo y Archivo Narrow. Ningún texto visible mide menos de 12 px.
+5. **Colores:**
+   - Todos los colores que pinta la interfaz son variables de `:root` (0 fuera), y las 12 variables están en `CONTEXT.md`.
+   - Los 14 colores de ilustración que aparecen en las páginas están en `CONTEXT.md` como colores de contenido.
+6. **Imágenes:**
+   - Todas comparten la proporción del dibujo (320×160).
+   - Las 16 tarjetas revisadas muestran el aviso visible y ninguna tiene texto desbordado.
+   - La ficha dice «no es foto del producto» y el pie de las 6 páginas aclara que son dibujos propios.
+
+- **Matices que quedaban:**
+  - «Qué ofrecemos» (inicio) y «En esta página» (Ayuda) son `h2` que se veían como rótulos de 12–14 px.
+  - En Mi lista, los nombres de modelo (17 px) apenas destacaban sobre el texto (16 px).
+  - Se corrigieron después, en el commit «Títulos de sección visibles y nombres de modelo destacados en Mi lista».
 
 **Archivos:** `web/css/estilos.css`, `CONTEXT.md` (solo si hace falta documentar algún color).
 

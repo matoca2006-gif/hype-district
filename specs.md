@@ -102,6 +102,15 @@
 - «Ver catálogo» queda como acción secundaria.
 - El mismo botón principal se repite al final del inicio, en la sección Contacto.
 
+**Implementado (2026-11-26).** Las casillas se marcan solo después de verificar en el sitio publicado.
+
+- **Botón principal:** **«Pedir por Instagram»** (`#cta-principal`), que abre `https://ig.me/m/hype__district__` en otra pestaña. Para lectores de pantalla incluye un texto oculto que avisa que abre el chat de Instagram en otra pestaña.
+- **Posición:** quedó justo después del lede del héroe, antes de «Qué ofrecemos», para que se vea sin hacer scroll.
+- **Acciones secundarias:** «Ver catálogo» (botón con borde) y «Cómo comprar» (enlace a `#como-comprar`).
+- **Al final:** el mismo botón se repite en la sección Contacto (`#cta-final`) y reemplaza a «Escríbenos por DM». WhatsApp sigue como **[PENDIENTE]** en Contacto, sin ningún enlace falso.
+- **Evidencia local:** `impeccable first-viewport` dio «wholly inside the first viewport» a 1440×900 y a 390×844.
+  - A 1440 marcó «100% originales» como una cifra sin marcar como muestra. Es un dato del contexto («Golden Goose 100% originales»), no una cifra inventada.
+
 **Listo cuando:**
 - [ ] Hay un botón principal visible sin hacer scroll, en laptop y en celular.
 - [ ] El texto del botón dice qué pasa al pulsarlo (por ejemplo, «Pedir por WhatsApp» en una tienda), no «Haz clic aquí».

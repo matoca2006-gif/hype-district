@@ -1,6 +1,6 @@
 // Lista de interés: modelos que la persona guarda (solo modelo y color) y envía
 // por Instagram o por correo. Reemplaza al carrito (Spec 7): no hay tallas, precios ni pago.
-import { cargarProductos, leerLista, guardarLista, quitarDeLista, pintarCodigos, esc } from './comun.js';
+import { cargarProductos, leerLista, guardarLista, quitarDeLista, esc } from './comun.js';
 import { sneakerSVG } from './ilustracion.js';
 
 const raiz = document.getElementById('lista');
@@ -49,7 +49,6 @@ function pintar() {
       <section class="etiqueta" aria-labelledby="modelos-titulo">
         <h2 id="modelos-titulo" class="titulo sm">Tus modelos <span class="folio">(${String(items.length).padStart(2, '0')})</span></h2>
         <ul class="lineas arriba-sm">${items.map(fila).join('')}</ul>
-        <div class="lote"><svg aria-hidden="true" data-code="HDLISTA"></svg><span>LISTA HD</span></div>
       </section>
 
       <section class="etiqueta lista-enviar" aria-labelledby="enviar-titulo">
@@ -66,7 +65,6 @@ function pintar() {
         </div>
       </section>
     </div>`;
-  pintarCodigos(raiz);
 }
 
 // ---------- Eventos (delegados en la raíz) ----------

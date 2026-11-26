@@ -91,28 +91,6 @@ export function actualizarContador() {
   });
 }
 
-// ---------- Código de barras decorativo (no escaneable) ----------
-export function pintarCodigos(raiz = document) {
-  raiz.querySelectorAll('svg[data-code]:not([data-listo])').forEach((svg) => {
-    const code = svg.getAttribute('data-code');
-    let x = 0;
-    let barras = '';
-    for (let i = 0; i < code.length * 4; i++) {
-      const c = code.charCodeAt(i % code.length) + i * 7;
-      const w = 2 + (c % 4) * 2;
-      const gap = 2 + ((c >> 2) % 3) * 2;
-      barras += `<rect x="${x}" y="0" width="${w}" height="84"/>`;
-      x += w + gap;
-    }
-    svg.setAttribute('viewBox', `0 0 ${x} 84`);
-    svg.setAttribute('preserveAspectRatio', 'none');
-    svg.setAttribute('aria-hidden', 'true');
-    svg.setAttribute('fill', 'currentColor');
-    svg.setAttribute('data-listo', '');
-    svg.innerHTML = barras;
-  });
-}
-
 // ---------- Menú móvil ----------
 function iniciarMenu() {
   const boton = document.querySelector('.menu-boton');
@@ -127,7 +105,6 @@ function iniciarMenu() {
 // Se ejecuta en todas las páginas.
 iniciarMenu();
 actualizarContador();
-pintarCodigos();
 window.addEventListener('storage', (e) => { if (e.key === CLAVE_LISTA) actualizarContador(); });
 // El carrito anterior (con tallas y cantidades) ya no se usa.
 try { localStorage.removeItem('hd-carrito-v1'); } catch { /* sin acceso a almacenamiento */ }

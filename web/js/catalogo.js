@@ -1,4 +1,4 @@
-import { cargarProductos, mensajeErrorCarga, pintarCodigos, esc } from './comun.js';
+import { cargarProductos, mensajeErrorCarga, esc } from './comun.js';
 import { tarjetaProducto } from './tarjeta.js';
 
 // Catálogo: filtro por modelo y orden. Sin filtros de talla ni de precio,
@@ -72,7 +72,6 @@ function pintar() {
       </li>`;
   } else {
     resultados.innerHTML = lista.map((p) => tarjetaProducto(p)).join('');
-    pintarCodigos(resultados);
   }
   escribirURL();
 }

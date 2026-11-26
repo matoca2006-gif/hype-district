@@ -1,4 +1,4 @@
-import { cargarProductos, mensajeErrorCarga, pintarCodigos, agregarALista, enLista, precio, PENDIENTE, esc } from './comun.js';
+import { cargarProductos, mensajeErrorCarga, agregarALista, enLista, precio, PENDIENTE, esc } from './comun.js';
 import { sneakerSVG } from './ilustracion.js';
 import { tarjetaProducto } from './tarjeta.js';
 
@@ -25,7 +25,6 @@ function pintarFicha(p) {
     <div class="ficha-visual etiqueta">
       <div class="ilustracion">${sneakerSVG(p)}</div>
       <p class="clave">Ilustración de demostración · no es foto del producto</p>
-      <div class="lote"><svg aria-hidden="true" data-code="${esc(p.id)}"></svg><span>LOTE ${PENDIENTE}</span></div>
     </div>
 
     <div class="etiqueta">
@@ -81,7 +80,6 @@ function pintarFicha(p) {
     </div>
   </article>`;
 
-  pintarCodigos(contenedor);
 
   const form = document.getElementById('form-lista');
   const confirmacion = document.getElementById('confirmacion');
@@ -111,7 +109,6 @@ function pintarRelacionados(productos, p) {
     .slice(0, 3);
   const lista = document.getElementById('relacionados');
   lista.innerHTML = otros.map((o) => tarjetaProducto(o)).join('');
-  pintarCodigos(lista);
   document.getElementById('relacionados-seccion').hidden = false;
 }
 

@@ -58,7 +58,23 @@
 - [x] Los subtítulos `h3` están dentro de sus secciones, sin saltarse niveles.
 - [x] Se usan las etiquetas semánticas `header`, `nav`, `main`, `section` y `footer`.
 - [x] El menú o los enlaces internos llevan a cada sección.
-- [x] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno.
+- [ ] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno. **(No cumple aún: ver la verificación abajo.)**
+
+**Verificación (2026-11-26, sin cambiar nada).** Se pidió al agente revisar el sitio publicado en Vercel, no solo el código.
+
+- **Resultado: 5/6.** Los puntos 1 a 5 se cumplen; el punto 6 no.
+- **Qué faltó en el punto 6:**
+  - «Destacados» mostraba precios y tallas de demostración que no están en `CONTEXT.md`: «Precio demo: $11,900 / $13,200» y «Tallas MX: 23–28, 25–29, 22½–25½».
+  - «Cómo comprar» decía «Filtra el catálogo por modelo, talla y precio» y «Agrégalo al carrito», que ya no aplican tras la decisión del Spec 7.
+- **Por qué se había marcado mal:** al implementar el Spec 1, el agente marcó los 6 puntos como cumplidos aunque en su propio reporte avisó que el punto 6 dependía del Spec 7. Marcó la casilla por el trabajo de estructura, no por lo que el sitio mostraba. Se desmarca hasta que el Spec 7 esté implementado.
+- **Matices del punto 2:**
+  - «Qué ofrece» no tenía `h2` propio, solo el `h1`.
+  - «Por qué elegirnos» era un `<aside>` dentro del héroe, en vez de una `<section>`.
+- **Matiz del punto 5:** ningún enlace llevaba explícitamente a `#ofrece`; el logo lleva al inicio de la página.
+- **Corrección:** se hace en commits separados:
+  1. Esta anotación.
+  2. `section` y `h2` para «Qué ofrece» y «Por qué elegirnos».
+  3. Implementación del Spec 7.
 
 **Archivos:** `web/index.html`, `web/css/estilos.css`.
 

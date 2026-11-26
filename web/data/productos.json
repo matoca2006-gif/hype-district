@@ -1,9 +1,8 @@
 {
-  "aviso": "Modelos de ejemplo para la materia de programación. Precios y tallas: [PENDIENTE] (no hay datos confirmados en CONTEXT.md).",
+  "aviso": "Modelos de ejemplo para la materia de programación. Inventario, precios y tallas: [PENDIENTE] (no hay datos confirmados en CONTEXT.md).",
   "productos": [
     {
       "id": "superstar-blanco-negro",
-      "sku": "HD-GG-SS-001",
       "marca": "Golden Goose",
       "modelo": "Super-Star",
       "nombre": "Super-Star Blanco / Negro",
@@ -21,7 +20,6 @@
     },
     {
       "id": "superstar-blanco-plata",
-      "sku": "HD-GG-SS-002",
       "marca": "Golden Goose",
       "modelo": "Super-Star",
       "nombre": "Super-Star Blanco / Plata",
@@ -39,7 +37,6 @@
     },
     {
       "id": "superstar-blanco-verde",
-      "sku": "HD-GG-SS-003",
       "marca": "Golden Goose",
       "modelo": "Super-Star",
       "nombre": "Super-Star Blanco / Verde",
@@ -57,7 +54,6 @@
     },
     {
       "id": "ballstar-blanco-negro",
-      "sku": "HD-GG-BS-001",
       "marca": "Golden Goose",
       "modelo": "Ball Star",
       "nombre": "Ball Star Blanco / Negro",
@@ -75,7 +71,6 @@
     },
     {
       "id": "ballstar-blanco-marino",
-      "sku": "HD-GG-BS-002",
       "marca": "Golden Goose",
       "modelo": "Ball Star",
       "nombre": "Ball Star Blanco / Marino",
@@ -93,7 +88,6 @@
     },
     {
       "id": "histar-blanco-negro",
-      "sku": "HD-GG-HS-001",
       "marca": "Golden Goose",
       "modelo": "Hi Star",
       "nombre": "Hi Star Blanco / Negro",
@@ -111,7 +105,6 @@
     },
     {
       "id": "midstar-blanco-beige",
-      "sku": "HD-GG-MS-001",
       "marca": "Golden Goose",
       "modelo": "Mid Star",
       "nombre": "Mid Star Blanco / Arena",
@@ -129,7 +122,6 @@
     },
     {
       "id": "purestar-blanco",
-      "sku": "HD-GG-PS-001",
       "marca": "Golden Goose",
       "modelo": "Purestar",
       "nombre": "Purestar Total blanco",
@@ -147,7 +139,6 @@
     },
     {
       "id": "stardan-blanco-gris",
-      "sku": "HD-GG-SD-001",
       "marca": "Golden Goose",
       "modelo": "Stardan",
       "nombre": "Stardan Blanco / Gris",
@@ -165,7 +156,6 @@
     },
     {
       "id": "superstar-negro",
-      "sku": "HD-GG-SS-004",
       "marca": "Golden Goose",
       "modelo": "Super-Star",
       "nombre": "Super-Star Negro / Blanco",

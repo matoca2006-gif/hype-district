@@ -16,6 +16,19 @@ const NOTA_INTERNA = /PENDIENTE|Borrador|publicar|No afirmar|Agregar|Última act
 // Líneas que no deben aparecer en público (p. ej. el comprobante de compra, en pausa).
 const NO_PUBLICO = /comprobante|No mencionarlo/i;
 const PREGUNTA = /^\*\*(¿.+\?)\*\*$/;
+// Respuestas que en este sitio académico difieren de la tienda oficial.
+// Se aplican aquí para no tocar docs/politicas/, que describe la tienda real.
+const RESPUESTAS_WEB = {
+  '¿Cómo compro?': 'Elige en el <a href="catalogo.html">catálogo</a> los modelos que te gustan y agrégalos a <a href="lista.html">«Mi lista»</a>. Desde tu lista, envíanosla por Instagram o por correo: te confirmamos tallas MX, precio y tiempo de entrega antes de cualquier pago.',
+};
+
+function aplicarRespuestasWeb(raiz) {
+  raiz.querySelectorAll('details > summary').forEach((summary) => {
+    const respuesta = RESPUESTAS_WEB[summary.textContent.trim()];
+    const parrafo = summary.parentElement.querySelector('p');
+    if (respuesta && parrafo) parrafo.innerHTML = respuesta;
+  });
+}
 
 function enLinea(texto) {
   return esc(texto)
@@ -130,6 +143,7 @@ try {
       ${markdownAHtml(textos[i], d.omitir)}
       <div class="lote"><svg aria-hidden="true" data-code="HDAYUDA0${i + 1}"></svg><span>HD·AYUDA·0${i + 1}</span></div>
     </section>`).join('');
+  aplicarRespuestasWeb(contenedor);
   pintarCodigos(contenedor);
   // Si se llegó con un ancla (#envios), baja a esa sección ya pintada.
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();

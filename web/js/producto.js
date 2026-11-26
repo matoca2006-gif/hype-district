@@ -25,7 +25,7 @@ function pintarFicha(p) {
     <div class="ficha-visual etiqueta">
       <div class="ilustracion">${sneakerSVG(p)}</div>
       <p class="clave">Ilustración de demostración · no es foto del producto</p>
-      <div class="lote"><svg aria-hidden="true" data-code="${esc(p.sku)}"></svg><span>${esc(p.sku)}</span></div>
+      <div class="lote"><svg aria-hidden="true" data-code="${esc(p.id)}"></svg><span>LOTE ${PENDIENTE}</span></div>
     </div>
 
     <div class="etiqueta">

@@ -463,3 +463,4 @@ section[id], aside[id] { scroll-margin-top: 16px; }
 /* La casilla MX conserva su relleno aunque sea la primera de la retícula. */
 .campos > .mx:first-child { padding-left: 14px; }
 .lista-botones .accion { font-size: .98rem; }
+.aviso-inventario { margin: -12px 0 22px; color: var(--sobre-carton); }

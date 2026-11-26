@@ -17,7 +17,6 @@ export function tarjetaProducto(p, envoltura = 'li', nivel = 3) {
         <div><dt>Precio</dt><dd>${precio(p.precio)}</dd></div>
         <div class="mx"><dt>Tallas MX</dt><dd>${PENDIENTE}</dd></div>
       </dl>
-      <div class="lote"><svg aria-hidden="true" data-code="${esc(p.sku)}"></svg><span>${esc(p.sku)}</span></div>
     </a>
   </${tag}>`;
 }

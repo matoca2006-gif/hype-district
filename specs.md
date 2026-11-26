@@ -235,7 +235,7 @@
 - Revisar que el texto se lea sin zoom (cuerpo de al menos 16 px) y que todos los enlaces del pie y del menú sean fáciles de pulsar con el dedo.
 - Agregar las nuevas secciones del Spec 1 sin romper el diseño en celular.
 
-**Implementado (2026-11-26).** Se probó a 390, 768 y 1440 px. Las casillas se marcan solo después de verificar en el sitio publicado.
+**Implementado (2026-11-26).** Se probó a 390, 768 y 1440 px. Las casillas se marcaron después de la verificación en el sitio publicado (ver abajo).
 
 - **Auditoría local de las 6 páginas a las 3 medidas:** se midieron el scroll horizontal, los elementos fuera de pantalla, el texto recortado, el tamaño de letra, el tamaño táctil de cada enlace y botón, y el menú.
 - **Lo que ya estaba bien:**
@@ -263,12 +263,30 @@
 - **Revisado en capturas a 768 px:** inicio (héroe y «Compra con confianza» apilados), catálogo (2 columnas y filtros plegados), ficha y Ayuda.
 
 **Listo cuando:**
-- [ ] No hay scroll horizontal en celular.
-- [ ] El menú se usa en celular (visible o hamburguesa).
-- [ ] El texto se lee sin hacer zoom.
-- [ ] Las columnas y las imágenes se adaptan, sin cortes.
-- [ ] Los botones y enlaces son fáciles de pulsar con el dedo.
-- [ ] Se ve bien en una ventana de tableta (unos 768 px de ancho).
+- [x] No hay scroll horizontal en celular.
+- [x] El menú se usa en celular (visible o hamburguesa).
+- [x] El texto se lee sin hacer zoom.
+- [x] Las columnas y las imágenes se adaptan, sin cortes.
+- [x] Los botones y enlaces son fáciles de pulsar con el dedo.
+- [x] Se ve bien en una ventana de tableta (unos 768 px de ancho).
+
+**Verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `ad5fae4`): 6/6.**
+- **Método:** Edge sin ventana, con estilos calculados de las 6 páginas a 390, 768 y 1440 px, más capturas de página completa de inicio (390 y 768), catálogo (768) y Nosotros (768).
+1. **Scroll horizontal:** no hay en ninguna página a 390 ni a 768, y ningún elemento se sale de la pantalla.
+2. **Menú:**
+   - A 390 y 768 hay hamburguesa en las 6 páginas. Al pulsarla abre 3–4 enlaces de 49 px de alto, y «Mi lista» siempre se ve.
+   - A 1440 el menú se ve completo en la barra.
+3. **Texto sin zoom:**
+   - Todo el texto corrido mide al menos 16 px y el zoom no está bloqueado (`width=device-width, initial-scale=1`).
+   - Quedan por debajo dos rótulos cortos de las tarjetas: «Ilustración de demostración» (12 px, mayúsculas) y el valor «[PENDIENTE]» (15.2 px, negritas).
+4. **Columnas e imágenes:**
+   - Las tarjetas pasan a 1 columna a 390, 2 en el catálogo y 3 en Destacados a 768, y 3 a 1440.
+   - Ninguna imagen se sale de la pantalla y no hay texto recortado, nombres cortados ni desbordes.
+5. **Objetivos táctiles:** ningún enlace ni botón mide menos de 44 px de alto a ninguna medida (de 9 a 36 por página). Los enlaces dentro de un párrafo quedan exentos.
+6. **768 px:**
+   - El héroe y «Compra con confianza» quedan apilados.
+   - Los filtros del catálogo se pliegan y el pie va en 2 columnas.
+   - Matiz: en Destacados, a 768, los nombres ocupan 3 renglones.
 
 **Archivos:** `web/css/estilos.css`.
 

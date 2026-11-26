@@ -1,0 +1,271 @@
+# specs.md — Parcial: sitio de HYPE DISTRICT (`web/`)
+
+> Un spec por cada criterio de la hoja del profe. Cada spec dice **qué cambia** en el sitio y **cuándo queda listo**. Los puntos de «Listo cuando» son los de la hoja.
+> **Alcance:** el sitio académico `web/`, publicado en https://hype-district-nine.vercel.app/. El sitio de Hostinger no se toca (ver `CONTEXT.md`).
+> **Fuente de datos:** `CONTEXT.md` (sección 17, «Datos reales») y `web/data/productos.json`. Lo que no esté confirmado se escribe **[PENDIENTE]**.
+> **Escala:** Completo = cumple todos los puntos (en criterios de 5 o 6 puntos se tolera uno que falte). Parcial = más de la mitad. Mínimo = al menos uno. Sin evidencia = ninguno.
+> **Estado revisado:** 2026-11-26, antes de cambiar nada. `index.html` no se modificó al escribir este archivo.
+
+---
+
+## Spec 1 — Estructura y jerarquía de contenido (12%)
+
+**Estado actual:**
+- Un solo `h1` («Sneakers de diseñador, en tu talla MX»).
+- `h2` en este orden: Compra con confianza → Cómo comprar → Destacados → ¿Dudas con tu talla?
+- Hay `header`, `nav`, `main`, `section`, `aside` y `footer`.
+- El menú lleva a otras páginas (Catálogo, Ayuda, Nosotros), no a secciones del inicio.
+- No hay una sección «Contacto» con `h2`: el contacto solo está en el pie.
+
+**Qué cambia:**
+- Ordenar los `h2` del inicio como pide la hoja:
+  1. **Qué ofrece** (el héroe)
+  2. **Por qué elegirnos** («Compra con confianza»)
+  3. **Productos** («Destacados»)
+  4. **Contacto** (sección nueva con `h2`, con Instagram, correo y WhatsApp **[PENDIENTE]**)
+- «Cómo comprar» queda dentro de «Por qué elegirnos» o antes de Contacto, sin romper el orden.
+- Agregar `id` a cada sección. El menú del inicio suma enlaces internos (`#ofrece`, `#por-que`, `#productos`, `#contacto`) además de las páginas.
+- Revisar que los `h3` (nombres de productos, pasos) estén dentro de su `h2`, sin saltar niveles.
+- Todo el texto sale de `CONTEXT.md` y de `productos.json`, sin relleno.
+
+**Listo cuando:**
+- [ ] Hay un solo `h1` que dice qué ofrece el negocio.
+- [ ] Las secciones tienen `h2` en orden lógico: qué ofrece, por qué elegirlo, productos o servicios, contacto.
+- [ ] Los subtítulos `h3` están dentro de sus secciones, sin saltarse niveles.
+- [ ] Se usan las etiquetas semánticas `header`, `nav`, `main`, `section` y `footer`.
+- [ ] El menú o los enlaces internos llevan a cada sección.
+- [ ] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno.
+
+**Archivos:** `web/index.html`, `web/css/estilos.css`.
+
+---
+
+## Spec 2 — Llamado a la acción (8%)
+
+**Estado actual:**
+- El botón principal del héroe es «Ver catálogo» y está visible sin hacer scroll en laptop y en celular.
+- «Escríbenos por DM» (Instagram real) aparece al final de la página, pero no es el mismo botón.
+- WhatsApp está **[PENDIENTE]**.
+
+**Qué cambia:**
+- El botón principal pasa a ser una acción que contacta de verdad: **«Pedir por Instagram (DM)»**, que abre `https://www.instagram.com/hype__district__/`.
+- Si WhatsApp se confirma, el botón cambia a «Pedir por WhatsApp» con `https://wa.me/<número>`. Mientras no se confirme, el número aparece como **[PENDIENTE]** y no se pone ningún enlace falso.
+- «Ver catálogo» queda como acción secundaria.
+- El mismo botón principal se repite al final del inicio, en la sección Contacto.
+
+**Listo cuando:**
+- [ ] Hay un botón principal visible sin hacer scroll, en laptop y en celular.
+- [ ] El texto del botón dice qué pasa al pulsarlo (por ejemplo, «Pedir por WhatsApp» en una tienda), no «Haz clic aquí».
+- [ ] Funciona: abre WhatsApp, llamada o correo reales, o el dato dice [PENDIENTE].
+- [ ] Se repite al final de la página.
+
+**Archivos:** `web/index.html`.
+
+---
+
+## Spec 3 — Diseño visual (15%)
+
+**Estado actual:**
+- El mundo «Etiqueta de caja» (`DESIGN.md`) está aplicado.
+- Los colores están en variables en `:root` (`web/css/estilos.css`).
+- Usa 2 tipografías: Archivo y Archivo Narrow.
+- No hay fotos: las imágenes son ilustraciones SVG propias, con la misma proporción.
+
+**Qué cambia:**
+- Comprobar que los colores de `:root` coinciden con la sección «Diseño» de `CONTEXT.md`:
+  - cartón #1a1a1a
+  - etiqueta #ffffff
+  - tinta #111111
+  - rojo #e0322b
+  - texto sobre cartón #f2efea
+- Corregir cualquier diferencia que aparezca.
+- Revisar el contraste de botones y de texto sobre rojo y sobre cartón (debe ser al menos 4.5:1).
+- Aclarar que las ilustraciones son marcadores («Ilustración de demostración»).
+- Revisar el aire entre secciones en celular y en laptop.
+
+**Listo cuando:**
+- [ ] Hay jerarquía visual: título, subtítulo y texto tienen tamaños distintos y lo importante se lee primero.
+- [ ] Hay espacio en blanco: las secciones respiran, sin bloques pegados.
+- [ ] Hay contraste: el texto se lee sobre su fondo, botones incluidos.
+- [ ] No hay más de dos tipografías, y son legibles.
+- [ ] Los colores están en variables en `:root` y coinciden con el archivo de contexto.
+- [ ] Las imágenes tienen calidad y proporción consistente, o hay marcadores claros.
+
+**Archivos:** `web/css/estilos.css`, `CONTEXT.md` (solo si hace falta documentar algún color).
+
+---
+
+## Spec 4 — Responsivo (10%)
+
+**Estado actual:**
+- Revisado a 1440, 820, 390, 360 y 320 px, sin scroll horizontal.
+- En celular hay menú hamburguesa y el carrito queda visible.
+- Los botones del header miden al menos 44 px de alto.
+- **No se ha revisado específicamente a 768 px.**
+
+**Qué cambia:**
+- Revisar a **768 px**, sobre todo la etiqueta del héroe con la de «Compra con confianza», la rejilla de 2 columnas y el header.
+- Corregir lo que se corte o quede apretado.
+- Revisar que el texto se lea sin zoom (cuerpo de al menos 16 px) y que todos los enlaces del pie y del menú sean fáciles de pulsar con el dedo.
+- Agregar las nuevas secciones del Spec 1 sin romper el diseño en celular.
+
+**Listo cuando:**
+- [ ] No hay scroll horizontal en celular.
+- [ ] El menú se usa en celular (visible o hamburguesa).
+- [ ] El texto se lee sin hacer zoom.
+- [ ] Las columnas y las imágenes se adaptan, sin cortes.
+- [ ] Los botones y enlaces son fáciles de pulsar con el dedo.
+- [ ] Se ve bien en una ventana de tableta (unos 768 px de ancho).
+
+**Archivos:** `web/css/estilos.css`.
+
+---
+
+## Spec 5 — SEO técnico básico (15%)
+
+**Estado actual:**
+- `html lang="es"` en las 6 páginas.
+- Título del inicio (54 caracteres): «HYPE DISTRICT · Sneakers de diseñador en tu talla MX». **No menciona ciudad ni país.**
+- Meta description del inicio: 130 caracteres.
+- **No hay** etiquetas Open Graph, ni `sitemap.xml`, ni `robots.txt`.
+- No hay etiquetas `<img>`. Las ilustraciones son SVG: las de la ficha llevan `<title>` y las decorativas están ocultas a lectores de pantalla.
+- Los títulos de las otras páginas son cortos («Ayuda · HYPE DISTRICT»).
+
+**Qué cambia:**
+- Título de unos 60 caracteres con negocio, qué ofrece y lugar. Ejemplo: «HYPE DISTRICT · Sneakers de diseñador originales en México».
+  - La ciudad está **[PENDIENTE]**: se usa «México» porque los envíos son a todo el país.
+  - Cada página tiene su propio título.
+- Meta description de unos 150 caracteres que invite a entrar, en cada página.
+- Open Graph en cada página:
+  - `og:title`, `og:description`, `og:url` y `og:type`.
+  - `og:image`: una imagen propia de 1200×630 (la etiqueta «HD», sin fotos ni logo de Golden Goose), guardada en `web/`.
+- `web/sitemap.xml` con las 6 páginas, y `web/robots.txt` que apunte al sitemap. Que abran en `https://hype-district-nine.vercel.app/sitemap.xml` y `/robots.txt`.
+- Toda imagen o SVG con significado tiene texto alternativo que describe lo que muestra.
+
+**Listo cuando:**
+- [ ] El `title` es único y descriptivo: negocio, qué ofrece y ciudad, en unos 60 caracteres.
+- [ ] La meta description tiene unos 150 caracteres e invita a entrar.
+- [ ] Está `html lang="es"`.
+- [ ] Todas las imágenes tienen un `alt` que describe lo que muestran.
+- [ ] Hay etiquetas Open Graph: título, descripción e imagen.
+- [ ] `sitemap.xml` y `robots.txt` existen y abren en su dirección.
+
+**Archivos:** las 6 páginas `web/*.html`, `web/sitemap.xml`, `web/robots.txt` y la imagen OG en `web/`.
+
+---
+
+## Spec 6 — Rendimiento y accesibilidad (8%)
+
+**Estado actual:**
+- Sin librerías externas: HTML, CSS y JS puro.
+- Las fuentes se sirven desde el propio sitio y las imágenes son SVG inline.
+- Ya pasó una auditoría de Impeccable (17/20).
+- **No se ha medido con Lighthouse / PageSpeed Insights.**
+
+**Qué cambia:**
+- Medir el inicio publicado en PageSpeed Insights (celular) y Lighthouse, y guardar captura de los puntajes como evidencia.
+- Corregir lo que impida llegar a 90. Puntos probables:
+  - Precarga de fuentes.
+  - Tamaño de la imagen Open Graph.
+  - Contraste.
+  - Nombres accesibles.
+- Confirmar que no se carga ningún script que no se use. Cada página carga solo su módulo y `comun.js`.
+
+**Listo cuando:**
+- [ ] El rendimiento es de 90 o más en celular.
+- [ ] La accesibilidad es de 90 o más.
+- [ ] Las imágenes son ligeras y del tamaño en que se muestran.
+- [ ] No hay librerías ni scripts que no se usen.
+
+**Archivos:** los que señale la medición. La evidencia va en la nota de entrega.
+
+---
+
+## Spec 7 — Sin datos inventados (12%)
+
+**Estado actual:**
+- Los datos de contacto, los envíos a todo México y la historia de Golden Goose son reales y están en `CONTEXT.md`.
+- **Los precios y las tallas de `web/data/productos.json` son de demostración:** no están en el contexto.
+- El sitio los marca como «Precio demo» y lo avisa en el pie.
+- No hay testimonios ni cifras inventadas.
+
+**Qué cambia:**
+- Hay que elegir una de dos opciones:
+  - **Opción A (Completo):** los precios se muestran como «Precio: **[PENDIENTE]**» y las tallas como «Tallas MX: **[PENDIENTE]**».
+  - **Opción B (Parcial):** se conservan los precios y tallas de demostración y se declaran en la nota de entrega.
+- Revisar todo el sitio contra la sección «Datos reales» de `CONTEXT.md`: precios, teléfonos, dirección, años, cifras y testimonios.
+
+**Listo cuando:**
+- [ ] Todo precio, teléfono, dirección, año, cifra o testimonio es real o dice [PENDIENTE].
+- [ ] **Completo:** todo dato del sitio está en el archivo de contexto o dice [PENDIENTE].
+- [ ] *(Parcial, si se elige la opción B: uno o dos datos sin respaldo, declarados en la nota.)*
+
+**Archivos:** `web/data/productos.json`, `web/js/tarjeta.js`, `web/js/producto.js`, `web/js/carrito.js`, `web/index.html`.
+
+---
+
+## Spec 8 — Proceso con el agente (10%)
+
+**Estado actual:**
+- `CONTEXT.md` ya tiene las secciones de la plantilla: commit «Contexto con secciones de la plantilla».
+- Este `specs.md` va en el commit «Specs del parcial».
+- Ya hubo pedidos de verificación sin cambiar nada: `/impeccable audit` y `/impeccable critique`, y después sus correcciones en commits aparte.
+- El repo tiene muchos commits con mensaje descriptivo. **Falta** uno que diga «versión aprobada» y **falta** la nota de entrega.
+
+**Qué cambia:**
+- Crear `NOTA-DE-ENTREGA.md` con:
+  - Qué se le pidió al agente.
+  - Qué falló o inventó. Ejemplos del historial:
+    - El error de las etiquetas `<0 class="celda-producto">` en Destacados.
+    - Decir que el reporte de auditoría se había subido a GitHub cuando Impeccable lo deja solo en el equipo.
+    - Precios de demostración que no estaban en el contexto.
+    - Mencionar el comprobante de compra antes de definir el proveedor.
+  - Qué ajustó el equipo.
+- Hacer un commit final con el mensaje «Versión aprobada» cuando el equipo revise el sitio.
+
+**Listo cuando:**
+- [ ] El archivo de contexto tiene las secciones de la plantilla (negocio, cliente, tono, diseño, datos reales, reglas).
+- [ ] `specs.md` tiene un spec por criterio de esta hoja, cada uno con «listo cuando».
+- [ ] Hay al menos un pedido de verificación al agente sin cambiar nada, y la corrección que se hizo después.
+- [ ] Hay al menos cuatro commits con nota, y uno dice «versión aprobada».
+- [ ] La nota de entrega dice qué se le pidió, qué falló o inventó el agente y qué ajustó el equipo.
+
+**Archivos:** `CONTEXT.md`, `specs.md`, `NOTA-DE-ENTREGA.md`.
+
+---
+
+## Spec 9 — Argumento de negocio (5%)
+
+**Estado actual:** no existe.
+
+**Qué cambia:**
+- Escribir tres frases, en la nota de entrega o en `web/README.md`, que decidan entre HTML/CSS/JS puro y WordPress para HYPE DISTRICT.
+- Deben apoyarse en al menos dos de las preguntas vistas en clase, con datos del negocio:
+  - **Quién cambia los textos:** Malco carga los productos y su socio no programa.
+  - **Cada cuánto cambian:** el catálogo cambia con cada par sobre pedido y con cada campaña.
+  - **Si vende:** sí, con carrito y pagos (WooCommerce).
+- La decisión y su redacción son del equipo.
+
+**Listo cuando:**
+- [ ] **Completo:** decide y se apoya en al menos dos de las preguntas vistas (quién cambia los textos, cada cuánto cambian, si vende, agenda o publica seguido), hablando de HYPE DISTRICT.
+
+**Archivos:** `NOTA-DE-ENTREGA.md` o `web/README.md`.
+
+---
+
+## Spec 10 — Bitácora de equipo (5%)
+
+**Estado actual:**
+- No existe.
+- El historial de Git y la sección «Historial» de `CONTEXT.md` tienen fechas, pero no dicen quién hizo qué.
+- El rol del socio está **[PENDIENTE]**.
+
+**Qué cambia:**
+- Crear `BITACORA.md` con una tabla `Fecha | Integrante | Qué hizo`, desde el 2026-11-17.
+- Debe incluir a todos los integrantes y los aportes de quien no tuvo laptop: revisión, textos, decisiones, pruebas en celular.
+- Los nombres y aportes los llena el equipo. El agente solo puede proponer las fechas de los commits como referencia.
+
+**Listo cuando:**
+- [ ] **Completo:** dice quién, qué y cuándo, con todos los integrantes. En trabajo individual: qué y cuándo.
+
+**Archivos:** `BITACORA.md`.

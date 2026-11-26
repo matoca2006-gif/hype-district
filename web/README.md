@@ -6,7 +6,7 @@ Sitio de HYPE DISTRICT hecho para la **materia de programación** con **HTML, CS
 
 ## Cómo verlo
 
-El sitio lee `data/productos.json` y las políticas en Markdown de `docs/politicas/`, así que necesita un **servidor local** (abrir el HTML con doble clic no basta). Sirve la **raíz del repositorio**:
+El sitio lee `data/productos.json` con `fetch`, así que necesita un **servidor local** (abrir el HTML con doble clic no basta). En Vercel se publica solo la carpeta `web/`. Para probarlo en tu equipo:
 
 - **PowerShell (incluido):** `powershell -ExecutionPolicy Bypass -File web/servir.ps1` y abre <http://localhost:8080/web/>.
 - **VS Code:** extensión «Live Server», abierta en la raíz del repo, y navega a `/web/`.
@@ -20,7 +20,7 @@ El sitio lee `data/productos.json` y las políticas en Markdown de `docs/politic
 | Catálogo | `catalogo.html` | Lista desde `data/productos.json` con filtro por modelo y orden |
 | Detalle | `producto.html?id=…` | Ficha con botón para agregar a «Mi lista»; tallas y precio [PENDIENTE] |
 | Mi lista | `lista.html` | Lista de interés en `localStorage` (solo modelo y color) que se envía por Instagram (copia la lista y abre el chat) o por correo. `lista.html?demo=1` carga una lista de ejemplo si está vacía |
-| Ayuda | `ayuda.html` | Preguntas frecuentes y políticas leídas de `docs/politicas/*.md` |
+| Ayuda | `ayuda.html` | Preguntas frecuentes y políticas en HTML estático: copia de los borradores de `docs/politicas/` (Vercel solo publica `web/`, así que no se pueden leer desde ahí) |
 | Nosotros | `nosotros.html` | Historia y propósito de la tienda |
 
 ## Estructura
@@ -46,4 +46,3 @@ web/
 - Filtros combinados y sincronización con la URL (`URLSearchParams`, `history.replaceState`).
 - Persistencia en `localStorage` con manejo de errores.
 - Portapapeles (`navigator.clipboard`) con alternativa manual, y enlaces `mailto:` con asunto y cuerpo codificados.
-- Un mini-intérprete de Markdown para mostrar las políticas.

@@ -27,7 +27,7 @@ function pintarFicha(p) {
       <p class="clave">Ilustración de demostración · no es foto del producto</p>
     </div>
 
-    <div class="etiqueta">
+    <div class="etiqueta ficha-info">
       <h1 id="producto-nombre" class="titulo">${esc(p.nombre)}</h1>
       <p class="lede">${esc(p.marca)} ${esc(p.modelo)} con acabado desgastado hecho a mano en Italia: no hay dos pares iguales.</p>
 
@@ -58,6 +58,9 @@ function pintarFicha(p) {
 
       <p class="aviso-pedido"><strong>Sobre pedido.</strong> Antes de pagar te confirmamos disponibilidad, precio final y tiempo de entrega.</p>
 
+    </div>
+
+    <section class="etiqueta ficha-extra" aria-label="Cuidados, autenticidad, envíos y cambios">
       <div class="plegables">
         <details>
           <summary>Cuidados</summary>
@@ -77,7 +80,7 @@ function pintarFicha(p) {
           <div><p>Enviamos a toda la República Mexicana. Consulta la <a href="ayuda.html#envios">política de envíos</a> y la de <a href="ayuda.html#cambios-y-devoluciones">cambios y devoluciones</a>.</p></div>
         </details>
       </div>
-    </div>
+    </section>
   </article>`;
 
 

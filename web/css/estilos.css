@@ -280,11 +280,16 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .volver { display: inline-flex; align-items: center; gap: 10px; margin: clamp(8px, 2vw, 20px) 0 18px; font-family: var(--angosto); font-weight: 700; font-size: .9rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
 .volver svg { width: 26px; height: 14px; transform: scaleX(-1); }
 .volver:hover { text-decoration: underline; text-decoration-color: var(--rojo); }
-.ficha { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }
-.ficha-visual { position: sticky; top: 16px; }
+.ficha { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; grid-template-areas: "visual info" "extra info"; gap: clamp(20px, 3vw, 36px); align-items: start; }
+.ficha-visual { grid-area: visual; }
+.ficha-info { grid-area: info; }
+/* Plegables bajo la ilustración en laptop: llenan la columna izquierda (Spec 3). */
+.ficha-extra { grid-area: extra; }
+.ficha-extra .plegables { margin-top: 0; }
 .ficha-visual .ilustracion { aspect-ratio: 4 / 3; }
 .ficha-visual p { margin: 14px 0 0; }
-.ficha .titulo { font-size: var(--fs-headline-sm); }
+/* El nombre del producto es más grande que los títulos de sección (Spec 3). */
+.ficha .titulo { font-size: var(--fs-headline-md); }
 .ficha .lede { max-width: none; font-size: 1.1rem; }
 .ficha-precio { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: var(--aire-bloque); padding-bottom: 14px; border-bottom: var(--filete) solid var(--tinta); }
 .ficha-precio strong { font-weight: 900; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
@@ -311,8 +316,7 @@ a.marca:hover .logo { transform: rotate(-3deg); }
 .plegables details > div { padding: 0 0 16px; }
 .plegables ul { margin: 0; padding-left: 1.2em; }
 @media (max-width: 860px) {
-  .ficha { grid-template-columns: minmax(0, 1fr); }
-  .ficha-visual { position: static; }
+  .ficha { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; grid-template-areas: "visual" "info" "extra"; }
 }
 
 /* ---------- Carrito y checkout ---------- */

@@ -224,7 +224,7 @@ Todo **[PENDIENTE]**:
 
 | Documento | Para qué sirve | Estado |
 |---|---|---|
-| [Guía de marca](docs/guia-de-marca.md) | Cómo habla HYPE DISTRICT en el sitio, Instagram y WhatsApp | Lista. Paleta oficial desde 2026-11-26; tipografías y logo **[PENDIENTE]** |
+| [Guía de marca](docs/guia-de-marca.md) | Cómo habla HYPE DISTRICT en el sitio, Instagram y WhatsApp | Lista. Paleta y tipografías oficiales desde 2026-11-26; logo provisional |
 | [Política de cambios y devoluciones](docs/politicas/cambios-y-devoluciones.md) | Borrador de la política | Borrador **pendiente de revisión legal**. Respeta el art. 56 LFPC (revocación en 5 días hábiles). Cambios de talla **[PENDIENTE]** |
 | [Política de envíos](docs/politicas/envios.md) | Borrador de la política | Borrador. Paquetería, costos y tiempos **[PENDIENTE]** |
 | [Garantía de autenticidad](docs/politicas/garantia-de-autenticidad.md) | Borrador del compromiso de originalidad | Borrador. Depende del proveedor (**[EN PAUSA]**) |
@@ -234,7 +234,7 @@ Todo **[PENDIENTE]**:
 | [Brief de la semana 1](campanas/navidad-2026/brief-semana-1.md) | Slides, tomas, captions, historias y entregables del 23 al 29 nov, sin producto | Listo. Responsables **[PENDIENTE]** |
 | [Plantillas posts semana 1](campanas/navidad-2026/posts-semana-1/index.html) | Los 3 posts de la semana 1 en estilo «Etiqueta de caja»: carrusel de historia (6), placas de reel (5, opacas y transparentes) y carrusel de looks (5) | Listas, con PNG en `exports/`. Colores de los looks: sugerencias |
 | [PRODUCT.md](PRODUCT.md) | Contexto de producto para la skill de diseño Impeccable | Aprobado 2026-11-23 |
-| [DESIGN.md](DESIGN.md) | Sistema visual propuesto: paleta, tipografías, retícula y componentes de «Etiqueta de caja» | Su paleta es la oficial (2026-11-26). Tipografías y logo siguen como propuesta |
+| [DESIGN.md](DESIGN.md) | Sistema visual propuesto: paleta, tipografías, retícula y componentes de «Etiqueta de caja» | Su paleta y sus tipografías son las oficiales (2026-11-26). Logo provisional |
 | [Plantilla de ficha de producto](docs/plantilla-ficha-producto.md) | Cómo describir cada par, con ejemplo de Super-Star | Lista. Tabla de tallas y materiales por **[VERIFICAR]** |
 
 > Las políticas son **borradores**: no se suben al sitio desde aquí.
@@ -338,9 +338,10 @@ Todo **[PENDIENTE]**:
   - `--error-suave` #fff5f4: fondo de un campo con error.
   - `--texto-tenue` #6b6965: textos de ejemplo en campos.
   - `--sobre-rojo`: texto sobre el rojo (= papel de etiqueta).
-- **Tipografías:** Archivo (títulos y valores) y Archivo Narrow (claves). Es una **propuesta**: las tipografías oficiales siguen **[PENDIENTE]**.
+- **Tipografías oficiales** (desde 2026-11-26, en `docs/guia-de-marca.md` §6): **Archivo** para títulos, valores, acciones y texto corrido, y **Archivo Narrow** para claves y rótulos. No se usa una tercera tipografía.
+- **Logo provisional:** el «HD» del sitio `web/`, con letras en tinta sobre una etiqueta blanca y una estrella de trazo propia, junto a «HYPE DISTRICT». Variantes **[PENDIENTE]**.
 - **Imágenes:**
-  - Ilustraciones SVG propias y logo «HD» con estrella de trazo.
+  - Ilustraciones SVG propias.
   - **Sin** fotos ni logo oficiales de Golden Goose.
 
 ### Datos reales
@@ -392,3 +393,4 @@ Sin confirmar:
 | 2026-11-26 | Se agregan las secciones de la plantilla del parcial (Negocio, Cliente, Tono, Diseño, Datos reales y Reglas) como resumen del documento |
 | 2026-11-26 | Dato confirmado: el negocio opera desde Querétaro, con envíos a todo México. Parcial: precios y tallas se mostrarán como [PENDIENTE] en el sitio `web/` (opción A del criterio 7) |
 | 2026-11-26 | La paleta de «Etiqueta de caja» (`DESIGN.md`) pasa a ser la **paleta oficial** en la guía de marca y en este documento, con los tonos de apoyo del sitio. Tipografías y logo siguen [PENDIENTE] |
+| 2026-11-26 | Archivo y Archivo Narrow pasan a ser las **tipografías oficiales**. El «HD» del sitio queda como **logo provisional** |

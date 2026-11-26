@@ -149,16 +149,16 @@ Tienda independiente · Golden Goose 100% originales
 
 ## 6. Identidad visual
 
-> **Paleta oficial desde el 2026-11-26.** Es la de «Etiqueta de caja» (`DESIGN.md`), la que ya usan el sitio `web/` y las plantillas de Instagram. Tipografías y logo siguen **[PENDIENTE]**.
+> **Paleta y tipografías oficiales desde el 2026-11-26.** Son las de «Etiqueta de caja» (`DESIGN.md`), las que ya usan el sitio `web/` y las plantillas de Instagram. El logo es **provisional**.
 
 | Elemento | Definición |
 |---|---|
 | Color principal | **Cartón de caja `#1a1a1a`** (fondo) y **Papel de etiqueta `#ffffff`** (superficie de lectura) |
 | Colores secundarios | **Tinta `#111111`** (texto y filetes sobre la etiqueta) y **Blanco hueso `#f2efea`** (texto sobre el cartón) |
 | Color de acento | **Rojo señal `#e0322b`**, solo en la numeración MX y en las acciones, siempre con texto blanco encima |
-| Tipografía de títulos | **[PENDIENTE]** |
-| Tipografía de texto | **[PENDIENTE]** |
-| Logo y variantes | **[PENDIENTE]** |
+| Tipografía de títulos | **Archivo** (variable 400–900), en mayúsculas y peso 800–900 para títulos, valores y acciones |
+| Tipografía de texto | **Archivo** para el texto corrido; **Archivo Narrow** (variable 400–700), en mayúsculas y espaciada, para claves, rótulos y etiquetas de campo |
+| Logo y variantes | **Provisional:** el «HD» del sitio `web/` (letras en tinta sobre una etiqueta blanca con esquinas suaves, con una estrella de trazo propia en la esquina), acompañado de «HYPE DISTRICT» en Archivo. Variantes **[PENDIENTE]** |
 | Estilo fotográfico | **[PENDIENTE]**. Sugerencia: fondos limpios, luz natural, producto protagonista y lifestyle urbano |
 
 ## 7. Checklist antes de publicar

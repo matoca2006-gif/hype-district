@@ -314,7 +314,7 @@
 - `web/sitemap.xml` con las 6 páginas, y `web/robots.txt` que apunte al sitemap. Que abran en `https://hype-district-nine.vercel.app/sitemap.xml` y `/robots.txt`.
 - Toda imagen o SVG con significado tiene texto alternativo que describe lo que muestra.
 
-**Implementado (2026-11-26).** Las casillas se marcan solo después de verificar en el sitio publicado.
+**Implementado (2026-11-26).** Las casillas se marcaron después de la verificación en el sitio publicado (ver abajo).
 
 - **Títulos:** únicos, de 54 a 60 caracteres, y todos mencionan Querétaro.
   - Inicio: «HYPE DISTRICT · Sneakers de diseñador en Querétaro, México».
@@ -327,7 +327,7 @@
   - Los íconos y el logo, que ya tienen texto al lado, quedan como decorativos (`aria-hidden`), el equivalente a `alt=""`.
 - **Open Graph en las 6 páginas:**
   - `og:title`, `og:description`, `og:url` y `og:image`.
-  - También `og:type`, `og:site_name`, `og:locale`, `og:image:width`/`height`/`alt`, `twitter:card` y `link rel="canonical"`.
+  - También `og:type`, `og:site_name`, `og:locale`, `og:image:width`/`height`/`alt`, `twitter:card` y `link rel="canonical"` (menos en la ficha; ver abajo).
 - **Imagen OG:** `web/og-imagen.png`, de 1200×630 y 51 KB.
   - Estilo «Etiqueta de caja»: etiqueta blanca sobre cartón, logo «HD», titular y fila de campos con la casilla MX en rojo.
   - Sin fotos ni logo de Golden Goose.
@@ -336,12 +336,38 @@
 - **`web/robots.txt`:** permite todo y apunta al sitemap.
 
 **Listo cuando:**
-- [ ] El `title` es único y descriptivo: negocio, qué ofrece y ciudad, en unos 60 caracteres.
-- [ ] La meta description tiene unos 150 caracteres e invita a entrar.
-- [ ] Está `html lang="es"`.
-- [ ] Todas las imágenes tienen un `alt` que describe lo que muestran.
-- [ ] Hay etiquetas Open Graph: título, descripción e imagen.
-- [ ] `sitemap.xml` y `robots.txt` existen y abren en su dirección.
+- [x] El `title` es único y descriptivo: negocio, qué ofrece y ciudad, en unos 60 caracteres.
+- [x] La meta description tiene unos 150 caracteres e invita a entrar.
+- [x] Está `html lang="es"`.
+- [x] Todas las imágenes tienen un `alt` que describe lo que muestran.
+- [x] Hay etiquetas Open Graph: título, descripción e imagen.
+- [x] `sitemap.xml` y `robots.txt` existen y abren en su dirección.
+
+**Verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `5de0fbe`): 6/6.**
+- **Método:** se leyó el HTML que recibe un buscador (sin JavaScript) y el ya renderizado, en Edge sin ventana. Se abrieron en la dirección pública `/sitemap.xml`, `/robots.txt` y `/og-imagen.png`.
+1. **Títulos:**
+   - Los 6 son únicos, de 54 a 60 caracteres, y todos dicen Querétaro.
+   - Inicio: «HYPE DISTRICT · Sneakers de diseñador en Querétaro, México» (58).
+   - Ficha ya renderizada: «Ball Star Blanco / Negro · HYPE DISTRICT Querétaro» (50).
+2. **Descripciones:** las 6 son únicas, de 137 a 148 caracteres, y cierran con una invitación.
+3. **Idioma:** `html lang="es"` en las 6 páginas.
+4. **Texto alternativo:**
+   - Hay 0 `<img>` y 0 SVG sin texto alternativo.
+   - Hay 19 ilustraciones con texto alternativo descriptivo; por ejemplo: «Dibujo de demostración de unos Golden Goose Super-Star, blanco con detalle y talón negros (no es foto del producto)».
+   - El resto son íconos decorativos con `aria-hidden`.
+5. **Open Graph:**
+   - `og:title`, `og:description`, `og:image` y `og:url` están en el HTML de las 6 páginas, antes de ejecutar JavaScript.
+   - `/og-imagen.png` responde HTTP 200 (`image/png`, 51 KB, 1200×630) y tiene `og:image:alt`.
+6. **Sitemap y robots:**
+   - `/sitemap.xml` responde HTTP 200 (`application/xml`) con un XML válido de 15 URL, y las 15 abren con 200.
+   - `/robots.txt` responde HTTP 200 (`text/plain`), permite todo y apunta al sitemap.
+
+- **Hallazgo:**
+  - El `canonical` de `producto.html` apuntaba a `/producto.html` sin `?id=`, lo que podía unir las 10 fichas en una sola URL para los buscadores.
+  - Se quitó en el commit `089aa11`.
+- **Matices:**
+  - Al compartir una ficha, la vista previa muestra el título y la descripción generales de producto, no los del modelo, porque el modelo se carga con JavaScript.
+  - La vista previa no se probó en WhatsApp ni en Facebook; solo se revisaron las etiquetas.
 
 **Archivos:** las 6 páginas `web/*.html`, `web/sitemap.xml`, `web/robots.txt` y la imagen OG en `web/`.
 

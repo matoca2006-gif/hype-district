@@ -112,10 +112,19 @@
   - A 1440 marcó «100% originales» como una cifra sin marcar como muestra. Es un dato del contexto («Golden Goose 100% originales»), no una cifra inventada.
 
 **Listo cuando:**
-- [ ] Hay un botón principal visible sin hacer scroll, en laptop y en celular.
-- [ ] El texto del botón dice qué pasa al pulsarlo (por ejemplo, «Pedir por WhatsApp» en una tienda), no «Haz clic aquí».
-- [ ] Funciona: abre WhatsApp, llamada o correo reales, o el dato dice [PENDIENTE].
-- [ ] Se repite al final de la página.
+- [x] Hay un botón principal visible sin hacer scroll, en laptop y en celular.
+- [x] El texto del botón dice qué pasa al pulsarlo (por ejemplo, «Pedir por WhatsApp» en una tienda), no «Haz clic aquí».
+- [x] Funciona: abre WhatsApp, llamada o correo reales, o el dato dice [PENDIENTE].
+- [x] Se repite al final de la página.
+
+**Verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `fcc870b`): 4/4.**
+1. **Visible sin scroll:** `impeccable first-viewport` sobre https://hype-district-nine.vercel.app/ dio «#cta-principal: wholly inside the first viewport» a **1440×900** y a **390×844**. Las capturas de las dos medidas lo confirman.
+2. **Texto:** el texto visible es «Pedir por Instagram». Para lectores de pantalla agrega «abre el chat de Instagram en otra pestaña». La página no dice «Haz clic aquí» en ningún lado.
+3. **Funciona:**
+   - Los dos botones apuntan a `https://ig.me/m/hype__district__` con `target="_blank"`, y el enlace redirige a `instagram.com/m/hype__district__`.
+   - **Prueba del equipo:** desde el celular, el botón abrió el chat de Instagram con @hype__district__.
+   - WhatsApp está **[PENDIENTE]** en Contacto, sin enlaces `wa.me`.
+4. **Se repite:** `#cta-final` («Pedir por Instagram», mismo enlace) está dentro de Contacto, la última sección antes del pie.
 
 **Archivos:** `web/index.html`.
 

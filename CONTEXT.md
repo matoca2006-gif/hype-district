@@ -285,7 +285,82 @@ Todo **[PENDIENTE]**:
 - No inventar datos marcados como **[PENDIENTE]**. Preguntar.
 - Al resolver un pendiente, actualizar este documento y la fecha de última actualización.
 
-## 17. Historial
+## 17. Secciones de la plantilla del parcial
+
+> Resumen de este documento con los títulos de la plantilla del profe. No sustituye a las secciones anteriores: las resume.
+
+### Negocio
+
+- **HYPE DISTRICT** es una tienda en línea de sneakers premium y de diseñador para todo México.
+- **Por qué existe:** en México es difícil conseguir tenis de diseñador originales, de forma confiable y en un solo lugar.
+- **Origen:** empezó vendiendo por historias de Instagram; la tienda web es la evolución profesional de ese canal.
+- **Marcas:** primero Golden Goose (nov 2026 – mar 2027), después Veja y, a largo plazo, otras marcas de diseñador.
+- **Operación:** venta sobre pedido, sin stock físico. El proveedor está **[EN PAUSA]**.
+- **Sitios:**
+  - El oficial está en Hostinger (WordPress + WooCommerce).
+  - El académico está en `web/` (HTML, CSS y JS puro, con datos de demostración).
+
+### Cliente
+
+- Personas en México interesadas en sneakers de lujo y de diseñador que quieren comprar pares originales con confianza.
+- En temporada navideña, también quien busca un **regalo premium**.
+- Llegan sobre todo desde Instagram, es decir, desde el celular.
+
+### Tono
+
+- Hablamos de **tú**: cercanos, seguros, conocedores y premium sin ser fríos. Español de México natural.
+- Frases cortas y emojis con moderación (1 o 2 por mensaje).
+- **Confianza antes que urgencia:**
+  - No prometemos disponibilidad, existencias, fechas de entrega ni precios sin confirmar.
+  - Nada de presión falsa.
+- **Palabras prohibidas:** réplica, 1:1, AAA, «inspirado en», «distribuidor oficial», «envío inmediato», «en stock», «barato».
+- Detalle completo en `docs/guia-de-marca.md`.
+
+### Diseño
+
+- **Mundo visual «Etiqueta de caja»** (ver `DESIGN.md`):
+  - Suelo de cartón oscuro (#1a1a1a) con etiquetas blancas.
+  - Tinta #111111.
+  - Retícula de campos con filetes de 3 px.
+  - Código de lote decorativo con su código de barras.
+- **Rojo #e0322b** reservado para la numeración MX y las acciones.
+- **Tipografías:** Archivo (títulos y valores) y Archivo Narrow (claves y lotes).
+- **Imágenes:**
+  - Ilustraciones SVG propias y logo «HD» con estrella de trazo.
+  - **Sin** fotos ni logo oficiales de Golden Goose.
+- Es una **propuesta**: los colores y tipografías oficiales de la marca siguen **[PENDIENTE]**.
+
+### Datos reales
+
+Solo datos confirmados:
+
+- **Instagram:** `@hype__district__`
+- **Correo:** hypedistrict111@gmail.com
+- **Envíos:** a todo México.
+- **Golden Goose:** fundada en el año 2000 en Marghera (Venecia) por Alessandro Gallo y Francesca Rinaldo.
+
+Sin confirmar:
+
+- **WhatsApp:** **[PENDIENTE]**
+- **Precios:** **[PENDIENTE]**. Los de `web/` son de demostración.
+- **Tallas disponibles:** **[PENDIENTE]**. Las de `web/` son de demostración.
+- **Inventario:** **[PENDIENTE]**
+- **Dirección:** **[PENDIENTE]**
+
+### Reglas
+
+1. **El sitio de Hostinger no se toca** desde este repositorio y ninguno de sus archivos se sube aquí. `web/` es la única excepción: es independiente y nunca se sube a Hostinger.
+2. **No inventar datos.** Lo que no está confirmado se marca **[PENDIENTE]** y se pregunta.
+3. **Golden Goose:**
+   - Sin fotos ni logo oficiales.
+   - Ninguna imagen de IA que imite el producto.
+   - El acabado se describe como «desgastado hecho a mano en Italia», nunca como «todo el tenis hecho a mano».
+4. **Independencia:** HYPE DISTRICT es una tienda independiente, no afiliada ni distribuidora oficial de Golden Goose.
+5. **Comprobante de compra:** no se menciona en público hasta definir el proveedor.
+6. **Proveedor:** está **[EN PAUSA]**. No se propone como siguiente paso.
+7. **Idioma:** todo en español; commits cortos y descriptivos.
+
+## 18. Historial
 
 | Fecha | Cambio |
 |---|---|
@@ -300,3 +375,4 @@ Todo **[PENDIENTE]**:
 | 2026-11-23 | Se quita el comprobante también del FAQ y de la plantilla de DM ("Todos nuestros pares son 100% originales"). Tip 2 del Post 11 cambia a "políticas claras de devolución". Las versiones con comprobante quedan en pausa en la guía de marca |
 | 2026-11-23 | Plantillas de los posts de la semana 1 con Impeccable (mundo visual «Etiqueta de caja», revisión final: ship). Se agregan `PRODUCT.md` y `DESIGN.md` |
 | 2026-11-23 | La regla del repositorio permite `web/`: sitio académico independiente (materia de programación) en HTML, CSS y JS puro. El sitio de Hostinger sigue fuera |
+| 2026-11-26 | Se agregan las secciones de la plantilla del parcial (Negocio, Cliente, Tono, Diseño, Datos reales y Reglas) como resumen del documento |

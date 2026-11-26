@@ -58,7 +58,15 @@
 - [x] Los subtítulos `h3` están dentro de sus secciones, sin saltarse niveles.
 - [x] Se usan las etiquetas semánticas `header`, `nav`, `main`, `section` y `footer`.
 - [x] El menú o los enlaces internos llevan a cada sección.
-- [ ] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno. **(No cumple aún: ver la verificación abajo.)**
+- [x] El contenido sale del inventario de productos o la lista de servicios y del archivo de contexto, no es relleno. *(Cumple desde la segunda verificación; ver abajo.)*
+
+**Segunda verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `02daaca`): 6/6.**
+1. Un solo `h1`: «Sneakers de diseñador, en tu talla MX».
+2. Orden de los `h2`: Qué ofrecemos → Compra con confianza → Destacados → Cómo comprar → Contacto.
+3. `h3` dentro de su sección: 3 nombres de producto en Destacados y 3 pasos en Cómo comprar.
+4. Etiquetas: header 1, nav 1, main 1, section 5, footer 1. Ya no hay `aside`.
+5. El menú lleva a `#por-que`, `#productos` y `#contacto`; el botón «Cómo comprar» lleva a `#como-comprar`. Matiz: no hay enlace explícito a `#ofrece`, pero el logo lleva al inicio de la página.
+6. Destacados muestra «Precio [PENDIENTE]» y «Tallas MX [PENDIENTE]». «Cómo comprar» habla de «Mi lista».
 
 **Verificación (2026-11-26, sin cambiar nada).** Se pidió al agente revisar el sitio publicado en Vercel, no solo el código.
 
@@ -71,7 +79,7 @@
   - «Qué ofrece» no tenía `h2` propio, solo el `h1`.
   - «Por qué elegirnos» era un `<aside>` dentro del héroe, en vez de una `<section>`.
 - **Matiz del punto 5:** ningún enlace llevaba explícitamente a `#ofrece`; el logo lleva al inicio de la página.
-- **Estado tras la corrección:** con el Spec 7 implementado, el inicio ya no muestra precios ni tallas, y «Cómo comprar» habla de la lista. El punto 6 queda **listo para volver a verificar**; no se marca hasta esa verificación.
+- **Estado tras la corrección:** con el Spec 7 implementado, el inicio ya no muestra precios ni tallas, y «Cómo comprar» habla de la lista. El punto 6 se marcó **después** de la segunda verificación (ver arriba), no al implementar.
 - **Corrección:** se hace en commits separados:
   1. Esta anotación.
   2. `section` y `h2` para «Qué ofrece» y «Por qué elegirnos».
@@ -233,7 +241,7 @@
 
 **Decisión:** **opción A**, para buscar **Completo**: precios y tallas como **[PENDIENTE]** en todo el sitio.
 
-**Implementado (2026-11-26).** Las casillas de «Listo cuando» quedan sin marcar hasta una verificación aparte.
+**Implementado (2026-11-26).** Las casillas de «Listo cuando» se marcaron solo después de la verificación en el sitio publicado (ver abajo).
 
 - **Datos:** `productos.json` tiene `precio: null` y `tallas: []` en los 10 modelos. `precio()` devuelve «[PENDIENTE]».
 - **Tarjetas:** «Precio [PENDIENTE]» y «Tallas MX [PENDIENTE]».
@@ -255,7 +263,8 @@
     - «Enviar por Instagram» muestra «Lista copiada…» y apunta a `ig.me/m/hype__district__`. Durante la prueba se bloqueó la apertura de Instagram.
     - «Quitar» vacía la lista.
   - Detector de Impeccable: 0 hallazgos en inicio, catálogo, ficha y lista, en 1440 y 390 px.
-- **Pendiente de revisar:** los nombres de los 10 modelos y sus códigos de lote (HD-GG-…) son de ejemplo, porque el inventario está [PENDIENTE] en `CONTEXT.md`. Se declaran en el pie y en la nota de entrega.
+- **Nombres de los modelos:** los 10 nombres son de ejemplo, porque el inventario está [PENDIENTE] en `CONTEXT.md`. Se declaran en el catálogo («Modelos de ejemplo · Inventario [PENDIENTE]»), en el pie y en la nota de entrega.
+- **Códigos:** los códigos HD-GG-… se quitaron (commit `02daaca`). Los lotes decorativos (HD·WEB·…, HD·NOS·…) se quitaron después de la verificación (commit «Quita los lotes decorativos de todas las páginas»).
 
 **Qué cambia:**
 - **Datos:** `web/data/productos.json` deja de tener precios y tallas inventados. `precio` y `tallas` quedan vacíos (`null` / `[]`) y el código los muestra como [PENDIENTE].
@@ -285,10 +294,43 @@
 - Quitar del pie el aviso «productos, precios y tallas son de ejemplo», porque ya no aplica. Se conserva «sitio académico» y «pago simulado».
 
 **Listo cuando:**
-- [ ] Todo precio, teléfono, dirección, año, cifra o testimonio es real o dice [PENDIENTE].
-- [ ] **Completo:** todo dato del sitio está en el archivo de contexto o dice [PENDIENTE].
-- [ ] Ninguna página muestra un precio ni una talla que no estén en `CONTEXT.md`. Se comprueba buscando «$» y números de talla en el HTML ya renderizado de las 6 páginas.
-- [ ] La «Lista de interés» guarda modelo y color en `localStorage`; «Enviar por Instagram» copia la lista, avisa y abre `ig.me/m/hype__district__`; «Enviar por correo» abre el correo a hypedistrict111@gmail.com con la lista en el cuerpo. El menú dice «Mi lista».
+- [x] Todo precio, teléfono, dirección, año, cifra o testimonio es real o dice [PENDIENTE].
+- [x] **Completo:** todo dato del sitio está en el archivo de contexto o dice [PENDIENTE]. *(Matiz: los nombres de los modelos son de ejemplo y están declarados como tales.)*
+- [x] Ninguna página muestra un precio ni una talla que no estén en `CONTEXT.md`. Se comprueba buscando «$» y números de talla en el HTML ya renderizado de las 6 páginas.
+- [x] La «Lista de interés» guarda modelo y color en `localStorage`; «Enviar por Instagram» copia la lista, avisa y abre `ig.me/m/hype__district__`; «Enviar por correo» abre el correo a hypedistrict111@gmail.com con la lista en el cuerpo. El menú dice «Mi lista». *(Matiz: la copia al portapapeles con su aviso se probó en local con clics reales en Chrome; en producción solo se comprobó el enlace.)*
+
+**Verificación (2026-11-26, sin cambiar nada, en el sitio publicado con el commit `02daaca`).** Se revisó el HTML ya renderizado de las 6 páginas: inicio, catálogo, producto, `lista.html?demo=1`, ayuda y nosotros.
+
+| Página | «$» | Tallas | «carrito» | Códigos HD-GG |
+|---|---|---|---|---|
+| Inicio | 0 | 0 | 0 | 0 |
+| Catálogo | 0 | 0 | 0 | 0 |
+| Producto | 0 | 0 | 0 | 0 |
+| Mi lista | 0 | 0 | 0 | 0 |
+| Ayuda | 0 | 0 | 0 | 0 |
+| Nosotros | 0 | 0 | 0 | 0 |
+
+- **Otros datos:**
+  - Sin teléfonos, testimonios ni años.
+  - WhatsApp [PENDIENTE].
+  - Querétaro y el correo están confirmados en `CONTEXT.md`.
+  - Únicas cifras: «100% originales» (está en el contexto), «10 modelos» (conteo real del catálogo de ejemplo) y la numeración de los pasos.
+- **Mi lista en producción:**
+  - 2 modelos de ejemplo con modelo y color, sin talla ni precio.
+  - «Enviar por Instagram» apunta a `https://ig.me/m/hype__district__`.
+  - El `mailto` va a hypedistrict111@gmail.com con un modelo por renglón.
+  - «Mi lista» aparece en el menú de las 6 páginas.
+- **Matiz encontrado:** quedaban lotes decorativos (HD·WEB·01, HD·NOS·01…) que podían parecer códigos inventados. Se quitaron en un commit aparte.
+
+**Hallazgo fuera de los specs, en la misma verificación: Ayuda estaba rota en producción.**
+- **Qué pasaba:** Vercel solo publica `web/`, y Ayuda leía `../docs/politicas/*.md`, que en el sitio publicado da error 404.
+  - La página mostraba «No pudimos cargar las políticas… ejecuta web/servir.ps1 y abre http://localhost:8080/web/ayuda.html», con rutas técnicas a la vista del visitante.
+  - Se renderizaban 0 documentos.
+  - En local funcionaba porque el servidor sirve todo el repositorio. Por eso el agente no lo vio antes: nunca había verificado Ayuda en producción.
+- **Corrección:** commit «Corrige Ayuda en producción tras verificación».
+  - Las preguntas frecuentes y las políticas quedan como HTML estático dentro de `ayuda.html`.
+  - Se elimina `js/ayuda.js` junto con su mensaje de error.
+- **Verificación posterior:** en el sitio publicado, ver la nota de entrega.
 
 **Archivos:** `web/data/productos.json`, `web/js/tarjeta.js`, `web/js/producto.js`, `web/js/catalogo.js`, `web/catalogo.html`, `web/js/carrito.js`, el pie de las 6 páginas y `web/index.html` (cuando se implemente; no se tocó al escribir este spec).
 

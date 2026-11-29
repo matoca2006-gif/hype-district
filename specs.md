@@ -390,7 +390,7 @@
   - Nombres accesibles.
 - Confirmar que no se carga ningún script que no se use. Cada página carga solo su módulo y `comun.js`.
 
-**Implementado (2026-11-26).** Las casillas se marcan solo después de verificar en el sitio publicado.
+**Implementado (2026-11-26).** Las casillas se marcaron después de la verificación en el sitio publicado (ver abajo).
 
 **Medición inicial: PageSpeed Insights en celular, sitio publicado antes de los cambios.**
 - La API pública de PageSpeed agotó su cuota diaria anónima, así que se midió en pagespeed.web.dev.
@@ -425,10 +425,39 @@ En todas, además: «solicitudes que bloquean el renderizado» (la hoja de estil
   - La hoja de estilos sigue bloqueando el renderizado unos 130 ms y sin minificar. Quitar eso exige incrustar el CSS en cada página o agregar un paso de compilación, y las páginas sin CLS ya marcan 100.
 
 **Listo cuando:**
-- [ ] El rendimiento es de 90 o más en celular.
-- [ ] La accesibilidad es de 90 o más.
-- [ ] Las imágenes son ligeras y del tamaño en que se muestran.
-- [ ] No hay librerías ni scripts que no se usen.
+- [x] El rendimiento es de 90 o más en celular.
+- [x] La accesibilidad es de 90 o más.
+- [x] Las imágenes son ligeras y del tamaño en que se muestran.
+- [x] No hay librerías ni scripts que no se usen.
+
+**Verificación (2026-11-29, sin cambiar nada, en el sitio publicado con el commit `509dac7`): 4/4.**
+- **Medición del equipo** (pagespeed.web.dev, celular, inicio, 29 nov 2026 10:12): Rendimiento 100, Accesibilidad 100, Prácticas recomendadas 100 y SEO 100.
+- **Medición del agente** en pagespeed.web.dev, celular (informe del inicio del 29 nov 2026 a las 10:10:49):
+
+| Página | Rendimiento | Accesibilidad | Prácticas | SEO | CLS |
+|---|---|---|---|---|---|
+| Inicio | 100 | 100 | 100 | 100 | 0 |
+| Catálogo | 92 | 100 | 100 | 100 | 0.174 |
+| Ficha | 100 | 100 | 100 | 100 | 0.015 |
+| Mi lista | 99 | 100 | 100 | 100 | 0.065 |
+| Ayuda | 100 | 100 | 100 | 100 | 0.002 |
+| Nosotros | 100 | 100 | 100 | 100 | 0 |
+
+1. **Rendimiento ≥ 90 en celular:** cumple en las 6 páginas; la mínima es el catálogo, con 92.
+2. **Accesibilidad ≥ 90:** 100 en las 6 páginas. La del inicio subió de 96 a 100 tras corregir los `<dl>`.
+3. **Imágenes:**
+   - No hay `<img>`: las ilustraciones son SVG dentro del HTML y se adaptan al tamaño mostrado.
+   - `og-imagen.png` pesa 49.9 KB y ninguna página la carga.
+   - Las fuentes WOFF2 pesan 34.1 y 18.3 KB, y `favicon.svg` 0.8 KB.
+4. **Sin librerías ni scripts sin usar:**
+   - Cada página carga un solo módulo propio: inicio, catálogo, ficha y Mi lista, el suyo; Ayuda y Nosotros, `comun.js`.
+   - Los imports son solo `comun`, `tarjeta` e `ilustracion`, según lo que usa cada página.
+   - Ninguna página carga recursos de otros dominios, y no queda ninguna clase CSS sin uso.
+   - `README.md`, `servir.ps1`, `js/ayuda.js`, `carrito.html` y `js/carrito.js` dan 404 en el sitio publicado.
+
+- **Matices:**
+  - El catálogo varía entre corridas: dio 100 con CLS 0 el 26 nov y 92 con CLS 0.174 el 29 nov. Sigue arriba de 90.
+  - PageSpeed aún sugiere minificar el CSS (2 KiB) y evitar que bloquee el renderizado (~130 ms); no se cambió, porque requiere un paso de compilación.
 
 **Archivos:** los que señale la medición. La evidencia va en la nota de entrega.
 
